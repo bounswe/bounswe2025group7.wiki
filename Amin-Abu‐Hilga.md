@@ -2,6 +2,8 @@
 
 <img width = "130px" align = "left" src ="https://github.com/user-attachments/assets/06a897ac-f039-494d-987e-b47ba9e20262"/>
 <p>
+
+
 My name is Amin Abu-hilga. I am a 3rd year Computer Engineering student at Boğaziçi University.\
 Currently, I am interested mainly in Cyber Security and development under different platforms.\
 You can look at my [GitHub](https://github.com/LifelongWay) for derails.
@@ -10,7 +12,6 @@ Besides Computer Engineering,\
 I am also a pianist with 12 year experience and 8 year classical musical education.\
 Currently I am playing in some of concertos of Boğaziçi University.
 </p>
-
 <br>
 
 
