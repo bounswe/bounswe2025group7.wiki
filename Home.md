@@ -30,9 +30,14 @@
 
 </ul>
 
-</details><details>
+</details>
+
+
+# Meeting Notes
+
+<details>
 <summary>
-Meeting Notes
+<h7>Meeting Notes</h7>
 </summary>
 <ul>
 
