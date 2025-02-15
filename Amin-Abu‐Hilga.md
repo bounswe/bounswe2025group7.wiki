@@ -1,4 +1,4 @@
-# ℹ️ About me
+# 👤 About me
 
 <img width = "130px" align = "left" src ="https://github.com/user-attachments/assets/06a897ac-f039-494d-987e-b47ba9e20262"/>
 <p>
