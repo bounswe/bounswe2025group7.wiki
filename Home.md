@@ -5,5 +5,5 @@
 - **Group Members**
    - [Amin Abu-Hilga](https://github.com/LifelongWay)
    - Burak Korkmaz
-   - Duran Kaan Altın 
+   - [Duran Kaan Altın](https://github.com/duran0)
 
