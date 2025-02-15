@@ -37,6 +37,9 @@ React.js
 Redis
 </li>
 <li>
+MySQL
+</li>
+<li>
 Python
 </li>
 <li>
@@ -45,9 +48,7 @@ C
 <li>
 C++
 </li>
-<li>
-MySQL
-</li>
+
 <li>
 Assembly
 </li>
