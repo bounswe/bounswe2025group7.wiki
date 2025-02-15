@@ -4,7 +4,7 @@
 
 <details>
 <summary>
-Group Members
+<h7>Group Members</h7>
 </summary>
 <ul>
 <li>
