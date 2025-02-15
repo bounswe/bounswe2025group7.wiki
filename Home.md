@@ -5,3 +5,5 @@
 - **Group Members**
    - Amin Abu-Hilga
    - Burak Korkmaz
+   - Duran Kaan Altın 
+
