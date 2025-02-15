@@ -14,7 +14,8 @@ I'm a 3rd-grade computer engineering student at **Bogazici University**.
 - Databases: MySQL, PostgreSQL
 
 ### Interests
-
+- Desktop/Mobile/Web App Development
+- Sports
 
 ---
 
