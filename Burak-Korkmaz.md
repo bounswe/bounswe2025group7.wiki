@@ -65,4 +65,7 @@ Git :)
 <li>
 <h2><a href= "https://github.com/burakorkmaz" > 🖥️GitHub</a></h2> 
 </li>
+<li>
+<h2><a href= "https://www.linkedin.com/in/korkmazburak1/" > 🏢Linkedin</a></h2> 
+</li>
 </ul>
