@@ -16,16 +16,40 @@ I study 🇯🇵Japanese by myself in my free time.
 </p>
 </div>
 
-
-
 <hr/>
 
 # Skills
 
-
-
-
-
-
-
+<ul>
+<li>
+Java
+</li>
+<li>
+Java Spring
+</li>
+<li>
+JavaScript
+</li>
+<li>
+React.js
+</li>
+<li>
+Redis
+</li>
+<li>
+Python
+</li>
+<li>
+C
+</li>
+<li>
+C++
+</li>
+<li>
+Assembly
+</li>
+<li>
+Git :)
+</li>
+</ul>
 
