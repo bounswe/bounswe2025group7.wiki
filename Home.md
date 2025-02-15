@@ -14,7 +14,7 @@ Group Members
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
 </li>
 <li>
- <a href = "https://github.com/duran0">Duran Kaan Altın</a>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
 </li>
 <li>
  <a href = "https://github.com/burakogut5">Burak Ögüt</a>
