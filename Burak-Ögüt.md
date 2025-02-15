@@ -1,6 +1,6 @@
 
 
-<img src="https://github.com/user-attachments/assets/a7caff1e-b3e8-4445-902d-b1105bd0e3fd" width="200px" align = "left"  />
+<img src="https://github.com/user-attachments/assets/a7caff1e-b3e8-4445-902d-b1105bd0e3fd" width="200px"/>
 
 **Burak Ögüt**
 
