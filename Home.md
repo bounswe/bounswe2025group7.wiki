@@ -3,7 +3,7 @@
 # 🎓 Group Members
 
 - **Group Members**
-   - Amin Abu-Hilga
+   - [Amin Abu-Hilga](https://github.com/LifelongWay)
    - Burak Korkmaz
    - Duran Kaan Altın 
 
