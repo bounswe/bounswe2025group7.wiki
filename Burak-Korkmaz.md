@@ -11,7 +11,8 @@ Hello everyone! It's Burak. I am a Computer Engineering student in Bogazici Univ
 <p>
 I am a FullStack Software Developer and I love ☕ Java!!
 
-I study 🇯🇵Japanese by myself in my free time.
+I study 🇯🇵Japanese by myself in my free time. 
+こんにちは、ブラクです。はじめまして。CMPEがすきです。
 </p>
 
 </div>
