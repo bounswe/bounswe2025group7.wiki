@@ -46,10 +46,9 @@ Currently I am playing in some of concertos of Boğaziçi University.
 </li>
 
 <li>
-<a href = "www.linkedin.com/in/amin-abu-hilga-07a7b3255"> 
+<a href = "https://www.linkedin.com/in/amin-abu-hilga-07a7b3255"> 
 
-![Static Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logoSize=img)
- </a>
+![Static Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logoSize=img) </a>
 </li>
 
 <li>
