@@ -1,5 +1,5 @@
 
-# Attendance
+## Attendance
 
 <ul>
 
@@ -29,3 +29,8 @@ Emre Bektaş
 
 
 </ul>
+
+## Discussion
+   1. Revised GitHub documentation for Issue creation and markdown language use.
+   2. Created [HomePage](https://github.com/bounswe/bounswe2025group7/wiki) and sub-titles.
+   3. Opened first Issues.
