@@ -2,7 +2,6 @@
 
 <img src="https://github.com/user-attachments/assets/95c95a58-aee1-4779-b776-8e8f971d918a" width="200px" />
 
-
 Hello, I'm Duran Kaan Altın. This is my personal page for the **CMPE352** course.  
 I'm a 3rd-grade computer engineering student at **Bogazici University**.
 
