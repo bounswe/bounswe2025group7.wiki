@@ -4,6 +4,6 @@
 
 - **Group Members**
    - [Amin Abu-Hilga](https://github.com/LifelongWay)
-   - Burak Korkmaz
+   - [Burak Korkmaz](https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz)
    - [Duran Kaan Altın](https://github.com/duran0)
 
