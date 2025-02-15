@@ -59,5 +59,5 @@ Git :)
 
 # Contact Information
 
-<h1><a href= "mailto:kkorkmazburakk@gmail.com" > 📧Mail</a></h1> 
-<h1><a href= "https://github.com/burakorkmaz" > 🖥️GitHub</a></h1> 
+<h2><a href= "mailto:kkorkmazburakk@gmail.com" > 📧Mail</a></h2> 
+<h2><a href= "https://github.com/burakorkmaz" > 🖥️GitHub</a></h2> 
