@@ -7,4 +7,5 @@
    - [Burak Korkmaz](https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz)
    - [Duran Kaan Altın](https://github.com/duran0)
    - [Burak Ögüt](https://github.com/burakogut5)
+   - [Emre Bektaş](https://github.com/bektas-emre)
 
