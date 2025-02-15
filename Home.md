@@ -10,3 +10,4 @@
    - [Emre Bektaş](https://github.com/bektas-emre)
    - [Hasan Arda Güneş](https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş)
 
+- **Meeting Notes**
