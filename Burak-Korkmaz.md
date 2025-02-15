@@ -46,6 +46,9 @@ C
 C++
 </li>
 <li>
+MySQL
+</li>
+<li>
 Assembly
 </li>
 <li>
