@@ -2,12 +2,34 @@
 
 # 🎓 Group Members
 
-- **Group Members**
-   - [Amin Abu-Hilga](https://github.com/LifelongWay)
-   - [Burak Korkmaz](https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz)
-   - [Duran Kaan Altın](https://github.com/duran0)
-   - [Burak Ögüt](https://github.com/burakogut5)
-   - [Emre Bektaş](https://github.com/bektas-emre)
-   - [Hasan Arda Güneş](https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş)
+<details>
+<summary>
+Group Members
+</summary>
+<ul>
+<li>
+<a href ="https://github.com/LifelongWay">Amin Abu-Hilga</a>
+</li>
+<li>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
+</li>
+<li>
+ <a href = "https://github.com/duran0">Duran Kaan Altın</a>
+</li>
+<li>
+ <a href = "https://github.com/burakogut5">Burak Ögüt</a>
+</li>
 
-- **Meeting Notes**
+<li>
+<a href = "https://github.com/bektas-emre">Emre Bektaş</a>
+</li>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş">Hasan Arda Güneş</a>
+</li>
+
+</ul>
+
+</details>
+
+
