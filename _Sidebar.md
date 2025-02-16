@@ -1,1 +1,5 @@
-# 👋 Welcome to the Wiki of Group #2
+# 📖 Wiki of Group #7
+---
+## [🏡 Home](https://github.com/bounswe/bounswe2025group7/wiki)
+---
+## [🎓 Group Members](https://github.com/bounswe/bounswe2025group7/wiki#-group-members)
