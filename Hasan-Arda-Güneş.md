@@ -2,7 +2,7 @@
 
 Hello, I am Hasan Arda Güneş. I am a 3th grade computer engineering student at Bogazici University and this is my wiki page for CMPE352 class. 
 
-#Skills
+# Skills
 * Python
 * Java
 * C
