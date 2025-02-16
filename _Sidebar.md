@@ -1,1 +1,1 @@
-### 👋 Welcome to the Wiki of Group #2
+# 👋 Welcome to the Wiki of Group #2
