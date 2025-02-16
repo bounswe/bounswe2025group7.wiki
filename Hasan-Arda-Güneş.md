@@ -10,5 +10,5 @@ Hello, I am Hasan Arda Güneş. I am a 3th grade computer engineering student at
 * Assembly
 
 # Contact Information
-* [Mail](hardagunes@gmail.com)
+* [Mail](mailto:hardagunes@gmail.com)
 * [Github](https://github.com/Hasan-Arda-Gunes)
