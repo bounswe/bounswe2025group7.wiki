@@ -1,6 +1,7 @@
 # CMPE 352 Group 7 - 2025 Fall
 
-# 🎓 Group Members
+
+## 🎓 Group Members
 
 <details>
 <summary>
@@ -33,7 +34,7 @@
 </details>
 
 
-# Meeting Notes
+## 📒 Meeting Notes
 
 <details>
 <summary>
@@ -47,5 +48,3 @@
 
 </ul>
 </details>
-
-
