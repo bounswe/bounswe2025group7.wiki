@@ -7,3 +7,4 @@ Hello, I am Hasan Arda Güneş. I am a 3th grade computer engineering student at
 * Java
 * C
 * C++
+* Assembly
