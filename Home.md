@@ -9,7 +9,7 @@
 </summary>
 <ul>
 <li>
-<a href ="https://github.com/LifelongWay">Amin Abu-Hilga</a>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Amin-Abu%E2%80%90Hilga">Amin Abu-Hilga</a>
 </li>
 <li>
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
