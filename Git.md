@@ -4,6 +4,26 @@ Git is a **distributed version control system** that allows developers to track 
 
 ---
 
+## How Git Works
+
+Git operates on a **distributed version control model**, meaning each developer has a complete copy of the repository, including the entire history. This makes Git highly efficient and reliable. Here’s a simplified workflow of how Git works:
+
+1. **Working Directory:** The local folder where files are created, edited, and deleted.
+2. **Staging Area:** Files that are marked to be included in the next commit.
+3. **Local Repository:** Commits are stored locally in the `.git` directory, maintaining a history of changes.
+4. **Remote Repository:** The central repository (e.g., on GitHub, GitLab) where changes can be pushed and shared with others.
+
+### **Basic Git Workflow:**
+1. Modify files in the **Working Directory**.
+2. Add files to the **Staging Area** using `git add`.
+3. Commit changes to the **Local Repository** using `git commit`.
+4. Push changes to the **Remote Repository** using `git push`.
+5. Pull updates from the **Remote Repository** using `git pull` to keep the local copy up to date.
+
+This decentralized approach allows for collaboration while maintaining version history and avoiding conflicts.
+
+---
+
 ## Why Use Git?
 
 Git offers several advantages, including:
