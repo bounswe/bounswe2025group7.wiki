@@ -91,7 +91,7 @@ To merge a branch into the main branch:
 
 ## Additional Git Resources
 
-- [[Git Documentation](https://git-scm.com/doc)
-- [[GitHub Learning Lab](https://lab.github.com/)
-- [[Pro Git Book](https://git-scm.com/book/en/v2)
+- [Git Documentation](https://git-scm.com/doc)
+- [GitHub Learning Lab](https://lab.github.com/)
+- [Pro Git Book](https://git-scm.com/book/en/v2)
 
