@@ -30,7 +30,7 @@
 </li>
 
 <li>
- <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Bozkurt">Burak Ögüt</a>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Bozkurt">Kerem Bozkurt</a>
 </li>
 
 
