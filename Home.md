@@ -29,6 +29,12 @@
 <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş">Hasan Arda Güneş</a>
 </li>
 
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Bozkurt">Burak Ögüt</a>
+</li>
+
+
+
 </ul>
 
 </details>
