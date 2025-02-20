@@ -23,7 +23,7 @@
 - **Programming Languages**: Python, C, Java, C++
 - **AI & ML**: PyTorch, Transformers, WandB, JAX
 - **Computer Vision**: OpenCV, YOLOv8, DeepSORT, NVIDIA PeopleNet
-- **Tools & DevOps**: Git, Docker, Hugging Face, Jupyter Notebook, Jetson Nano
+- **Tools**: Git, Docker, Hugging Face, Jupyter Notebook, Jetson Nano
 
 ## Contact
 - **Mail**: [kerem.kurt@std.bogazici.edu.tr](mailto:kerem.kurt@std.bogazici.edu.tr) | [kajuyerim@protonmail.com](mailto:kajuyerim@protonmail.com)  
