@@ -1,7 +1,7 @@
+<img src="https://github.com/user-attachments/assets/96ae9d42-888a-430c-957f-5643b08192e7" width="200px"/>
+
 Hello, I'm Kerem Bozkurt. This is my wiki page for the CMPE352 course.
 I'm a 3rd-grade computer engineering student at Bogazici University.
-
-<img src="https://github.com/user-attachments/assets/96ae9d42-888a-430c-957f-5643b08192e7" width="200px"/>
 
 # Skills
 Pyhton, Java, C#, React, Vue
