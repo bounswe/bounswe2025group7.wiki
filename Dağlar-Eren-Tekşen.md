@@ -40,7 +40,7 @@ I am really interested in philosophy and literature.
 </li>
 
 <li>
-<a href = "https://www.linkedin.com/daglar-eren-teksen-53112b20b"> 
+<a href = "https://www.linkedin.com/daglar-eren-teksen-53112b20b/"> 
 
 ![Static Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logoSize=img) </a>
 </li>
