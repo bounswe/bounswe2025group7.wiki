@@ -1,6 +1,6 @@
-MEETING NOTES
+# MEETING NOTES
 
-Attandence
+## Attandence
 Burak Ögüt
 Hasan Arda Güneş 
 Burak Korkmaz
