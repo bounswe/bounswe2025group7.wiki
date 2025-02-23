@@ -10,6 +10,7 @@ Amin Abu-Hilga
 Kerem Haktan Kurt
 Dağlar Eren Tekşen
 
+## Topics Discussed
 At the beginning of the meeting, we conducted a poll via WhatsApp and voted on the projects. As a result, we decided on Project 9, which we will work on this term.
 
 The priority system was established.
