@@ -1,7 +1,8 @@
 # 👤 About me
 
-<img width = "130px" align = "left" src ="![image](https://github.com/user-attachments/assets/35f62893-18de-4b89-909a-04afc9e6cae7)"/>
+<img width = "130px" align = "left" src ="![2025-02-23_21-30-24](https://github.com/user-attachments/assets/44e2f872-01ca-4e9b-b417-e9e503c4e93f)"/>
 <p>
+
 
 
 I am Dağlar Eren Tekşen. I am a 4th year Computer Engineering student at Boğaziçi University.\
