@@ -1,4 +1,4 @@
-# CMPE 352 Group 7 - 2025 Fall
+# CMPE 352 Group 7 - 2025 Spring
 
 
 ## 🎓 Group Members
