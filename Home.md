@@ -53,11 +53,11 @@
 <ul>
 
 <li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-15-February-2025" > 15th February 2025 </a>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-15-February-2025" > Meeting #1 - 15th February 2025 </a>
 </li>
 
 <li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/23-February-2025" > 23th February 2025 </a>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/23-February-2025" > Meeting #2 - 23th February 2025 </a>
 </li>
 
 </ul>
