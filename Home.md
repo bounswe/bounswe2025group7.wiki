@@ -22,7 +22,7 @@
 </li>
 
 <li>
-<a href = "https://github.com/bektas-emre">Emre Bektaş</a>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Dağlar-Eren-Tekşen">Dağlar Eren Tekşen</a>
 </li>
 
 <li>
