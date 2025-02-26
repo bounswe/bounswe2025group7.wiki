@@ -24,7 +24,26 @@
 
 
 # Draft Scenarios
-1)
+### 1) Scenario: Ahmet Yılmaz Seeking Budget-Friendly
+* User Profile: Ahmet Yılmaz, a 32-year-old software engineer living in Istanbul, is focused on maintaining a healthy lifestyle while keeping his monthly food expenses under control.
+* What He Wants to Do: Ahmet is looking for nutritious Turkish recipes that cost no more than 150TL per meal. He values meals with high protein content. His goal is to find recipes that are budget friendly and easy to prepare, so he can balance work, fitness, and personal time.
+* How the System Facilitates Him:
+    1. Personalized Recipe Search: Ahmet logs into a meal planning app where he inputs his dietary preferences, budget limitç
+    2. Tailored Recommendations: The system generates a list of specific recipes such as Akçaabat Köftesi(140TL), Etli Nohut Yemeği(60.5TL), and Tavuklu Pilav(60TL) with detailed cost breakdowns and nutritional information.
+    3. Integrated Shopping List: It automatically compiles a shopping list with local market prices from Istanbul, helping him buy ingredients within his budget.
+    4. Meal Planning & Tips: The platform offers weekly meal plans and tips on food storage and reducing waste, ensuring he maintains both his health and budget goals.
+
+| **Item**        | **Quantity** | **Migros (TL)** | **Bim (TL)** | **Local Market (TL)** |
+|-----------------|-------------:|----------------:|-------------:|----------------------:|
+| Chickpeas       | 250g        | 20              | 16           | 25                    |
+| Beef            | 300g        | 200             | 180          | 220                   |
+| Onion           | 100g        | 3               | 3            | 3                     |
+| Tomato Paste    | 40g         | 2               | 2            | 3                     |
+| Cooking Oil     | 30g         | 2               | 2            | 3                     |
+| Butter          | 50g         | 15              | 13           | 20                    |
+| **Totals** | **4 servings**   | **60.5**       | **54.5**      | **68.5**             |
+(Total prices are calculated according to one serving.)
+
 
 # Draft Elicitation Questions
 
