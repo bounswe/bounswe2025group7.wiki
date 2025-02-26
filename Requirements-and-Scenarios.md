@@ -21,6 +21,17 @@
 
 
 ### Key Requirements #3
+* Provide the ability to share and receive nutrition tips from dietitians and experienced home cooks.
+    * Enable verified dietitians and experienced home cooks to contribute nutrition tips.
+    * The system should have a review and approval process for submitted tips to ensure accuracy and prevent misinformation.
+* Users should be able to access practical and budget-conscious nutrition advice tailored to meal planning.
+    * Include categorization and tagging of tips by meal type and dietary needs
+    * Allow users to search and filter nutrition tips based on their dietary preferences.
+* Enable user engagement through likes, comments, and the ability to save tips for later reference.
+    * Display user ratings for the helpfulness of nutrition tips.
+* Provide an option for users to ask questions and receive responses from contributors.
+* Integrate nutrition tips with the budget meal planner by displaying relevant tips alongside selected meals.
+
 
 
 # Draft Scenarios
