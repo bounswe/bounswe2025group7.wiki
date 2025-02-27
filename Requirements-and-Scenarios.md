@@ -19,6 +19,18 @@
 
 ### Key Requirements #2
 
+* Allow users to submit recipes with a title, description, images, ingredients, preparation steps, and estimated cooking time.
+* Automatically calculate and display the cost per ingredient and total cost of the recipe based on available price data.
+* Enable integration with local grocery price data to ensure accurate cost estimations.
+* Provide an option for users to manually enter ingredient prices if local price data is unavailable.
+* Allow users to categorize recipes by meal type, dietary preference, and budget level.
+* Include a search and filter system to find recipes based on cost, ingredients, dietary preferences, and user ratings.
+* Enable community engagement through recipe ratings, reviews, and comments.
+* Provide nutritional breakdowns for each recipe, including calories and macronutrients.
+* Allow users to save, share, and modify recipes.
+* Integrate recipe-sharing with the budget meal planner, so users can seamlessly add recipes to their meal plans.
+* Implement content moderation to prevent misinformation or inappropriate content in shared recipes.
+
 
 ### Key Requirements #3
 * Provide the ability to share and receive nutrition tips from dietitians and experienced home cooks.
