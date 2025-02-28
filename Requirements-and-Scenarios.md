@@ -67,6 +67,39 @@
 | **Totals** | **4 servings**   | **60.5**       | **54.5**      | **68.5**             |
 (Total prices are calculated according to one serving.)
 
+### 2) Scenario: Zeynep Demir’s Smart Grocery Shopping for Affordable & Healthy Eating
+
+* User Profile:
+Zeynep Demir, a 28-year-old university student in Ankara, is trying to eat healthy on a limited student budget. She follows a vegetarian diet and prefers meals with high fiber and protein content.
+
+* What She Wants to Do:
+Zeynep wants to plan a week's worth of healthy vegetarian meals, ensuring that her grocery shopping stays under 500TL. She is also looking for the cheapest store to buy her ingredients while maintaining good nutritional value.
+
+* How the System Facilitates Her:
+
+- **Personalized Meal Planning:** Zeynep logs into the app, sets her budget to 500TL, and selects "vegetarian" as her dietary preference.
+- **Smart Recipe Suggestions:** The system recommends cost-efficient and nutritious meals like Mercimek Çorbası (35TL per serving), Zeytinyağlı Barbunya (50TL per serving), and Nohutlu Bulgur Pilavı (40TL per serving).
+- **Grocery Price Comparison:** A detailed shopping list is generated with real-time price comparisons from Migros, Şok, and a local market in Ankara.
+- **Customizable Shopping List:** She can remove items she already has and adjust portions to better fit her budget.
+- **Nutritional Breakdown:** The system provides a summary of her weekly meal plan, showing protein, fiber, and calorie intake.
+- **Smart Tips & Community Engagement:** She finds a dietitian's tip on maximizing protein intake with affordable legumes and saves it for later reference.
+
+## Grocery Price Comparison Table:
+
+| **Item**       | **Quantity** | **Migros (TL)** | **Şok (TL)** | **Local Market (TL)** |
+|---------------|------------|---------------|-------------|----------------|
+| Lentils      | 500g       | 35            | 30          | 40             |
+| Olive Oil    | 250ml      | 60            | 55          | 65             |
+| Chickpeas    | 500g       | 45            | 40          | 50             |
+| Bulgur       | 500g       | 25            | 22          | 30             |
+| Onion        | 1kg        | 12            | 10          | 15             |
+| Tomato Paste | 500g       | 20            | 18          | 25             |
+| **Total (for 5 servings)** | | **197TL** | **175TL** | **225TL** |
+
+## Outcome:
+With the system’s help, Zeynep selects Şok as her preferred store, keeping her grocery cost at 175TL. She exports her shopping list for easy reference, making sure she stays within budget while eating healthy.
+
+
 
 # Draft Elicitation Questions
 
