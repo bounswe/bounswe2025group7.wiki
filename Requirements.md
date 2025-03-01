@@ -105,6 +105,8 @@
 > - 1.2.4.1 Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
   </details>
   </blockquote>
+</details>
+
 ## Non-Functional Requirements
 <details>
   <summary><b>...</b></summary>
