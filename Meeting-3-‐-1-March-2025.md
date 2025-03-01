@@ -35,7 +35,7 @@
 ## Action Items
 | # | Details | Assignee(s) | Due | Issue |  
 | --- | ------ | ------- | ---- | ---- |
-| 1 | [Requirements About Nutritionist](https://github.com/bounswe/bounswe2025group7/issues/27)| Duran | ----| #27 |
+| 1 | [Requirements About Nutritionist](https://github.com/bounswe/bounswe2025group7/issues/27)| Duran Kaan Altın | ----| #27 |
 | 2 | [New Scenarios for our App](https://github.com/bounswe/bounswe2025group7/issues/28)| Burak Öğüt | ---- | #28 |
 | 3 | [Meeting Notes Page Creation 1st March 2025](https://github.com/bounswe/bounswe2025group7/issues/29)| Burak Korkmaz | ---- | #29 |
 | 4 | [Scenario Match for Base User](https://github.com/bounswe/bounswe2025group7/issues/30)| Kerem Bozkurt, Kerem Haktan Kurt | ---- | #30 |
