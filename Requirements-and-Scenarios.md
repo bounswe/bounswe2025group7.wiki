@@ -1,32 +1,8 @@
-<details>
-  <summary>Dropdown 1</summary>
-  
-
-  <!-- Nested Dropdown -->
-  <details>
-    <summary>Nested Dropdown 1</summary>
-    <p>This is the content of the nested dropdown inside Dropdown 1.</p>
-
-    <!-- Further Nested Dropdown -->
-    <details>
-      <summary>Further Nested Dropdown</summary>
-      <p>This is the content of a further nested dropdown inside Nested Dropdown 1.</p>
-    </details>
-  </details>
-
-  <!-- Another Nested Dropdown -->
-  <details>
-    <summary>Nested Dropdown 2</summary>
-    <p>This is the content of Nested Dropdown 2 inside Dropdown 1.</p>
-  </details>
-</details>
- 
- 
 # Draft Requirements
 
 ## 0. Key Requirements
 <details>
-    <summary>0.1. Meal Planner</summary>
+    <summary><b>0.1. Meal Planner</b></summary>
 
  > - 0.1.1. Planner should be able to generate and compare budget-friendly meal options.
  > - 0.1.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.
@@ -35,7 +11,7 @@
 </details>
 
 <details>
-    <summary>0.2. Community meal-sharing</summary>
+    <summary><b>0.2. Community meal-sharing</b></summary>
 
 > - 0.2.1. Users shall be able to save, share and modify recipes.
 > - 0.2.2. Users shall be able to filter shared meals, based on: diet-preference, ingredients, cost and user-ratings.
@@ -44,7 +20,7 @@
 </details>
 
 <details>
-    <summary>0.3 Communication with dietitians and experienced home cooks.</summary>
+    <summary><b>0.3 Communication with dietitians and experienced home cooks.</b></summary>
 
 > - 0.3.1. Users should be able to sharee and receive nutrition tips from dietitians and experienced home cooks(?) to contribute nutrition tips.
 > - 0.3.2. Users should be able to like, comment and save tips(glossary).
@@ -57,83 +33,49 @@
 ## 1. Functional Requirements
 ### 1.1 User Requirements
 <details>
- <summary>1.1.1 Authentication</summary>
+  <summary><b>1.1.1 🔑 Authentication</b></summary>
 
+  <blockquote>
   <details>
-  <summary></summary>
+  <summary>1.1.1.1. Signup</summary>
+
+> - 1.1.1.1.1. Guests(glossary) shall agree to the privacy policy and terms&conditions.
+> - 1.1.1.1.2. Guests shall create signup, if they already have an account.
+> - 1.1.1.1.3. To signup guests shall enter unique username, unregistered email and a password.
+> - 1.1.1.1.4. Signup should be possible through Facebook or Gmail.
+> - 1.1.1.1.5. Guest shall pass email verfication as last step of signup.
   </details>
 
-> - 1.1.1.1. Signup
->> - 1.1.1.1.1. Guests(glossary) shall agree to the privacy policy and terms&conditions.
->> - 1.1.1.1.2. Guests shall create signup, if they already have an account.
->> - 1.1.1.1.3. To signup guests shall enter unique username, unregistered email and a password.
->> - 1.1.1.1.4. Signup should be possible through Facebook or Gmail.
->> - 1.1.1.1.5. Guest shall pass email verfication as last step of signup.
+  <details>
+  <summary>1.1.1.2. Login</summary>
 
-> - 1.1.1.2. Login
->> - 1.1.1.2.1. Users shall provide their usernames and passwords to login.
+  > - 1.1.1.2.1. Users shall provide their usernames and passwords to login.
+  </details>
 
-> - 1.1.1.3. Logout
->> - 1.1.1.3.1 Users shall be able to log out.
+  <details>
+  <summary>1.1.1.3. Logout</summary>
+  
+  > - 1.1.1.3.1 Users shall be able to log out.  
+  </details>
+  
+  <details>
+  <summary>1.1.1.3. Password Recovery / Change Password</summary>
 
-> - 1.1.1.3. Password Recovery / Change Password
->> - 1.1.1.3.1. Users shall provide their email and confirm recovery by entering verfication code they received.
->> - 1.1.1.3.2. New password should not contain previous password.
+
+> - 1.1.1.3.1. Users shall provide their email and confirm recovery by entering verfication code they received.
+> - 1.1.1.3.2. New password should not contain previous password.
+  </details>
+  </blockquote>
+</details>
+
 <details>
-<summary>nested 1</summary>
-content of nested 1
+  <summary>...</summary>
 </details>
 
-</details>
-
- 
 ## Non-Functional Requirements
-
-### Key Requirements #1
-* Provide the ability to create and manage meal plans.
-    * The planner should allow users to create meal plans within a specified budget.
-    * The system should take dietary restrictions into account.
-* Include a feature that automatically displays ingredients and generates a relevant shopping list.
-* Enable comparison of multiple prices.
-    * If multiple store price data are available, the system should allow users to compare prices across different local stores.
-    * Users should be able to select a preferred store, and the cost calculation should be updated accordingly.
-* Allow meals to be edited and customized.
-    * Users should be able to add or remove items from the generated shopping list as needed.
-    * The quantity of each item on the shopping list must be adjustable.
-    * Updating an item's quantity should immediately update the total cost of the shopping list.
-* Enable users to export their shopping lists for printing.
-* Display nutritional values in the shopping list.
-    * The system could provide a nutritional breakdown (e.g., calories and macronutrients) for individual meals and the overall plan.
-
-
-### Key Requirements #2
-
-* Allow users to submit recipes with a title, description, images, ingredients, preparation steps, and estimated cooking time.
-* Automatically calculate and display the cost per ingredient and total cost of the recipe based on available price data.
-* Enable integration with local grocery price data to ensure accurate cost estimations.
-* Provide an option for users to manually enter ingredient prices if local price data is unavailable.
-* Allow users to categorize recipes by meal type, dietary preference, and budget level.
-* Include a search and filter system to find recipes based on cost, ingredients, dietary preferences, and user ratings.
-* Enable community engagement through recipe ratings, reviews, and comments.
-* Provide nutritional breakdowns for each recipe, including calories and macronutrients.
-* Allow users to save, share, and modify recipes.
-* Integrate recipe-sharing with the budget meal planner, so users can seamlessly add recipes to their meal plans.
-* Implement content moderation to prevent misinformation or inappropriate content in shared recipes.
-
-
-### Key Requirements #3
-* Provide the ability to share and receive nutrition tips from dietitians and experienced home cooks.
-    * Enable verified dietitians and experienced home cooks to contribute nutrition tips.
-    * The system should have a review and approval process for submitted tips to ensure accuracy and prevent misinformation.
-* Users should be able to access practical and budget-conscious nutrition advice tailored to meal planning.
-    * Include categorization and tagging of tips by meal type and dietary needs
-    * Allow users to search and filter nutrition tips based on their dietary preferences.
-* Enable user engagement through likes, comments, and the ability to save tips for later reference.
-    * Display user ratings for the helpfulness of nutrition tips.
-* Provide an option for users to ask questions and receive responses from contributors.
-* Integrate nutrition tips with the budget meal planner by displaying relevant tips alongside selected meals.
-
-
+<details>
+  <summary><b>...</b></summary>
+</details>
 
 # Draft Scenarios
 ### 1) Scenario: Ahmet Yılmaz Seeking Budget-Friendly
