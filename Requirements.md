@@ -68,49 +68,49 @@
   </blockquote>
 </details>
 
-### 1.2 Nutritionist Specific Requirements
+## 1.2 Nutritionist Specific Requirements
 
 <details>
   <summary>1.2.1 Professional Authentication & Verification</summary>
-
   <blockquote>
-  <details>
-  <summary>1.2.1.1</summary>
-> - 1.2.1.1 The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
-  </details>
-  
+    <details>
+      <summary>1.2.1.1</summary>
+      - **1.2.1.1** The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
+    </details>
+  </blockquote>
+</details>
+
 <details>
   <summary>1.2.2 Recipe Verification Module</summary>
-
-  
-  <details>
-  <summary>1.2.2.1</summary>
-> - 1.2.2.1 Provide nutritionists with a dedicated interface to review user-submitted recipes.
-  </details>
-  <details>
-  <summary>1.2.2.2</summary>
-> - 1.2.2.2 Include tools for detailed nutritional analysis (e.g., macronutrient and micronutrient breakdown) and cost per serving assessments.
-  </details>
-  
+  <blockquote>
+    <details>
+      <summary>1.2.2.1</summary>
+      - **1.2.2.1** Provide nutritionists with a dedicated interface to review user-submitted recipes.
+    </details>
+    <details>
+      <summary>1.2.2.2</summary>
+      - **1.2.2.2** Include tools for detailed nutritional analysis (e.g., macronutrient and micronutrient breakdown) and cost-per-serving assessments.
+    </details>
+  </blockquote>
+</details>
 
 <details>
   <summary>1.2.3 Advanced Nutritional Analysis Tools</summary>
-
-  
-  <details>
-  <summary>1.2.3.1</summary>
-> - 1.2.3.1 Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.  
-  </details>
-  
+  <blockquote>
+    <details>
+      <summary>1.2.3.1</summary>
+      - **1.2.3.1** Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
+    </details>
+  </blockquote>
+</details>
 
 <details>
   <summary>1.2.4 Expert-Verified Badge System</summary>
-
-  
-  <details>
-  <summary>1.2.4.1</summary>
-> - 1.2.4.1 Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
-  </details>
+  <blockquote>
+    <details>
+      <summary>1.2.4.1</summary>
+      - **1.2.4.1** Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+    </details>
   </blockquote>
 </details>
 
