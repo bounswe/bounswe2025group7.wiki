@@ -6,7 +6,7 @@
 
 **🕐 Duration:** 20.00 - 22.00
 
-**✍️ Note Taker:** Duran Kaan Altın
+**✍️ Note Taker:** Burak Öğüt
 
 **👥 Participants:** 
 - [x] Amin Abu-Hilga
