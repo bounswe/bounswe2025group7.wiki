@@ -71,7 +71,7 @@
 ### 1.2 Nutritionist Specific Requirements
 
 <details>
-  <summary><b>1.2.1 Professional Authentication & Verification</b></summary>
+  <summary>1.2.1 Professional Authentication & Verification</summary>
 
   <blockquote>
   <details>
@@ -80,7 +80,7 @@
   </details>
   
 <details>
-  <summary><b>1.2.2 Recipe Verification Module</b></summary>
+  <summary>1.2.2 Recipe Verification Module</summary>
 
   
   <details>
@@ -94,7 +94,7 @@
   
 
 <details>
-  <summary><b>1.2.3 Advanced Nutritional Analysis Tools</b></summary>
+  <summary>1.2.3 Advanced Nutritional Analysis Tools</summary>
 
   
   <details>
@@ -104,7 +104,7 @@
   
 
 <details>
-  <summary><b>1.2.4 Expert-Verified Badge System</b></summary>
+  <summary>1.2.4 Expert-Verified Badge System</summary>
 
   
   <details>
