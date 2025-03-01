@@ -75,7 +75,7 @@
   <blockquote>
     <details>
       <summary>1.2.1.1</summary>
-      - **1.2.1.1** The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
+      - 1.2.1.1 The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
     </details>
   </blockquote>
 </details>
@@ -85,11 +85,11 @@
   <blockquote>
     <details>
       <summary>1.2.2.1</summary>
-      - **1.2.2.1** Provide nutritionists with a dedicated interface to review user-submitted recipes.
+      - 1.2.2.1 Provide nutritionists with a dedicated interface to review user-submitted recipes.
     </details>
     <details>
       <summary>1.2.2.2</summary>
-      - **1.2.2.2** Include tools for detailed nutritional analysis (e.g., macronutrient and micronutrient breakdown) and cost-per-serving assessments.
+      - 1.2.2.2 Include tools for detailed nutritional analysis (e.g., macronutrient and micronutrient breakdown) and cost-per-serving assessments.
     </details>
   </blockquote>
 </details>
@@ -99,7 +99,7 @@
   <blockquote>
     <details>
       <summary>1.2.3.1</summary>
-      - **1.2.3.1** Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
+      - 1.2.3.1 Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
     </details>
   </blockquote>
 </details>
@@ -109,7 +109,7 @@
   <blockquote>
     <details>
       <summary>1.2.4.1</summary>
-      - **1.2.4.1** Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+      - 1.2.4.1 Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
     </details>
   </blockquote>
 </details>
