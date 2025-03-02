@@ -176,10 +176,26 @@
 </details>
 
 
-## Non-Functional Requirements
+## 2. Non-Functional Requirements
 <details>
-  <summary><b>...</b></summary>
+  <summary><b>2.1 🔓 Availability and Accessibility</b></summary>
+  <blockquote>
+
+- 2.1.1. System should have a Website interface that provides an web specific user experience.
+- 2.1.2. System should have a Android application interface that provides an mobile specific user experience.
+- 2.1.3. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
+- 2.1.4. System should support English language.
+- 2.1.5. System should support language translation function. (Optional)
+  </blockquote>
 </details>
 
-
-
+<details>
+  <summary><b>2.2 🔏 Privacy</b></summary>
+  <blockquote>
+    
+- 2.2.1. Ethical concerns must be considered, so system must follow the rules defined by [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Yönetmeliği)/[KVKK](https://tr.wikipedia.org/wiki/Kişisel_Verileri_Koruma_Kurumu).
+  -  2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
+  - 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
+  - 2.2.1.3 If any change happens in the policy, users must be notified about it.
+  </blockquote>
+</details>
