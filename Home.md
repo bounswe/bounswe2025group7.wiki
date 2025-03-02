@@ -3,10 +3,6 @@
 
 ## 🎓 Group Members
 
-<details>
-<summary>
-<h7>Group Members</h7>
-</summary>
 <ul>
 <li>
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Amin-Abu%E2%80%90Hilga">Amin Abu-Hilga</a>
@@ -41,15 +37,11 @@
 
 </ul>
 
-</details>
+
 
 
 ## 📒 Meeting Notes
 
-<details>
-<summary>
-<h7>Meeting Notes</h7>
-</summary>
 <ul>
 
 <li>
@@ -65,7 +57,7 @@
 </li>
 
 </ul>
-</details>
+
 
 ## [📋 Requirements](https://github.com/bounswe/bounswe2025group7/wiki/Requirements)
 
