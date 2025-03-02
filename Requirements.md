@@ -114,7 +114,7 @@
   </blockquote>
 </details>
 
-## 1.3 Meal Planner Specific Requirements
+## 1.3 Basic User Specific Requirements
 
 <details>
   <summary>1.3.1 Meal Plan Creation & Management</summary>
