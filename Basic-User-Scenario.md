@@ -30,3 +30,6 @@
 ---
 ### Outcome
 - This scenario uses real data insights and typical usage metrics to illustrate how a basic user like John might experience and engage with our healthy and budget-friendly meal planning app.
+---
+# Requirements Covered: 
+- 
