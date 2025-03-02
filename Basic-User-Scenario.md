@@ -12,7 +12,7 @@
 - *Goal 2:* Register on the app to save his favorite recipes, generate automated shopping lists, and access personalized meal plans based on his dietary preferences and budget constraints.
  ---
 ### Pre-conditions: 
-None, because he is just exploring the app for the first time.
+- None, because he is just exploring the app for the first time.
 ---
 ### Scenario:  
 - *Step 1:*  
