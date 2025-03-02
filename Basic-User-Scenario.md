@@ -5,7 +5,7 @@
 ## Explore & Register
 
 ### Persona & Story:  
-John is a 29-year-old software developer living in a mid-sized urban area. Recent market research shows that around 70% of users in his age group are looking for meal planning solutions that balance health and cost-efficiency. With a monthly grocery budget of about $350—averaging roughly $7 per meal—John is keen to explore an app that helps him manage both his nutritional goals and his spending.
+- John is a 29-year-old software developer living in a mid-sized urban area. Recent market research shows that around 70% of users in his age group are looking for meal planning solutions that balance health and cost-efficiency. With a monthly grocery budget of about $350—averaging roughly $7 per meal—John is keen to explore an app that helps him manage both his nutritional goals and his spending.
 ---
 ### Goals: 
 - *Goal 1:* Discover a wide range of healthy, budget-friendly meal plans that offer detailed cost breakdowns and nutritional benefits.  
@@ -29,4 +29,4 @@ None, because he is just exploring the app for the first time.
 
 ---
 ### Outcome
-This scenario uses real data insights and typical usage metrics to illustrate how a basic user like John might experience and engage with our healthy and budget-friendly meal planning app.
+- This scenario uses real data insights and typical usage metrics to illustrate how a basic user like John might experience and engage with our healthy and budget-friendly meal planning app.
