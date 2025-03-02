@@ -1,7 +1,5 @@
 # Draft Scenarios
 
-Below is a scenario that incorporates realistic, data-driven details about our basic user and how they might interact with the app based on typical usage and market insights.
-
 ---
 
 ### Explore & Register
