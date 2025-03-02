@@ -31,6 +31,13 @@ Dr. Emily has already registered on the app and completed the professional verif
 This scenario demonstrates how Dr. Emily uses the app to both enhance the nutritional integrity of existing recipes and contribute new, expert-approved meal plans, thereby serving as a trusted resource for the app’s community.
 ---
 
+*Requirements Covered:* 
+  - *1.2.1.1:* The system must support a secure authentication process for nutritionists
+  - *1.2.2.1:* Provide nutritionists with a dedicated interface to review user-submitted recipes.
+  - *1.2.2.2:* Include tools for detailed nutritional analysis
+  - *1.2.3.1:* Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
+  - *1.2.4.1:* Assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+
 ### Explore & Register
 
 *Persona & Story:*  
