@@ -11,7 +11,7 @@
 - *Goal 2:* Share her custom meal recipes with the community, promoting balanced nutrition and healthy eating habits.
 ---
 ### *Pre-conditions:*  
-Dr. Emily has already registered on the app and completed the professional verification process, which is required for nutritionists to access advanced review and sharing tools.
+- Dr. Emily has already registered on the app and completed the professional verification process, which is required for nutritionists to access advanced review and sharing tools.
 ---
 ### *Scenario:*  
 - *Step 1:*  
@@ -28,7 +28,7 @@ Dr. Emily has already registered on the app and completed the professional verif
 
 ---
 ### Outcome
-This scenario demonstrates how Dr. Emily uses the app to both enhance the nutritional integrity of existing recipes and contribute new, expert-approved meal plans, thereby serving as a trusted resource for the app’s community.
+- This scenario demonstrates how Dr. Emily uses the app to both enhance the nutritional integrity of existing recipes and contribute new, expert-approved meal plans, thereby serving as a trusted resource for the app’s community.
 ---
 
 # *Requirements Covered:* 
