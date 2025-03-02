@@ -1,4 +1,4 @@
-[22:25, 01/03/2025] +90 536 994 64 01: Below is a detailed scenario for a nutritionist user leveraging the app’s features to verify and share meal recipes, using realistic data points and insights:
+Below is a detailed scenario for a nutritionist user leveraging the app’s features to verify and share meal recipes, using realistic data points and insights:
 
 ---
 
