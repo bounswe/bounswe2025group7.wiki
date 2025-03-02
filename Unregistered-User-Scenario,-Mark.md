@@ -38,7 +38,7 @@
 - **Step 6:**
 >  - **Action:** At first login he will be given form to fill. The form will include:
 #### User Parameters for Healthy Food and Diet Application
-    >
+>
         1. Basic Information
             1.1 Age, Gender, Height, Weight, Activity Level
         2. Health & Fitness Goals
@@ -59,7 +59,7 @@
             10.1 Progress Tracking
             10.2 Meal Tracking
         11. Location
-    >> NOTE: form fields provided are subject to change!
+>> NOTE: form fields provided are subject to change!
 
 - **Step 7:**
   - **Action:** When everything is filled he has default profile settings and access
