@@ -1,7 +1,7 @@
 
 ---
 
-## Explore, Verify & Share
+# Explore, Verify & Share
 
 ### *Persona & Story:*  
 - Dr. Emily is a certified nutritionist with 7 years of experience in dietary planning and research. She uses the app not only to verify the nutritional content of meal recipes and plans but also to share her own evidence-based, health-optimized recipes. Research indicates that recipes verified by professionals like Dr. Emily increase user trust by up to 40%, and expert-approved submissions typically experience 30% higher engagement.
@@ -31,7 +31,7 @@ Dr. Emily has already registered on the app and completed the professional verif
 This scenario demonstrates how Dr. Emily uses the app to both enhance the nutritional integrity of existing recipes and contribute new, expert-approved meal plans, thereby serving as a trusted resource for the app’s community.
 ---
 
-## *Requirements Covered:* 
+# *Requirements Covered:* 
   - *1.2.1.1:* The system must support a secure authentication process for nutritionists
   - *1.2.2.1:* Provide nutritionists with a dedicated interface to review user-submitted recipes.
   - *1.2.2.2:* Include tools for detailed nutritional analysis
