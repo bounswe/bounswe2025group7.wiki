@@ -6,14 +6,14 @@
 
 ### Persona & Story:  
 John is a 29-year-old software developer living in a mid-sized urban area. Recent market research shows that around 70% of users in his age group are looking for meal planning solutions that balance health and cost-efficiency. With a monthly grocery budget of about $350—averaging roughly $7 per meal—John is keen to explore an app that helps him manage both his nutritional goals and his spending.
-
+---
 ### Goals: 
 - *Goal 1:* Discover a wide range of healthy, budget-friendly meal plans that offer detailed cost breakdowns and nutritional benefits.  
 - *Goal 2:* Register on the app to save his favorite recipes, generate automated shopping lists, and access personalized meal plans based on his dietary preferences and budget constraints.
- 
+ ---
 ### Pre-conditions: 
 None, because he is just exploring the app for the first time.
-
+---
 ### Scenario:  
 - *Step 1:*  
   - *Action:* John opens the app and is immediately greeted by a clean, intuitive interface. A prominent banner highlights “Healthy & Budget-Friendly Meal Plans” and mentions that users typically save up to 15% on their grocery bills using the app’s tools.  
