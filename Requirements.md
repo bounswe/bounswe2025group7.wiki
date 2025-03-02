@@ -114,6 +114,68 @@
   </blockquote>
 </details>
 
+## 1.3 Meal Planner Specific Requirements
+
+<details>
+  <summary>1.3.1 Meal Plan Creation & Management</summary>
+  <blockquote>
+    <details>
+      <summary>1.3.1.1</summary>
+      - Provide the ability to create and manage meal plans.
+    </details>
+    <details>
+      <summary>1.3.1.2</summary>
+      - The planner should allow users to create meal plans within a specified budget.
+    </details>
+    <details>
+      <summary>1.3.1.3</summary>
+      - The system should take dietary restrictions into account.
+    </details>
+    <details>
+      <summary>1.3.1.4</summary>
+      - Allow meals to be edited and customized.
+    </details>
+  </blockquote>
+</details>
+
+<details>
+  <summary>1.3.2 Shopping List & Ingredient Management</summary>
+  <blockquote>
+    <details>
+      <summary>1.3.2.1</summary>
+      - Include a feature that automatically displays ingredients and generates a relevant shopping list.
+    </details>
+    <details>
+      <summary>1.3.2.2</summary>
+      - Users should be able to add or remove items from the generated shopping list as needed.
+    </details>
+    <details>
+      <summary>1.3.2.3</summary>
+      - The quantity of each item on the shopping list must be adjustable.
+    </details>
+    <details>
+      <summary>1.3.2.4</summary>
+      - Updating an item's quantity should immediately update the total cost of the shopping list.
+    </details>
+    <details>
+      <summary>1.3.2.5</summary>
+      - Display nutritional values in the shopping list.
+    </details>
+  </blockquote>
+</details>
+
+
+<details>
+  <summary>1.3.3 Nutritional Analysis</summary>
+  <blockquote>
+    <details>
+      <summary>1.3.3.1</summary>
+      - The system could provide a general nutritional breakdown.
+    </details>
+  </blockquote>
+</details>
+
+
 ## Non-Functional Requirements
 <details>
   <summary><b>...</b></summary>
