@@ -5,7 +5,17 @@
 ## [🎓 Group Members](https://github.com/bounswe/bounswe2025group7/wiki#-group-members)
 
 ## [📒 Meeting Notes](https://github.com/bounswe/bounswe2025group7/wiki#meeting-notes)
-- [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-15-February-2025" > Meeting #1 - 15th February 2025 </a>
+</li>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-23-February-2025" > Meeting #2 - 23rd February 2025 </a>
+</li>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-3-%E2%80%90-1-March-2025" > Meeting #3 - 1st March 2025 </a>
+</li>
 
 ## 📑 Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
