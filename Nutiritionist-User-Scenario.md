@@ -1,4 +1,3 @@
-Below is a detailed scenario for a nutritionist user leveraging the app’s features to verify and share meal recipes, using realistic data points and insights:
 
 ---
 
@@ -30,8 +29,6 @@ Dr. Emily has already registered on the app and completed the professional verif
 ---
 
 This scenario demonstrates how Dr. Emily uses the app to both enhance the nutritional integrity of existing recipes and contribute new, expert-approved meal plans, thereby serving as a trusted resource for the app’s community.
-[22:30, 01/03/2025] +90 536 994 64 01: Below is a detailed scenario for an unregistered user exploring healthy recipes and meal plans, who ultimately decides to register to unlock full app functionality:
-
 ---
 
 ### Explore & Register
