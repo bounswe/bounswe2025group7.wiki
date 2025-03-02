@@ -3,6 +3,40 @@
 ## [🏡 Home](https://github.com/bounswe/bounswe2025group7/wiki)
 
 ## [🎓 Group Members](https://github.com/bounswe/bounswe2025group7/wiki#-group-members)
+<ul>
+<li>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Amin-Abu%E2%80%90Hilga">Amin Abu-Hilga</a>
+</li>
+<li>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
+</li>
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
+</li>
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Burak-Ögüt">Burak Ögüt</a>
+</li>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Dağlar-Eren-Tekşen">Dağlar Eren Tekşen</a>
+</li>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş">Hasan Arda Güneş</a>
+</li>
+
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Bozkurt">Kerem Bozkurt</a>
+</li>
+
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Haktan-Kurt">Kerem Haktan Kurt</a>
+</li>
+
+
+
+</ul>
+
 
 ## [📒 Meeting Notes](https://github.com/bounswe/bounswe2025group7/wiki#meeting-notes)
 <li>
