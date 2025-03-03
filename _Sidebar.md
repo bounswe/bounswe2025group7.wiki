@@ -39,6 +39,7 @@
 
 
 ## [📒 Meeting Notes](https://github.com/bounswe/bounswe2025group7/wiki#meeting-notes)
+<ul>
 <li>
 <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-15-February-2025" > Meeting #1 - 15th February 2025 </a>
 </li>
@@ -51,6 +52,11 @@
 <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-3-%E2%80%90-1-March-2025" > Meeting #3 - 1st March 2025 </a>
 </li>
 
+<li>
+<a href = "" > Meeting With Assistant #1 - 3rd March 2025 </a>
+</li>
+
+</ul>
 ## 📑 Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
 - [Issue Template](https://github.com/bounswe/bounswe2025group7/wiki/Issue-Template)
