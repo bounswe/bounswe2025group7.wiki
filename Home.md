@@ -57,7 +57,7 @@
 </li>
 
 <li>
-<a href = "" > Meeting With Assistant #1 - 3rd March 2025 </a>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-With-Assistant-%231-‐-3rd-March-2025" > Meeting With Assistant #1 - 3rd March 2025 </a>
 </li>
 
 </ul>
