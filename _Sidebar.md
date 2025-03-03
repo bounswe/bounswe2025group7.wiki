@@ -57,6 +57,7 @@
 </li>
 
 </ul>
+
 ## 📑 Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
 - [Issue Template](https://github.com/bounswe/bounswe2025group7/wiki/Issue-Template)
