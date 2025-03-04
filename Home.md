@@ -2,8 +2,8 @@
 
 
 
-## 🎓 Group Members
-
+# 🎓 Group Members
+<details>
 <ul>
 <li>
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Amin-Abu%E2%80%90Hilga">Amin Abu-Hilga</a>
@@ -37,12 +37,12 @@
 
 
 </ul>
-
+</details>
 
 
 
 ## 📒 Meeting Notes
-
+<details>
 <ul>
 
 <li>
@@ -62,15 +62,17 @@
 </li>
 
 </ul>
-
+</details>
 
 
 ## [📋 Requirements](https://github.com/bounswe/bounswe2025group7/wiki/Requirements)
 
 ## 🎬 Scenarios
-- [Basic User Scenario](https://github.com/bounswe/bounswe2025group7/wiki/Basic-User-Scenario)
-- [Nutritionist Scenario](https://github.com/bounswe/bounswe2025group7/wiki/Nutiritionist-User-Scenario)
-- [Unregistered User Scenario](https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario)
+<ul>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Basic-User-Scenario">Basic User Scenario</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Nutiritionist-User-Scenario">Nutritionist Scenario</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario">Unregistered User Scenario</a></li>
+</ul>
 
 
 
@@ -79,11 +81,13 @@
 
 
 ## 📑 Templates
-- [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
-- [Issue Template](https://github.com/bounswe/bounswe2025group7/wiki/Issue-Template)
-
-
+<ul>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Issue-Template">Issue Template</a></li>
+</ul>
 
 ## 📚 Resources
-- [👨🏻‍💻 Git Resources](https://github.com/bounswe/bounswe2025group7/wiki/Git)
+<ul>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Git">👨🏻‍💻 Git Resources</a></li>
+</ul>
 
