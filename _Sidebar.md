@@ -72,4 +72,4 @@
 ## [🤔 Elicitation Questions](https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%A4%94-Elicitation-Questions) 
 
 ## 📚 Resources
-- [</> Git Resources](https://github.com/bounswe/bounswe2025group7/wiki/Git)
+- [👨🏻‍💻 Git Resources](https://github.com/bounswe/bounswe2025group7/wiki/Git)
