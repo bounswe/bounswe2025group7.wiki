@@ -1,5 +1,6 @@
 # CMPE 352 Group 7 - 2025 Spring
 
+---
 
 ## 🎓 Group Members
 
@@ -38,7 +39,7 @@
 </ul>
 
 
-
+---
 
 ## 📒 Meeting Notes
 
@@ -62,6 +63,7 @@
 
 </ul>
 
+---
 
 ## [📋 Requirements](https://github.com/bounswe/bounswe2025group7/wiki/Requirements)
 
@@ -70,9 +72,19 @@
 - [Nutritionist Scenario](https://github.com/bounswe/bounswe2025group7/wiki/Nutiritionist-User-Scenario)
 - [Unregistered User Scenario](https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario)
 
+---
+
 ## [🤔 Elicitation Questions](https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%A4%94-Elicitation-Questions) 
+
+---
 
 ## 📑 Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group7/wiki/Meeting-Notes-Template)
 - [Issue Template](https://github.com/bounswe/bounswe2025group7/wiki/Issue-Template)
 
+---
+
+## 📚 Resources
+- [👨🏻‍💻 Git Resources](https://github.com/bounswe/bounswe2025group7/wiki/Git)
+
+---
