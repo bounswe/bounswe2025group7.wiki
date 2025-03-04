@@ -2,7 +2,7 @@
 
 
 
-# 🎓 Group Members
+## 🎓 Group Members
 <details>
 <ul>
 <li>
