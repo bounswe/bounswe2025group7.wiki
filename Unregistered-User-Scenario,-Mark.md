@@ -37,29 +37,29 @@
 >  - **Action:** If verification after entering code from email succeeds, he will be able to log in with his newly created account.
 - **Step 6:**
 >  - **Action:** At first login he will be given form to fill. The form will include:
-#### User Parameters for Healthy Food and Diet Application
+            #### User Parameters for Healthy Food and Diet Application
 >
-        1. Basic Information
-            1.1 Age, Gender, Height, Weight, Activity Level
-        2. Health & Fitness Goals
-        3. Current Health Conditions (if any)
-            3.1 Chronic Illnesses or Medications
-            3.2 Food Allergies/Intolerances
-            3.3 Medical Conditions
-        4. Body Composition
-            4.1 Body Fat Percentage
-        5. Dietary Preferences & Restrictions
-        6. Lifestyle Factors
-            6.1 Sleeping pattern
-            6.2 Stress levels
-        7. Hydration
-        8. Nutrient Tracking Preferences
-        9. Activity Data (Optional)
-        10. Tracking Preferences
-            10.1 Progress Tracking
-            10.2 Meal Tracking
-        11. Location
->> NOTE: form fields provided are subject to change!
+                    1. Basic Information
+                        1.1 Age, Gender, Height, Weight, Activity Level
+                    2. Health & Fitness Goals
+                    3. Current Health Conditions (if any)
+                        3.1 Chronic Illnesses or Medications
+                        3.2 Food Allergies/Intolerances
+                        3.3 Medical Conditions
+                    4. Body Composition
+                        4.1 Body Fat Percentage
+                    5. Dietary Preferences & Restrictions
+                    6. Lifestyle Factors
+                        6.1 Sleeping pattern
+                        6.2 Stress levels
+                    7. Hydration
+                    8. Nutrient Tracking Preferences
+                    9. Activity Data (Optional)
+                    10. Tracking Preferences
+                        10.1 Progress Tracking
+                        10.2 Meal Tracking
+                    11. Location
+>>      NOTE: form fields provided are subject to change!
 
 - **Step 7:**
   - **Action:** When everything is filled he has default profile settings and access
