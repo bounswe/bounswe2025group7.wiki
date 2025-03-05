@@ -72,7 +72,7 @@
 <ul>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Basic-User-Scenario">Basic User Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Nutiritionist-User-Scenario">Nutritionist Scenario</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario">Unregistered User Scenario</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario,-Mark">Unregistered User Scenario</a></li>
 </ul>
 </details>
 
