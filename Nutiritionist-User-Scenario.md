@@ -32,8 +32,8 @@
 ---
 
 # *Requirements Covered:* 
-  - *1.2.1.1:* The system must support a secure authentication process for nutritionists
-  - *1.2.2.1:* Provide nutritionists with a dedicated interface to review user-submitted recipes.
-  - *1.2.2.2:* Include tools for detailed nutritional analysis
-  - *1.2.3.1:* Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
-  - *1.2.4.1:* Assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+- 1.1.2.0. Nutritionists can do all actions mentioned for (1.1.2.)User Interaction.
+- 1.1.2.1. The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
+- 1.1.2.2 Provide nutritionists with a dedicated interface to review user-submitted recipes.
+  - 1.1.2.2.1.1. Interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines should be integrated.
+- 1.1.2.3. Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
