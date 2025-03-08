@@ -1,5 +1,12 @@
 # Draft Requirements
 
+## Glossary 
+<details>
+    <summary><b>Glossary</b></summary>
+**User:**
+**Registered User:**
+**Unregistered User:**
+
 ## 0. Key Requirements
 <details>
     <summary><b>0.1. Meal Planner</b></summary>
