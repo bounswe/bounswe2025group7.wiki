@@ -6,6 +6,7 @@
 **User:**
 **Registered User:**
 **Unregistered User:**
+</details>
 
 ## 0. Key Requirements
 <details>
