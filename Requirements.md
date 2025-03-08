@@ -68,147 +68,36 @@
   </blockquote>
 </details>
 
-## 1.2 Nutritionist Specific Requirements
 
 <details>
-  <summary>1.2.1 Professional Authentication & Verification</summary>
-  <blockquote>
-    <details>
-      <summary>1.2.1.1</summary>
-      - 1.2.1.1 The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
-    </details>
-  </blockquote>
+<summary><b>1.1.2. 👩🏼‍💻 User Interaction in Blogs</b></summary>
+
+<blockquote>
+
+- 1.1.2.1. User should be able to create and publish posts.
+- 1.1.2.2. User should write the content of the posts.
+- 1.1.2.3. User should be able to browse the feed and explore other posts.
+- 1.1.2.4. User should add tags to the post.
+- 1.1.2.5. User should be able to search posts by tag.
+- 1.1.2.6. User should be able to like and comment the posts.
+- 1.1.2.7. User should be able share one's the post.
+
+</blockquote>
+
 </details>
 
 <details>
-  <summary>1.2.2 Recipe Verification Module</summary>
-  <blockquote>
-    <details>
-      <summary>1.2.2.1</summary>
-      - 1.2.2.1 Provide nutritionists with a dedicated interface to review user-submitted recipes.
-    </details>
-    <details>
-      <summary>1.2.2.2</summary>
-      - 1.2.2.2 Include tools for detailed nutritional analysis (e.g., macronutrient and micronutrient breakdown) and cost-per-serving assessments.
-    </details>
-  </blockquote>
+<summary><b>1.1.3. 😷 Nutritionist Interaction</b></summary>
+
+<blockquote>
+
+- 1.1.2.0. Nutritionists can do all actions mentioned for (1.1.2.)User Interaction.
+- 1.1.2.1. The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
+- 1.1.2.2 Provide nutritionists with a dedicated interface to review user-submitted recipes.
+  - 1.1.2.2.1.1. Interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines should be integrated.
+- 1.1.2.3. Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+</blockquote>
 </details>
-
-<details>
-  <summary>1.2.3 Advanced Nutritional Analysis Tools</summary>
-  <blockquote>
-    <details>
-      <summary>1.2.3.1</summary>
-      - 1.2.3.1 Integrate interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines.
-    </details>
-  </blockquote>
-</details>
-
-<details>
-  <summary>1.2.4 Expert-Verified Badge System</summary>
-  <blockquote>
-    <details>
-      <summary>1.2.4.1</summary>
-      - 1.2.4.1 Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
-    </details>
-  </blockquote>
-</details>
-
-## 1.3 Basic User Specific Requirements
-
-<details>
-  <summary>1.3.1 Meal Plan Creation & Management</summary>
-  <blockquote>
-    <details>
-      <summary>1.3.1.1</summary>
-      - Provide the ability to create and manage meal plans.
-    </details>
-    <details>
-      <summary>1.3.1.2</summary>
-      - The planner should allow users to create meal plans within a specified budget.
-    </details>
-    <details>
-      <summary>1.3.1.3</summary>
-      - The system should take dietary restrictions into account.
-    </details>
-    <details>
-      <summary>1.3.1.4</summary>
-      - Allow meals to be edited and customized.
-    </details>
-  </blockquote>
-</details>
-
-<details>
-  <summary>1.3.2 Shopping List & Ingredient Management</summary>
-  <blockquote>
-    <details>
-      <summary>1.3.2.1</summary>
-      - Include a feature that automatically displays ingredients and generates a relevant shopping list.
-    </details>
-    <details>
-      <summary>1.3.2.2</summary>
-      - Users should be able to add or remove items from the generated shopping list as needed.
-    </details>
-    <details>
-      <summary>1.3.2.3</summary>
-      - The quantity of each item on the shopping list must be adjustable.
-    </details>
-    <details>
-      <summary>1.3.2.4</summary>
-      - Updating an item's quantity should immediately update the total cost of the shopping list.
-    </details>
-    <details>
-      <summary>1.3.2.5</summary>
-      - Display nutritional values in the shopping list.
-    </details>
-  </blockquote>
-</details>
-
-
-<details>
-  <summary>1.3.3 Nutritional Analysis</summary>
-  <blockquote>
-    <details>
-      <summary>1.3.3.1</summary>
-      - The system could provide a general nutritional breakdown.
-    </details>
-  </blockquote>
-</details>
-
-<details>
-   <summary>1.3.4 Forum and Blog </summary>
-   <blockquote>
-    <details>
-      <summary>1.3.4.1</summary>
-      - The user should create and publish posts.
-    </details>
-     <details>
-      <summary>1.3.4.2</summary>
-      - The user should write the content of the posts.
-    </details>
-    <details>
-      <summary>1.3.4.3</summary>
-      - The user should browse the feed and explore other posts.
-    </details>
-    <details>
-      <summary>1.3.4.4</summary>
-      - The user should add tags to the post.
-    </details>
-    <details>
-      <summary>1.3.4.5</summary>
-      - The user should search posts by tag.
-    </details>
-     <details>
-      <summary>1.3.4.6</summary>
-      - The user should like and comment the posts.
-    </details>
-    <details>
-      <summary>1.3.4.1</summary>
-      - The user should share the post.
-    </details>
-  </blockquote>
-</details>
-
 
 ## 2. Non-Functional Requirements
 <details>
