@@ -1,6 +1,6 @@
 ---
 
-# Forum and Blog
+# Blog
 
 ### Persona & Story:  
 - Sarah is a 25-year-old recent college graduate who is passionate about finding and sharing budget-friendly food options. She frequently engages in online discussions about meal planning, nutrition, and grocery savings. Sarah is looking for an interactive forum where she can create posts, explore discussions, and interact with a community interested in affordable and healthy eating.
