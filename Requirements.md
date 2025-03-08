@@ -175,6 +175,40 @@
   </blockquote>
 </details>
 
+<details>
+   <summary>1.3.4 Forum and Blog </summary>
+   <blockquote>
+    <details>
+      <summary>1.3.4.1</summary>
+      - The user should create and publish posts.
+    </details>
+     <details>
+      <summary>1.3.4.2</summary>
+      - The user should write the content of the posts.
+    </details>
+    <details>
+      <summary>1.3.4.3</summary>
+      - The user should browse the feed and explore other posts.
+    </details>
+    <details>
+      <summary>1.3.4.4</summary>
+      - The user should add tags to the post.
+    </details>
+    <details>
+      <summary>1.3.4.5</summary>
+      - The user should search posts by tag.
+    </details>
+     <details>
+      <summary>1.3.4.6</summary>
+      - The user should like and comment the posts.
+    </details>
+    <details>
+      <summary>1.3.4.1</summary>
+      - The user should share the post.
+    </details>
+  </blockquote>
+</details>
+
 
 ## 2. Non-Functional Requirements
 <details>
