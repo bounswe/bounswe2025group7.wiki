@@ -1,4 +1,4 @@
-%%{init: {'theme': 'default'}}%%
+```%%{init: {'theme': 'default'}}%%
 usecaseDiagram
     actor RegisteredUser as RU
-    RU --> (Access Meal Planner)
+    RU --> (Access Meal Planner)```
