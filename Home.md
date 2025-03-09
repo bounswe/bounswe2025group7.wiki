@@ -73,7 +73,7 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Basic-User-Scenario">Basic User Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Nutiritionist-User-Scenario">Nutritionist Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Unregistered-User-Scenario,-Mark">Unregistered User Scenario</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Forum-User-Scenario">Forum User Scenario</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Blog-Scenario">Forum User Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Browsing-Meal-Recipes-Scenario">Browsing Meal Recipes Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Searching-Budget-Grocery-Scenario">Searching Budget Grocery Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Using-Meal-Planner-By-Registered-User">Using Meal Planner By Registered User</a></li>
