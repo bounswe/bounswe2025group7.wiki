@@ -24,19 +24,19 @@ Ava is a registered user who has recently transitioned to a vegetarian diet due 
 Upon logging in, Ava navigates to the **Meal Planner** section from the main menu. She selects **Create New Plan** to start organizing her upcoming week’s meals.
 
 ### 2. Set Budget and Dietary Restrictions
-Ava specifies her weekly grocery budget and confirms her vegetarian preference with a **dairy-free** restriction. The meal planner applies these filters to generate suitable recipes.
+Ava specifies her weekly grocery budget and confirms her vegetarian preference with a dairy-free restriction. The meal planner applies these filters to generate suitable recipes.
 
 ### 3. Review Suggested Meal Options
 The system presents a selection of budget-friendly vegetarian meals, indicating their estimated costs per serving. Ava views the meals side-by-side, comparing them based on price and included nutritional breakdowns (e.g., calorie count, protein, and vitamins).
 
 ### 4. Customize the Meal Plan
-Ava notices one of the suggested dinner recipes includes a yogurt-based sauce. Because she’s avoiding dairy, she opts to **edit this recipe**—substituting yogurt with a dairy-free alternative. The planner automatically updates the recipe cost and nutrition details.
+Ava notices one of the suggested dinner recipes includes a yogurt-based sauce. Because she’s avoiding dairy, she opts to edit this recipe—substituting yogurt with a dairy-free alternative. The planner automatically updates the recipe cost and nutrition details.
 
 ### 5. Finalize and Generate the Shopping List
-After customizing her meal plan, Ava clicks **Generate Shopping List**. The system compiles a detailed list of all required ingredients, along with their prices and key nutritional information (like fiber, fats, and vitamins).
+After customizing her meal plan, Ava clicks Generate Shopping List. The system compiles a detailed list of all required ingredients, along with their prices and key nutritional information (like fiber, fats, and vitamins).
 
 ### 6. Export for Printing
-Satisfied with her plan, Ava **exports** the shopping list to a PDF format, which she can print or keep on her smartphone for easy reference while shopping.
+Satisfied with her plan, Ava exports the shopping list to a PDF format, which she can print or keep on her smartphone for easy reference while shopping.
 
 ---
 
