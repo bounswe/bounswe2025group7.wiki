@@ -38,7 +38,7 @@
 | 2 | [Blog Scenario Mockup #46](https://github.com/bounswe/bounswe2025group7/issues/46)| Burak Korkmaz| ----| #46|
 | 3 | [Class Diagram Meeting](https://github.com/bounswe/bounswe2025group7/issues/47)| Burak Korkmaz| ---- | #47|
 | 4 | [SUML Use Case Diagram](https://github.com/bounswe/bounswe2025group7/issues/48)| Duran Kaan Altın | ---- | #48 |
-| 5 | [Mockup of Browsing Meal Recipes Scenario](https://github.com/bounswe/bounswe2025group7/issues/49)| Duran Kaan Altın | ---- | #49 |
+| 5 | [Mockup of Browsing Meal Recipes Scenario](https://github.com/bounswe/bounswe2025group7/issues/49)| Dağlar Eren Tekşen | ---- | #49 |
 | 6 | [Mockup nutritionist scenerio](https://github.com/bounswe/bounswe2025group7/issues/50)| Hasan Arda Güneş| ---- | #50|
 | 7 | [Mockup of Using Meal Planner By Registered User Scenario](https://github.com/bounswe/bounswe2025group7/issues/51)| Kerem Bozkurt| ---- | #51 |
 
