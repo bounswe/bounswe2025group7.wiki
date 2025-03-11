@@ -2,33 +2,29 @@
 
 ## Glossary 
 <details>
-    <summary><b>Glossary</b></Glossary for Recipe Sharing Platform
+
+
 - Non-Registered User: A user who does not have an account; they can browse recipes but cannot save, like, comment, or share them.  
 - Registered User: A user who has created an account using an email and password, gaining access to additional features such as saving, liking, sharing, and commenting on recipes.  
 - User Account: The credentials and associated data a registered user creates during registration, enabling them to log in, manage their profile, and interact with platform features.  
 - Base User: A standard registered user who can save, like, share, comment on recipes, and create their own recipes.  
 - Nutritionist: A specialized registered user who can create and verify health-focused recipes, provide dietary recommendations, and contribute expert insights.  
 - Admin User: A designated registered user responsible for managing platform content, moderating user activity, reviewing reports, and ensuring compliance with platform policies.  
-- Profile: The personal page of a registered user displaying their saved recipes, liked recipes, dietary preferences, and profile picture.  
+- Profile: The personal page of a registered user displaying their saved recipes, liked recipes, dietary preferences, and profile information.  
 - Recipe: A structured entry containing ingredients, preparation steps, cooking time, and images that registered users can create, browse, save, and share.  
-- Recipe Category: A predefined classification system for organizing recipes (e.g., vegetarian, dessert, breakfast, gluten-free).  
+- Post: An entry that includes a recipe and comments, likes. 
+- Recipe Category: A predefined classification system for organizing recipes (e.g., vegetarian, dessert, breakfast, etc.).  
 - Save Recipe: A feature allowing registered users to bookmark recipes for easy access later.  
 - Like Recipe: A feature enabling registered users to express appreciation for a recipe, influencing its popularity ranking.  
 - Share Recipe: A functionality that allows users to distribute recipes via social media, direct links, or within the platform.  
 - Comment: A section under each recipe where registered users can leave reviews, tips, or feedback.  
 - Rating: A system where users can rate recipes (e.g., 1 to 5 stars) to provide feedback and help others find quality content.  
 - Search: A functionality enabling users to find recipes based on keywords, ingredients, categories, or dietary preferences.  
-- Filter: A tool allowing users to narrow down recipe searches based on criteria such as preparation time, difficulty level, or ingredient type.  
-- Trending Recipes: A dynamically updated list showcasing the most liked or popular recipes based on user engagement.  
-- Featured Recipes: A selection of highlighted recipes, either curated by admins or algorithmically promoted based on popularity.  
-- Moderator: An admin user responsible for monitoring content, reviewing reports, and taking actions such as removing inappropriate recipes or comments.  
-- Report: A system feature allowing registered users to flag recipes or comments as inappropriate, misleading, or offensive, subject to moderator review.  
+- Filter: A tool allowing users to narrow down recipe searches based on criteria such as preparation time, difficulty level, or ingredient type. 
 - Tagging: A feature that allows registered users to add keywords to recipes to improve discoverability and content organization.  
 - Meal Planner: A tool that enables registered users to create personalized meal plans by selecting recipes for specific days of the week.  
 - Shopping List: A feature that automatically generates a grocery list based on the ingredients required for selected recipes.  
-- Dietary Preferences: User-defined settings that customize recipe recommendations based on dietary needs (e.g., vegan, keto, nut-free).  
-- Cooking Mode: A step-by-step guided mode that helps registered users follow recipes without distractions.  
-- KVKK (Kişisel Verileri Koruma Kanunu): Turkey’s Personal Data Protection Law, regulating how personal data is collected, stored, and processed, ensuring user privacy and security.  
+- Dietary Preferences: User-defined settings that customize recipe recommendations based on dietary needs (e.g., vegan, keto, nut-free). Also they are indicated by tags.
 </details>
 
 ---
