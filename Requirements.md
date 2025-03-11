@@ -8,7 +8,7 @@
 **Unregistered User:**
 </details>
 
-
+---
 ## 1. Functional Requirements
 ### 1.1 User Requirements
 <details>
@@ -105,14 +105,14 @@
 </details>
 <details><summary><b>1.2.4. 🛠️ Tools and Features</b></summary>
 
-> - 1.2.4.1 Display nutritional values(glossary) in the shopping list.
-> - 1.2.4.2 Nutrition tips should be integrated with budget meal planner.
+> - 1.2.4.1. Display nutritional values(glossary) in the shopping list.
+> - 1.2.4.2. Nutrition tips should be integrated with budget meal planner.
 </details>
  
 
  
  
-
+---
 
 ## 2. Non-Functional Requirements
 <details>
@@ -131,9 +131,23 @@
   <summary><b>2.2 🔏 Privacy</b></summary>
   <blockquote>
     
-- 2.2.1. Ethical concerns must be considered, so system must follow the rules defined by [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Yönetmeliği)/[KVKK](https://tr.wikipedia.org/wiki/Kişisel_Verileri_Koruma_Kurumu).
+  - 2.2.1. Ethical concerns must be considered, so system must follow the rules defined by [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Yönetmeliği)/[KVKK](https://tr.wikipedia.org/wiki/Kişisel_Verileri_Koruma_Kurumu).
   -  2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
   - 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
   - 2.2.1.3 If any change happens in the policy, users must be notified about it.
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>2.3 🔐 Security</b></summary>
+  
+  > - 2.3.1. The system shall implement multi-factor authentication (MFA) for users with higher privileges, such as nutritionists, to add an extra layer of security to sensitive actions.
+</details>
+
+<details>
+  <summary><b>2.4 🏎 Performance and Scalability</b></summary>
+  <blockquote>
+
+  - 2.4.1. The system should handle at least 1,000 concurrent users without significant degradation in performance, ensuring smooth operation during peak usage.
   </blockquote>
 </details>
