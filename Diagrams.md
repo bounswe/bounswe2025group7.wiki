@@ -1,5 +1,5 @@
-**UML Diagram
+## UML Diagram
 
-**Class Diagram
+## Class Diagram
 
-**Sequence Diagram
+## Sequence Diagram
