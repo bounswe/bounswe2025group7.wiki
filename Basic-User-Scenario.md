@@ -37,4 +37,9 @@
 - *0.1.3.* Enable users to export their shopping lists for printing.
 - *0.1.4.* Display nutritional values(glossary) in the shopping list.
 
+---
+
+## Mockup:
+
+<img src="https://github.com/user-attachments/assets/6ecfaae3-bfc3-415e-9d55-58fbfdfb1373" width="450px" height="600px" />|<img src="https://github.com/user-attachments/assets/aae563ca-857d-42fb-9587-7e8a734d8783" width="450px" height="600px" />
 
