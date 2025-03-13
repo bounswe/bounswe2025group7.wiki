@@ -91,6 +91,8 @@
 <ul>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Diagrams#uml-use-case-diagram">Use Case Diagram</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Diagrams#uml-class-diagram">Class Diagram</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Diagrams#uml-sequence-diagram">Sequence Diagram</a></li>
+
 </ul>
 </details>
 
