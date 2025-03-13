@@ -52,3 +52,21 @@ Satisfied with her plan, Ava exports the shopping list to a PDF format, which sh
   
 - **0.1.4 Display nutritional values (glossary) in the shopping list**  
   The generated shopping list includes key nutrition facts, such as calorie counts and essential nutrients.
+
+
+## Mockup:
+
+![WhatsApp Image 2025-03-13 at 22 59 11](https://github.com/user-attachments/assets/87507c84-c085-4d51-9c51-44ca1de84fa5)
+![WhatsApp Image 2025-03-13 at 22 59 11 (1)](https://github.com/user-attachments/assets/6c9a0db3-9f22-4aca-9d77-2d30bff9345a)
+![WhatsApp Image 2025-03-13 at 22 59 11 (2)](https://github.com/user-attachments/assets/bfd85580-7c93-40c5-9b64-d2e9aeff5964)
+
+
+![WhatsApp Image 2025-03-13 at 22 59 11 (3)](https://github.com/user-attachments/assets/d73c2167-2be0-4754-80bc-c3d9f5a64ef7)
+![WhatsApp Image 2025-03-13 at 22 59 12](https://github.com/user-attachments/assets/9b2f2bd8-6cb1-4aa6-8b37-8fbe83adfb68)
+
+
+![WhatsApp Image 2025-03-13 at 22 59 12 (1)](https://github.com/user-attachments/assets/95abfc60-0b87-4eae-a0b0-b2e7e6af87ba)
+
+
+
+
