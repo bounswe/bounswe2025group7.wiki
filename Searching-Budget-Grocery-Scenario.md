@@ -41,3 +41,37 @@
 > - 0.1.3 Export Shopping Lists: Liam can export his curated grocery list for printing and use.
 > - 0.1.4 Display Nutritional Values: Nutritional information is displayed alongside grocery items to aid in decision making.
 
+---
+
+## Mockup
+
+<img 
+  src="https://github.com/user-attachments/assets/be2ab9ab-ad06-4265-9669-0f285556e850"
+  alt="Mockup 1"
+  width="400"
+  style="display:inline-block; margin-right: 10px;"
+/>
+<img 
+  src="https://github.com/user-attachments/assets/a62567cd-aa23-471f-a8dd-fa265fa3dcd0"
+  alt="Mockup 2"
+  width="400"
+  style="display:inline-block;"
+/>
+<img 
+  src="https://github.com/user-attachments/assets/1f380679-690f-4246-8bd4-b917874902fd"
+  alt="Mockup 3"
+  width="400"
+  style="display:inline-block;"
+/>
+<img 
+  src="https://github.com/user-attachments/assets/b7159f2e-b397-4966-b0db-d4bb486d00bd"
+  alt="Mockup 4"
+  width="400"
+  style="display:inline-block;"
+/>
+<img 
+  src="https://github.com/user-attachments/assets/9c83e6ed-c854-4239-9893-bdacb1cb44d6"
+  alt="Mockup 5"
+  width="400"
+  style="display:inline-block;"
+/>
