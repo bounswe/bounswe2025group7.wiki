@@ -86,6 +86,7 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Browsing-Meal-Recipes-Scenario">Browsing Meal Recipes Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Searching-Budget-Grocery-Scenario">Searching Budget Grocery Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Using-Meal-Planner-By-Registered-User">Using Meal Planner By Registered User</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Sharing-Meal-Recipe-Scenario">Sharing Meal Recipe Scenario</a></li>
 
 </ul>
 </details>
