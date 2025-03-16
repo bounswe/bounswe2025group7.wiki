@@ -50,3 +50,6 @@
 > - 0.2.1. Community Meal-Sharing: Users shall be able to save, share, and modify recipes.
 > - 0.2.2. Filtering Options: Users shall be able to filter shared meals based on diet preference, ingredients, cost, and user ratings.
 > - 0.2.3. Community Engagement: The platform supports recipe ratings, reviews, and comments to foster community interaction.
+
+## Mock-up
+![WhatsApp Image 2025-03-16 at 20 07 24_f4c2ae34](https://github.com/user-attachments/assets/de0effc5-f91f-4616-b1aa-3fafbe92a4bc)
