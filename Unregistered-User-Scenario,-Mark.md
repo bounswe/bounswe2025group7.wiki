@@ -97,3 +97,30 @@
 
 - 1.1.1.1.5. Guest shall pass email verfication as last step of signup.
 </blockquote>
+
+---
+
+
+## Mock-up
+
+1. Mark opens app and sees landing page.
+
+<img width="1143" alt="mockup-unreg-landing copy" src="https://github.com/user-attachments/assets/95eadfaf-1d85-4b99-9a5d-0225d54a78d5" />
+
+2. Mark clicks sigin button and then signup because he doesn't have an account.
+
+<img width="1146" alt="mockup-unreg-signin copy" src="https://github.com/user-attachments/assets/9b99aa95-6567-4b1b-988b-573c071fedcd" />
+
+3. Mark fills required information and accepts policy of app.
+
+<img width="1146" alt="mockup-unreg-signup-2" src="https://github.com/user-attachments/assets/b6d44403-052a-4b4a-b215-8bd308856833" />
+
+4. Mark types verification code sent to email he entered in signup form.
+
+<img width="1146" alt="mockup-unreg-verif copy" src="https://github.com/user-attachments/assets/364e6933-ed25-4206-a6a9-47e4db81aefa" />
+
+5. If verification succeeds after entering code from email, he will be able to log in with his newly created account.
+
+<img width="1146" alt="mockup-unreg-verif-success copy" src="https://github.com/user-attachments/assets/e7f45bfa-83e1-4e5b-988b-5ade58739d9e" />
+
+
