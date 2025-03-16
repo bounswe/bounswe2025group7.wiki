@@ -1,6 +1,6 @@
-# **📖 Wiki of Group #7**
+# CMPE 352 Group 7 - 2025 Spring
 
-## [🏡 Home](https://github.com/bounswe/bounswe2025group7/wiki)
+
 
 ## 🎓 Group Members
 <details>
@@ -59,6 +59,15 @@
 
 <li>
 <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-With-Assistant-%231-‐-3rd-March-2025" > Meeting With Assistant #1 - 3rd March 2025 </a>
+
+<li>
+<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%234-%E2%80%90-9th-March-2025" > Meeting #4 - 9th March 2025 </a>
+</li>
+
+<li>
+<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-With-Assistant-%232-%E2%80%90-13rd-March-2025"> Meeting with Assistant #2 - 13th March 2025 </a>
+</li>
+
 </li>
 
 </ul>
@@ -78,6 +87,7 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Searching-Budget-Grocery-Scenario">Searching Budget Grocery Scenario</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Using-Meal-Planner-By-Registered-User">Using Meal Planner By Registered User</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Sharing-Meal-Recipe-Scenario">Sharing Meal Recipe Scenario</a></li>
+
 </ul>
 </details>
 
@@ -87,12 +97,11 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%94%80-UML-Diagrams#uml-use-case-diagram">Use Case Diagram</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%94%80-UML-Diagrams#uml-class-diagram">Class Diagram</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%94%80-UML-Diagrams#uml-sequence-diagram">Sequence Diagram</a></li>
+
 </ul>
 </details>
 
 ## [🤔 Elicitation Questions](https://github.com/bounswe/bounswe2025group7/wiki/%F0%9F%A4%94-Elicitation-Questions) 
-
-
 
 ## 📑 Templates
 <details>
