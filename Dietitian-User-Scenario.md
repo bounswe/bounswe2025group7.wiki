@@ -28,3 +28,7 @@
 -1.5.2. The system must support a secure authentication process for dietitians, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
 
 -1.5.3. Dietitians can rate the healthiness of the recipe.
+
+# *Mockup:* 
+
+![Diet](https://github.com/user-attachments/assets/63c24e8f-d6b8-4518-875c-68265f51e938)
