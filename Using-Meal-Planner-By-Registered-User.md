@@ -41,17 +41,9 @@ Satisfied with her plan, Ava exports the shopping list to a PDF format, which sh
 ---
 
 ## Requirements Covered
-- **0.1.1 Planner should be able to generate and compare budget-friendly meal options**  
-  Ava sees cost comparisons for each suggested recipe before finalizing her choices.
-  
-- **0.1.2 Planner should allow users to create and edit meal plans, with restrictions, based on their diet**  
-  Ava tailors her meal plan to be dairy-free and adjusts recipes as needed.
-  
-- **0.1.3 Enable users to export their shopping lists for printing**  
-  Ava exports her shopping list into a printable PDF for convenient use in-store.
-  
-- **0.1.4 Display nutritional values (glossary) in the shopping list**  
-  The generated shopping list includes key nutrition facts, such as calorie counts and essential nutrients.
+
+- **1.2.1. Planner should be able to generate and compare meal options, considering restrictions imposed**
+- **1.2.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.**
 
 
 ## Mockup:
