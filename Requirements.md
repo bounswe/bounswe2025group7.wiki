@@ -29,7 +29,7 @@
 
 ---
 ## 1. Functional Requirements
-### 1.1 User Requirements
+## 1.1 User Requirements
 <details>
   <summary><b>1.1.1. 🔑 Authentication</b></summary>
 
@@ -37,7 +37,7 @@
   <details>
   <summary>1.1.1.1. Signup</summary>
 
-> - 1.1.1.1.1. Guests(glossary) shall agree to the privacy policy and terms&conditions.
+> - 1.1.1.1.1. Guests shall agree to the privacy policy and terms&conditions.
 > - 1.1.1.1.2. Guests shall create signup, if they already have an account.
 > - 1.1.1.1.3. To signup guests shall enter unique username, unregistered email and a password.
 > - 1.1.1.1.4. Signup should be possible through Facebook or Gmail.
@@ -55,82 +55,61 @@
   
   > - 1.1.1.3.1 Users shall be able to log out.  
   </details>
-  
   <details>
   <summary>1.1.1.3. Password Recovery / Change Password</summary>
-
-
 > - 1.1.1.3.1. Users shall provide their email and confirm recovery by entering verfication code they received.
 > - 1.1.1.3.2. New password should not contain previous password.
   </details>
   </blockquote>
 </details>
 
-
-<details>
-<summary><b>1.1.2. 👩🏼‍💻 User Interaction in Blogs</b></summary>
-
-<blockquote>
-
-- 1.1.2.1. User should be able to create and publish posts.
-- 1.1.2.2. User should write the content of the posts.
-- 1.1.2.3. User should be able to browse the feed and explore other posts.
-- 1.1.2.4. User should add tags to the post.
-- 1.1.2.5. User should be able to search posts by tags.
-- 1.1.2.6. User should be able to like and comment the posts.
-- 1.1.2.7. User should be able save and share one's the post.
-  <details><summary>🛂 1.1.2.9 Moderation</summary>
-
-   - 1.1.2.8.1. There should be content moderation over users, preventing: <b>misinformation</b> or <b>inappropriate content</b> in shared recipes.
-</details>
-</blockquote>
-
-
 </details>
 
-<details>
-<summary><b>1.1.3. 😷 Nutritionist Interaction</b></summary>
 
-<blockquote>
+## 1.2 Meal Planner
 
-- 1.1.2.0. Nutritionists can do all actions mentioned for (1.1.2.)User Interaction.
-- 1.1.2.1. The system must support a secure authentication process for nutritionists, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
-- 1.1.2.2 Provide nutritionists with a dedicated interface to review user-submitted recipes.
-  - 1.1.2.2.1.1. Interactive nutrient breakdown charts and comparison tools to align recipes with dietary guidelines should be integrated.
-- 1.1.2.3. Automatically assign an “Expert Verified” badge to recipes that have been reviewed and approved by a certified nutritionist.
+#### 1.2.1. Planner should be able to generate and compare meal options, considering restrictions imposed
+#### 1.2.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.
 
-  <details><summary>🛂 1.1.2.4. Moderation</summary>
+## 1.3 Blog
 
-    - 1.1.2.4.1. Moderation should review and approve process for submitted tips.
-  </details>
-</blockquote>
-</details>
+#### 1.3.1. User should be able to create and publish posts.
+#### 1.3.2. User should write the content of the posts.
+#### 1.3.3. User should be able to browse the feed and explore other posts.
+#### 1.3.4. User should add tags to the post.
+#### 1.3.5. User should be able to search posts by tags.
+#### 1.3.6. User should be able to like and comment the posts.
+#### 1.3.7. User should be able save and share one's the post.
 
-### 1.2 Meal Planner
-<details><summary><b>1.2.1. 📊 Generating Plan</b></summary>
+## 1.4 Shopping List
 
-> - 1.2.1.1. Planner should be able to generate and compare meal options, considering resitrictions imposed
-> - 1.2.1.2. Planner should allow users to impose or remove restrictions for next generated list.
+#### 1.4.1. Include a feature that automatically displays ingredients and generates a relevant shopping list.
+#### 1.4.2. Users should be able to add or remove items from the generated shopping list as needed.
+#### 1.4.3. Display nutritional values in the shopping list.
+#### 1.4.4. Users to export their shopping lists for printing.
 
-</details>
-<details><summary><b>1.2.2. ✏️ Editing Plan</b></summary>
 
- > - 1.2.2.1. Planner should allow users to create and edit meal plans, with restrictions, 
- based on their diet.
-</details>
-<details><summary><b>1.2.3. 🌐 Sharing Plan</b></summary>
+## 1.5 Dietitian
 
-> - 1.2.3.1. Enable users to export their shopping lists for printing.
-</details>
-<details><summary><b>1.2.4. 🛠️ Tools and Features</b></summary>
+#### 1.5.1. Dietitians can do all User Interaction.
+#### 1.5.2. The system must support a secure authentication process for dietitians, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
+#### 1.5.3. Dietitians can rate the healthiness of the recipe.
 
-> - 1.2.4.1. Display nutritional values(glossary) in the shopping list.
-> - 1.2.4.2. Nutrition tips should be integrated with budget meal planner.
-</details>
- 
+## 1.6 Recipe
 
- 
- 
+#### 1.6.1. User should create a recipe.
+#### 1.6.2. Recipe should includes a title, photo, ingredients, nutrition values, tag, type, instructions and cost.
+#### 1.6.3. User should add recipe to meal planner.
+#### 1.6.4. User should browse recipe by title, ingredient, tag, and type.
+#### 1.6.5. User should share recipe.
+#### 1.6.6. User should edit their own recipes.
+#### 1.6.7. User should rate the easiness of the recipe.
+
+## 1.7 Badges
+
+#### 1.7.1. User can have badges.
+#### 1.7.2. User can be rewarded based on some challenge, achievements and streak.
+
 ---
 
 ## 2. Non-Functional Requirements
@@ -160,7 +139,7 @@
 <details>
   <summary><b>2.3 🔐 Security</b></summary>
   
-  > - 2.3.1. The system shall implement multi-factor authentication (MFA) for users with higher privileges, such as nutritionists, to add an extra layer of security to sensitive actions.
+  > - 2.3.1. The system shall implement multi-factor authentication (MFA) for users with higher privileges, such as dietitians, to add an extra layer of security to sensitive actions.
 </details>
 
 <details>
