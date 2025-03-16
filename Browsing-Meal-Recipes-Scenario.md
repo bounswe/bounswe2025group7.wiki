@@ -47,9 +47,10 @@
 ---
 
 ## Requirements Covered
-> - 0.2.1. Community Meal-Sharing: Users shall be able to save, share, and modify recipes.
-> - 0.2.2. Filtering Options: Users shall be able to filter shared meals based on diet preference, ingredients, cost, and user ratings.
-> - 0.2.3. Community Engagement: The platform supports recipe ratings, reviews, and comments to foster community interaction.
+> - 1.3.3. User should be able to browse the feed and explore other posts.
+> - 1.6.2. Recipe should includes a title, photo, ingredients, nutrition values, tag, type, instructions and cost.
+> - 1.6.4. User should browse recipe by title, ingredient, tag, and type.
+
 
 ## Mock-up
 ![WhatsApp Image 2025-03-16 at 20 07 24_f4c2ae34](https://github.com/user-attachments/assets/de0effc5-f91f-4616-b1aa-3fafbe92a4bc)
