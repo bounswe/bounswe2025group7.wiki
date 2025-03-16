@@ -8,6 +8,7 @@
 - **Base User:** A standard registered user who can save, like, share, comment on recipes, and create their own recipes.  
 - **Dietitian:** A specialized registered user who can create and verify health-focused recipes, provide dietary recommendations, and contribute expert insights.  
 - **Admin User:** A designated registered user responsible for managing platform content, moderating user activity, reviewing reports, and ensuring compliance with platform policies.  
+- **Market User:** A registered user who represents a grocery store, supermarket, or food supplier. They can list ingredients, offer discounts, and link products to recipes for users to purchase.
 - **Profile:** The personal page of a registered user displaying their saved recipes, liked recipes, dietary preferences, and profile information.  
 - **Recipe: **A structured entry containing ingredients, preparation steps, cooking time, and images that registered users can create, browse, save, and share.  
 - **Post:** An entry that includes a recipe and comments, likes. 
