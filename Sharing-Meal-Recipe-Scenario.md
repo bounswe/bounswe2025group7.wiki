@@ -61,10 +61,12 @@ Requirement | Coverage
 0.3.2 Community Interaction | ✅ Users can comment on and rate shared recipes
 0.3.3 Recipe Modification | ✅ Users can update recipes based on feedback
 
-![image](https://github.com/user-attachments/assets/b4b297e9-f56e-430f-b030-6a301529cda9)
 
 
 <p><strong>Conclusion</strong><br>
 This scenario effectively supports users like Emma in <strong>sharing their home-cooked meals</strong>, contributing to a rich and engaging recipe library. By fostering <strong>community interaction and iterative recipe improvement</strong>, the platform enhances user engagement and promotes a collaborative cooking experience.</p></body></html><!--EndFragment-->
+
+## Mockup
+![image](https://github.com/user-attachments/assets/b4b297e9-f56e-430f-b030-6a301529cda9)
 </body>
 </html>
