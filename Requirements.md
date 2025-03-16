@@ -1,9 +1,7 @@
 # Draft Requirements
 
-## Glossary 
+# Glossary 
 <details>
-
-
 - **Non-Registered User:** A user who does not have an account; they can browse recipes but cannot save, like, comment, or share them.  
 - **Registered User:** A user who has created an account using an email and password, gaining access to additional features such as saving, liking, sharing, and commenting on recipes.  
 - **User Account:** The credentials and associated data a registered user creates during registration, enabling them to log in, manage their profile, and interact with platform features.  
@@ -30,8 +28,9 @@
 </details>
 
 ---
+# Requirements
 ## 1. Functional Requirements
-## 1.1 User Requirements
+### 1.1 User Requirements
 <details>
   <summary><b>1.1.1. 🔑 Authentication</b></summary>
 
@@ -68,7 +67,7 @@
 </details>
 
 
-## 1.2 Meal Planner
+### 1.2 Meal Planner
 
 #### 1.2.1. Planner should be able to generate and compare meal options, considering restrictions imposed
 #### 1.2.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.
