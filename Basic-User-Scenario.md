@@ -30,12 +30,17 @@
 - This scenario uses real data insights and typical usage metrics to illustrate how a basic user like John might experience and engage with our healthy and budget-friendly meal planning app.
 ---
 # Requirements Covered: 
-- *0.1.1.* Planner should be able to generate and compare budget-friendly meal options.
-- *0.1.2.* Planner should allow users to create and edit meal plans, with restrictions, based on their diet and budget.
-    - The quantity of each item on the shopping list must be adjustable.
-    - Updating an item's quantity should immediately update the total cost of the shopping list.
-- *0.1.3.* Enable users to export their shopping lists for printing.
-- *0.1.4.* Display nutritional values(glossary) in the shopping list.
+- 1.1.1.1: Signup (and later Login, Logout, Password Recovery/Change Password).
+- 1.2.1: Planner should be able to generate and compare meal options, considering restrictions imposed
+- 1.2.2: Planner should allow users to create and edit meal plans, with restrictions, based on their diet.
+- 1.4.1. Include a feature that automatically displays ingredients and generates a relevant shopping list.
+- 1.4.2. Users should be able to add or remove items from the generated shopping list as needed.
+- 1.4.3. Display nutritional values in the shopping list.
+- 1.4.4. Users to export their shopping lists for printing.
+- 1.6.1: User can create a recipe.
+- 1.6.2: Recipe includes essential details like cost and nutritional values.
+- 1.6.3. User should add recipe to meal planner.
+- 1.6.4. User should browse recipe by title, ingredient, tag, and type.
 
 ---
 
