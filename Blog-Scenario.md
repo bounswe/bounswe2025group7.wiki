@@ -22,18 +22,13 @@
 ### Scenario:  
 
 - **Step 1:**  
-  - **Action:** Sarah opens the forum and sees a homepage featuring trending and recent discussions on budget-friendly meal planning. A banner highlights the key topics, such as “Best Grocery Deals This Week” and “Healthy Meals Under $5.”  
-  - **Details (Optional):** Internal analytics show that first-time users typically spend 5–10 minutes browsing existing posts before engaging with content.
+  - **Action:** She navigates to the "Create Post" section, writes a detailed post about her latest grocery haul and meal prep strategies, and adds relevant tags such as "budget meals" and "meal prep."  
+  - **Details (Optional):** The system suggests trending tags based on her post content. 
 
 - **Step 2:**  
-  - **Action:** She navigates to the "Create Post" section, writes a detailed post about her latest grocery haul and meal prep strategies, and adds relevant tags such as "budget meals" and "meal prep."  
-  - **Details (Optional):** The system suggests trending tags based on her post content. Posts with relevant tags receive 40% more engagement than those without.
+  - **Action:** Sarah explores other posts by searching relevant tags and scrolling through the forum feed. She finds a discussion about affordable protein sources and engages by liking and commenting on the post.  
 
 - **Step 3:**  
-  - **Action:** Sarah explores other posts by searching relevant tags and scrolling through the forum feed. She finds a discussion about affordable protein sources and engages by liking and commenting on the post.  
-  - **Details (Optional):** Data shows that 65% of users interact with multiple posts before publishing their own.
-
-- **Step 4:**  
   - **Action:** She shares a helpful post about seasonal produce deals on her social media to help others save money on groceries.  
   - **Details (Optional):** Posts that are shared externally receive a 25% increase in engagement from new users.
 
