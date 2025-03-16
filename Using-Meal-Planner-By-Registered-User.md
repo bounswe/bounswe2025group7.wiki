@@ -44,7 +44,10 @@ Satisfied with her plan, Ava exports the shopping list to a PDF format, which sh
 
 - **1.2.1. Planner should be able to generate and compare meal options, considering restrictions imposed**
 - **1.2.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.**
-
+- **1.4.1. Include a feature that automatically displays ingredients and generates a relevant shopping list.**
+- **1.4.2. Users should be able to add or remove items from the generated shopping list as needed.**
+- **1.4.3. Display nutritional values in the shopping list.**
+- **1.4.4. Users to export their shopping lists for printing.**
 
 ## Mockup:
 
