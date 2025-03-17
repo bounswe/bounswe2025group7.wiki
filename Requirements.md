@@ -59,6 +59,7 @@
   </details>
   <details>
   <summary>1.1.1.3. Password Recovery / Change Password</summary>
+
 > - 1.1.1.3.1. Users shall provide their email and confirm recovery by entering verfication code they received.
 > - 1.1.1.3.2. New password should not contain previous password.
   </details>
