@@ -57,9 +57,9 @@ Emma fills in the required details, including:</p>
 
 Requirement | Coverage
 -- | --
-0.3.1 Recipe Submission | ✅ Users can create, edit, and publish their own recipes
-0.3.2 Community Interaction | ✅ Users can comment on and rate shared recipes
-0.3.3 Recipe Modification | ✅ Users can update recipes based on feedback
+Recipe Submission | ✅ 1.3.1 User should be able to create and publish posts.
+Community Interaction | ✅ 1.3.3. User should be able to browse the feed and explore other posts.
+Recipe Sharing | ✅ 1.6.5. User should share recipe.
 
 
 
