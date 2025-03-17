@@ -40,12 +40,15 @@
 ---
 
 ### Requirements Covered:  
-  - **1.3.4.1:** The user should create and publish posts.  
-  - **1.3.4.2:** The user should write the content of the posts.  
-  - **1.3.4.3:** The user should browse the feed and explore other posts.  
-  - **1.3.4.4:** The user should add tags to the post.  
-  - **1.3.4.5:** The user should search posts by tag.  
-  - **1.3.4.6:** The user should like and comment on posts.  
-  - **1.3.4.7:** The user should share the post.  
+#### 1.3.1. User should be able to create and publish posts.
+#### 1.3.2. User should write the content of the posts.
+#### 1.3.3. User should be able to browse the feed and explore other posts.
+#### 1.3.4. User should add tags to the post.
+#### 1.3.5. User should be able to search posts by tags.
+#### 1.3.6. User should be able to like and comment the posts.
+#### 1.3.7. User should be able save and share one's the post.
 
-<img src = "https://github.com/user-attachments/assets/df3b79ed-7af4-4c96-be1a-0dd8e8c85b65"/>
+<img src = "https://github.com/user-attachments/assets/529f6f7c-eab1-450b-b249-919fe8a7764e"/>
+<img src = "https://github.com/user-attachments/assets/d4fc07be-53e9-4fd9-9239-1d4c11d03a87"/>
+
+
