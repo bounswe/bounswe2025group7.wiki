@@ -123,4 +123,23 @@
 
 <img width="1146" alt="mockup-unreg-verif-success copy" src="https://github.com/user-attachments/assets/e7f45bfa-83e1-4e5b-988b-5ade58739d9e" />
 
+6. After first login user will be required to fill the form.
+
+6.1. Basic Info.
+
+<img width="690" alt="mockup-ilk-login-form-1" src="https://github.com/user-attachments/assets/a285f5b6-b1f6-40fc-839b-0d0691f4161a" />
+
+6.2. Health & Fitness details.
+
+<img width="687" alt="mockup-ilk-login-form-2" src="https://github.com/user-attachments/assets/7a5d32bc-b90d-4c64-9a3c-711ea70b88b1" />
+
+6.3. Tracking details.
+
+<img width="687" alt="mockup-ilk-login-form-3" src="https://github.com/user-attachments/assets/a2d6e734-7aca-4ee4-91e9-aefa60c6eb2d" />
+
+---
+<img width="686" alt="mockup-ilk-login-form-done" src="https://github.com/user-attachments/assets/b5a643f5-0e0a-442e-85d7-2525025e0706" />
+
+
+
 
