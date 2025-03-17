@@ -37,9 +37,12 @@
 ---
 
 ## Requirements Covered
-> - 0.1.1 Meal Planner: The scenario ties in the generation of budget-friendly options by comparing grocery prices.
-> - 0.1.3 Export Shopping Lists: Liam can export his curated grocery list for printing and use.
-> - 0.1.4 Display Nutritional Values: Nutritional information is displayed alongside grocery items to aid in decision making.
+- 1.2.1. Planner should be able to generate and compare meal options, considering restrictions imposed
+- 1.2.2. Planner should allow users to create and edit meal plans, with restrictions, based on their diet.
+- 1.4.1. Include a feature that automatically displays ingredients and generates a relevant shopping list.
+- 1.4.2. Users should be able to add or remove items from the generated shopping list as needed.
+- 1.4.3. Display nutritional values in the shopping list.
+- 1.4.4. Users to export their shopping lists for printing.
 
 ---
 
