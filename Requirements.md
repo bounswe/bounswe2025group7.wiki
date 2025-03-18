@@ -50,6 +50,7 @@
   <summary>1.1.1.2. Login</summary>
 
   > - 1.1.1.2.1. Users shall provide their usernames and passwords to login.
+  > - 1.1.1.2.2. Login should be possible through Facebook or Gmail.
   </details>
 
   <details>
