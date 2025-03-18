@@ -74,30 +74,22 @@
 - This scenario reflects the typical journey of an unregistered user like Mark, emphasizing his exploration phase and the clear value proposition that motivates him to register for full access to healthy meal planning tools.
 ---
 ### Requirements Covered: 
-- Key Requirements
-<blockquote>
-
-- 0.1 Meal Planner
-- 0.2 Community meal-sharing
-- 0.3 Communication with dietitians and experienced home cooks.
-
-</blockquote>
-
 - Signup
-<blockquote>
 
-- 1.1.1.1.1. Guests(glossary) shall agree to the privacy policy and terms&conditions.  
-- 1.1.1.1.2. Guests shall create signup, if they already have an account.
-- 1.1.1.1.3. To signup guests shall enter unique username, unregistered email and a password.
-- 1.1.1.1.4. Signup should be possible through Facebook or Gmail.
-</blockquote> 
+
+> - 1.1.1.1.1. Guests shall agree to the privacy policy and terms&conditions.
+> - 1.1.1.1.2. Guests shall create signup, if they already have an account.
+> - 1.1.1.1.3. To signup guests shall enter unique username, unregistered email and a password.
+> - 1.1.1.1.4. Signup should be possible through Facebook or Gmail.
+
 
 - Email Verification
-<blockquote>
 
-- 1.1.1.1.5. Guest shall pass email verfication as last step of signup.
-</blockquote>
+> - 1.1.1.1.5. Guest shall pass email verfication as last step of signup.
 
+- Login
+> - 1.1.1.2.1. Users shall provide their usernames and passwords to login.
+> - 1.1.1.2.2. Login should be possible through Facebook or Gmail.
 ---
 
 
@@ -139,7 +131,4 @@
 
 ---
 <img width="686" alt="mockup-ilk-login-form-done" src="https://github.com/user-attachments/assets/b5a643f5-0e0a-442e-85d7-2525025e0706" />
-
-
-
 
