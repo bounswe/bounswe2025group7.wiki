@@ -17,6 +17,7 @@
  - [x] Emre Bektaş
  - [ ] Dağlar Eren Tekşen
  - [ ] Kerem Haktan Kurt
+ - [ ] Kerem Bozkurt
 
 ## Agenda
 1. Learning GitHub Wiki 
