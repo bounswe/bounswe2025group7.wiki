@@ -12,5 +12,8 @@
 
 ## UML Sequence Diagram
 
+### Rate Recipe Healthiness by Dietitian Sequence Diagram
+
+![PlantUML Diagram](https://www.plantuml.com/plantuml/png/bP91ImCn48Nl-HLZJmeMYk2be1Iie3TnqOjucDsTje5ijcGcbVvxaqstIxPKx1u6ChptpRna5open3T6YHP3y8uI2bLwI_12Q6IZBJ53kOUbfg3HQ9MgKR14xfNB_eWywYYif7M3zOF91LNUK5jqeeCDhNGB9CORhXCnwoYLmwQF8y4S2Z9K2LZVb47GhY1cP9XDxq5QS2XPD8L6uAiG5C_m07UpsRU2y0qbvnycQhikoErq5GVwij42hkl2jUkqhylRG-SJZQURYCgDaJIwhpduRNqSbzH_yRfo9W30c0xJqzqdwGoCEwg1VLKHyyeRivyCb7phaoiVA6dxUh1cmkJDtkzexKT34qgG9WGPfcEsgyl3PMi1ETUwYs8Lc_QdVzValYJPStIC0jawFTpPPEgVy2UqjfNqExjEEb6HlWZ5D-ON)
 
 ---
