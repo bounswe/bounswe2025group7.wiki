@@ -97,7 +97,7 @@
 
 #### 1.5.1. Dietitians can do all User Interaction.
 #### 1.5.2. The system must support a secure authentication process for dietitians, including a credential verification process (e.g., uploading certifications, credentials) to activate a professional profile.
-#### 1.5.3. Dietitians can rate the healthiness of the recipe.
+#### 1.5.3. Dietitians should be able to rate the healthiness of the recipes that users post out of 5 stars
 
 ## 1.6 Recipe
 
