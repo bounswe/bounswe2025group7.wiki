@@ -79,8 +79,8 @@
 
 #### 1.3.1. User should be able to create and publish posts.
 #### 1.3.2. User should write the content of the posts.
-#### 1.3.3. User should be able to browse the feed and explore other posts.
-#### 1.3.4. User should add tags to the post.
+#### 1.3.3. User should be able to browse the feed and explore other posts based on recency, popularity, and personalized recommendations.
+#### 1.3.4. User should add relevant tags to the post, such as dietary types (e.g., vegan, gluten-free), meal categories, and other descriptive topics.
 #### 1.3.5. User should be able to search posts by tags.
 #### 1.3.6. User should be able to like and comment the posts.
 #### 1.3.7. User should be able save and share one's the post.
