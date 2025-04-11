@@ -101,13 +101,12 @@
 
 ## 1.6 Recipe
 
-#### 1.6.1. User should create a recipe.
-#### 1.6.2. Recipe should includes a title, photo, ingredients, nutrition values, tag, type, instructions and cost.
-#### 1.6.3. User should add recipe to meal planner.
-#### 1.6.4. User should browse recipe by title, ingredient, tag, and type.
-#### 1.6.5. User should share recipe.
-#### 1.6.6. User should edit their own recipes.
-#### 1.6.7. User should rate the easiness of the recipe.
+#### 1.6.1. User should be able to create a recipe by including a title, photo, ingredients, nutrition values, tag, type, instructions and cost.
+#### 1.6.2. User should add recipe to meal planner.
+#### 1.6.3. User should browse recipe by title, ingredient, tag, and type.
+#### 1.6.4. User should share recipe.
+#### 1.6.5. User should edit their own recipes.
+#### 1.6.6. User should rate the easiness of the recipe.
 
 ## 1.7 Badges
 
