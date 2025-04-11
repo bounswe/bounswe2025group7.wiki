@@ -25,6 +25,26 @@
 
 ![PlantUML Diagram](https://www.plantuml.com/plantuml/png/VLFDRjim3BxhAPW7A11iEmtOqA5PWG4x37EpkshHgJ1PqaGfGDv-b1KhKc3qq28s-P7V3_r8KOQOPYFa65s0emruqXGne3eI1f04INZkqQFsqaRuVQt_aYVCLI-KZF9L4a867DO7BgaE-2t5DxJyAADsTi1mrkFI9hdGTJxhGF6dEscxBZ6-y6jAAxkffvTVDxCJ2I5D19OP4y4N-B3VYmGFNy73Pvvc31mzCB6g2vvTcFCsVPOH8Tr-Uk4PfnWto7DH2rdkhKC91G_NsKCQHoIQaZ6N1Q1AiyActUVkTDTTgQ1gkxr0GxWgsHKf7jO9bV_t45neWKcWLK8KsIPpMmmiNiABdh4go4OBuxbnIOLR-zHuox-45DlnnbTuYN91NfrwUiFnxs9LwrA5LyXzHCN7NAjqVzY9aoaqDC6J2m77ZedQ9594RoWXxomXLtXXvu0fhaviQqbPKuj6jPN4kzjAAFpwq_uZfx7XG6_ej6ILQBrHdiNwyqbGx0yqttzphIGILV8LGkK0UKaBKzZYcfsScdE4HVlBnMEthGFbu1AtvIwExg0nwgYbxMZymQ2dowq81pUccTtPjKk7z3hhM6jvGlkvrVTDtBq2vb9J7VfZAbGslygIvHrkrmDNTaGronsqs--jpHalVu_yBytcFm00)
 
+### Meal Planer: meal generation with AI-based API.
+
+``` mermaid
+    sequenceDiagram
+    autonumber
+    participant User as 👤 User
+    participant Frontend as 💻 React / React Native
+    participant Backend as 🔙 FastAPI Backend
+    participant AI as 🤖 OpenAI GPT API
+
+    User ->> Frontend: Fills meal plan form (diet, calories, filters)
+    Frontend ->> Backend: POST /generate-plan with user filters (JSON)
+    Backend ->> Backend: Format filters into natural-language prompt
+    Backend ->> AI: Send prompt to GPT-4 (ChatCompletion.create)
+    AI -->> Backend: Return generated 7-day meal plan (text or JSON)
+    Backend ->> Backend: Parse and validate AI response
+    Backend -->> Frontend: Return structured meal plan (JSON)
+    Frontend -->> User: Display weekly plan (with meals, calories, etc.)
+```
+
 ### Create Recipe UML Sequence Diagram
 ![PlantUML Diagram](https://www.plantuml.com/plantuml/png/nLLFRzKm3B-_Js5s6jBsD76S19e4JE8oJKnmGHoyndrOIjEds2r_FZrfGYswF5OsXEP3ezX9_VkJfXUY67Ne_0ORxIDy48g0aiSDfDYdCZUynw3mEX8glQSqfMlS4Q1KkMfJATrG7Bd9EnQ9lDoXuYqA_IgzcQSeoqnPdHyPv-chglqvNBBtq0yACIUXxMC7nm4xEW4EkqYEAQYSW2Zjqq3QR9_dTsAZFA9IpMbkMrKIX2MVSv3XjcCjoUDey4iBH_StiMejKgbxXK-N4oCM6D6p-vpo9Qvw9OYy-wBGjtTHVPpMeYO108C3mS3AFwOfX_sWs-tMckHOR3UMPaIYYIDTqTS_y3p0fVRG2DqewY3m4bwSdHcV7CkjS5hBVLJc6Oy36Pg6HDh1--z7YpSvkW_FNsbOOAOnjPexBTaSKExG6JNGpLJXFlo6UmMrdGYBbNCxHrNCqARFw0uSSj2HI5fHGrdxFdAG5p9FdptEL2jIZ7tylqwso9xSlnafE1hM9_3lxTJvKRRbe63qP_lcEuR3GswPTsLrkLCs3n9olg3wO3gkQxYktxfsrvvG25h-LXfFdFDFmn2iQPZrkqYFeVC_0G00)
 
