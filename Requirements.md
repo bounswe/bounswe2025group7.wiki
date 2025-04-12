@@ -30,12 +30,11 @@
 - **Meal Planner:** A tool that enables registered users to create personalized meal plans by selecting recipes for specific days of the week.  
 - **Shopping List:** A feature that automatically generates a grocery list based on the ingredients required for selected recipes.  
 - **Dietary Preferences:** User-defined settings that customize recipe recommendations based on dietary needs (e.g., vegan, keto, nut-free). Also they are indicated by tags.
-- #### **Health Form:** "An attribute of user, which is used for system to give user, according to his health conditions, restrictions and preferences, most appropriate results."
+- **Health Form:** "An attribute of user, which is used for system to give user, according to his health conditions, restrictions and preferences, most appropriate results."
 
   - <details>
         <summary><b>Structure</b></summary>
     
-    ###### . 
     ``` python
     1. Basic Information
         1.1 Age, Gender, Height, Weight, Activity Level
@@ -118,13 +117,13 @@
 - <details>
     <summary>1.2.1.1. Filter</summary>
     
-    - 1.2.1.1.0. Filter should let user give [restrictions](todo) for meal planner, so that generated plan will consider user's preferences.
+    - 1.2.1.1.0. Filter should let user give restrictions for meal planner, so that generated plan will consider user's preferences.
 
     - 1.2.1.1.1. Filter of Meal planer should have following structure:
-        [structure link](https://github.com/bounswe/bounswe2025group7/wiki/Requirements/_edit#).
+    structure link.
     
 
-    - 1.2.1.0.2. By default filter settings must have values user has in his [**health form**](https://github.com/bounswe/bounswe2025group7/wiki/Requirements#health-form-an-attribute-of-user-which-is-used-for-system-to-give-user-according-to-his-health-conditions-restrictions-and-preferences-most-appropriate-results). <!-- GLOSSARY TERMINE -->
+    - 1.2.1.0.2. By default filter settings must have values user has in his **health form**.
 
     - 1.2.1.0.3. User should be able to change filter settings without changing his **health form**. However, if user exits meal planner, all settings will be restored to default, which are *(1.2.1.1.1)*.
 </details>
