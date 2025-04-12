@@ -124,7 +124,7 @@
         [structure link](https://github.com/bounswe/bounswe2025group7/wiki/Requirements/_edit#).
     
 
-    - 1.2.1.0.2. By default filter settings must have values user has in his [**health form**](todo). <!-- GLOSSARY TERMINE -->
+    - 1.2.1.0.2. By default filter settings must have values user has in his [**health form**](https://github.com/bounswe/bounswe2025group7/wiki/Requirements#health-form-an-attribute-of-user-which-is-used-for-system-to-give-user-according-to-his-health-conditions-restrictions-and-preferences-most-appropriate-results). <!-- GLOSSARY TERMINE -->
 
     - 1.2.1.0.3. User should be able to change filter settings without changing his **health form**. However, if user exits meal planner, all settings will be restored to default, which are *(1.2.1.1.1)*.
 </details>
