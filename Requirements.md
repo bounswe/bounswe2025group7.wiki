@@ -30,39 +30,41 @@
 - **Meal Planner:** A tool that enables registered users to create personalized meal plans by selecting recipes for specific days of the week.  
 - **Shopping List:** A feature that automatically generates a grocery list based on the ingredients required for selected recipes.  
 - **Dietary Preferences:** User-defined settings that customize recipe recommendations based on dietary needs (e.g., vegan, keto, nut-free). Also they are indicated by tags.
-- **Health Form:** An attribute of user, which is used for system to give user, according to his health conditions, restrictions and preferences, most appropriate results.
-    - <details>
+- #### **Health Form:** "An attribute of user, which is used for system to give user, according to his health conditions, restrictions and preferences, most appropriate results."
+
+  - <details>
         <summary><b>Structure</b></summary>
+    
+    ###### . 
+    ``` python
+    1. Basic Information
+        1.1 Age, Gender, Height, Weight, Activity Level
+    2. Health & Fitness Goals
+    3. Current Health Conditions (if any)
+        3.1 Chronic Illnesses or Medications
+        3.2 Food Allergies/Intolerances
+        3.3 Medical Conditions
+    4. Body Composition
+        4.1 Body Fat Percentage
+    5. Dietary Preferences & Restrictions
+    6. Lifestyle Factors
+        6.1 Sleeping pattern
+        6.2 Stress levels
+    7. Hydration
+    8. Nutrient Tracking Preferences
+    9. Activity Data (Optional)
+    10. Tracking Preferences
+        10.1 Progress Tracking
+        10.2 Meal Tracking
+    11. Location 
 
-        ``` python
-        1. Basic Information
-            1.1 Age, Gender, Height, Weight, Activity Level
-        2. Health & Fitness Goals
-        3. Current Health Conditions (if any)
-            3.1 Chronic Illnesses or Medications
-            3.2 Food Allergies/Intolerances
-            3.3 Medical Conditions
-        4. Body Composition
-            4.1 Body Fat Percentage
-        5. Dietary Preferences & Restrictions
-        6. Lifestyle Factors
-            6.1 Sleeping pattern
-            6.2 Stress levels
-        7. Hydration
-        8. Nutrient Tracking Preferences
-        9. Activity Data (Optional)
-        10. Tracking Preferences
-            10.1 Progress Tracking
-            10.2 Meal Tracking
-        11. Location 
+    # When referencing structure of health form, 
+    # only link should be provided (in mockups, requirements and etc..)
+    # just not to update all copies manually !
+    
+    ```
 
-        # When referencing structure of health form, 
-        # only link should be provided (in mockups, requirements and etc..)
-        # just not to update all copies manually !
-        
-        ```
-
-        >   NOTE: form fields provided are subject to change!
+    >   NOTE: form fields provided are subject to change!
 
     </details>
 
@@ -119,7 +121,7 @@
     - 1.2.1.1.0. Filter should let user give [restrictions](todo) for meal planner, so that generated plan will consider user's preferences.
 
     - 1.2.1.1.1. Filter of Meal planer should have following structure:
-        [structure link](todo).
+        [structure link](https://github.com/bounswe/bounswe2025group7/wiki/Requirements/_edit#).
     
 
     - 1.2.1.0.2. By default filter settings must have values user has in his [**health form**](todo). <!-- GLOSSARY TERMINE -->
