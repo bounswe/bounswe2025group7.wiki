@@ -76,6 +76,16 @@
 <a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%236-%E2%80%90-16-April-2025"> Meeting #6 - 16th April 2025 </a>
 </li>
 
+<li>
+<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Frontend-Meeting-%231-04%E2%80%9020"> Frontend Meeting #1 - 20th April 2025 </a>
+</li>
+
+<li>
+<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-7%E2%80%90-4th-May-2025"> Meeting #7- 4th May 2025 </a>
+</li>
+
+
+
 </li>
 
 </ul>
