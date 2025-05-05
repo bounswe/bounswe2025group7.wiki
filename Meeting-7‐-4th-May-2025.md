@@ -33,3 +33,6 @@ Discussion
 4. What to implement next:
  - Add interest page for first-time login.
  - Add Recipe Page.
+ - Add Feed Page.
+ - Add Forget Password Page to renew password.
+ - Add mail service to send mail to user.
