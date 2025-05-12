@@ -18,7 +18,7 @@ Details
 - [x]	Hasan Arda Güneş
 - [ ]	Burak Öğüt
 - [x]	Burak Korkmaz
-- [x]	Amin Abu-Hilga
+- [ ]	Amin Abu-Hilga
 - [x]	Dağlar Eren Tekşen
 
 Agenda
