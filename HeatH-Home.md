@@ -1,5 +1,9 @@
 # CMPE 352 Group 7 - 2025 Spring
 
+# HeatH
+
+![logo 2627bc3787d5fd14fdbd](https://github.com/user-attachments/assets/549bf105-22ef-4251-8e27-befb814e1b05)
+
 
 
 ## 🎓 Group Members
