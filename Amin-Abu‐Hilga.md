@@ -60,7 +60,7 @@ Currently I am playing in some of concertos of Boğaziçi University.
 </li>
 
 </ul>
- 
+
 # 📆 Weekly Support Report – LifeLongWay
 
 ### 🗓️ Duration: Week 1 (13/02/25) to Week 6 (14/05/25)
@@ -144,11 +144,12 @@ Currently I am playing in some of concertos of Boğaziçi University.
 | #193    | [Frontend Mobile] Services reform. "interest form"           | f-mobile, frontend | Closed |
 | #273    | [Frontend Mobile], [UI] Profile Tab                          | f-mobile, frontend | Closed |
 | #276    | [Frontend Mobile] Feed Tab                                   | f-mobile, frontend | Closed |
+| #280    | [Frontend Mobile] Editable profile                           | f-mobile           | Closed |
 
 </details>
 
 ---
 
-**Total Issues Closed**: 27  
+**Total Issues Closed**: 28  
 **Author**: LifeLongWay  
 **Project**: [bounswe/bounswe2025group7](https://github.com/bounswe/bounswe2025group7)
