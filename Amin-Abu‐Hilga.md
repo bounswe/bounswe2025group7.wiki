@@ -145,11 +145,11 @@ Currently I am playing in some of concertos of Boğaziçi University.
 | #273    | [Frontend Mobile], [UI] Profile Tab                          | f-mobile, frontend | Closed |
 | #276    | [Frontend Mobile] Feed Tab                                   | f-mobile, frontend | Closed |
 | #280    | [Frontend Mobile] Editable profile                           | f-mobile           | Closed |
-
+| #282    | [Frontend Mobile] Bugs: unterestForm routing                 | f-mobile           | Closed |
 </details>
 
 ---
 
-**Total Issues Closed**: 28  
+**Total Issues Closed**: 29 
 **Author**: LifeLongWay  
 **Project**: [bounswe/bounswe2025group7](https://github.com/bounswe/bounswe2025group7)
