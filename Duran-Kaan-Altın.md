@@ -1,8 +1,8 @@
 <img src="https://github.com/user-attachments/assets/95c95a58-aee1-4779-b776-8e8f971d918a" width="200px" />
  
 
-Hello, I'm Duran Kaan Altın. This is my personal page for the **CMPE352** course.  
-I'm a 3rd-grade computer engineering student at **Bogazici University**.
+Hello, I'm Duran Kaan Altın. This is my personal page for the **CMPE451** course.  
+I'm a 4th-grade computer engineering student at **Bogazici University**.
 
 ---
 
@@ -17,6 +17,8 @@ I'm a 3rd-grade computer engineering student at **Bogazici University**.
 - Desktop/Mobile/Web App Development
 - Sports
 
+## CMPE 451 Lab Contributions
+- [Lab 1](https://github.com/bounswe/bounswe2025group7/wiki/Lab1_Duran_Kaan_Altin)
 ---
 
 ## Contact Information
