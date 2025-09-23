@@ -41,4 +41,4 @@
 | # | Details | Assignee(s) | Due | Issue |  
 | --- | ------ | ------- | ---- | ---- |
 | 1 | Everyone should create lab1_Name_Surname.md files for themselves | Duran Kaan Altın, Kerem Bozkurt, Muhammet Ekrem Gezgen, Hasan Arda Güneş, Orkun Mahir Kılıç ,Burak Korkmaz, Kerem Haktan Kurt, Yiğit Memceroktay, Erencem Özbey, Yiğit Kağan Poyrazoğlu | 23/09/2025 | #284 |
-| 2 | Move the previous lectures project under /archive | Burak, Korkmaz | 23/09/2025 | #287 |
+| 2 | Move the previous lectures project under /archive | Burak Korkmaz | 23/09/2025 | #287 |
