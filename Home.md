@@ -40,59 +40,6 @@
 <details>
 <ul>
 
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-1-%E2%80%90-15-February-2025" > Meeting #1 - 15th February 2025 </a>
-</li>
-
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-2-%E2%80%90-23-February-2025" > Meeting #2 - 23rd February 2025 </a>
-</li>
-
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-3-%E2%80%90-1-March-2025" > Meeting #3 - 1st March 2025 </a>
-</li>
-
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-With-Assistant-%231-‐-3rd-March-2025" > Meeting With Assistant #1 - 3rd March 2025 </a>
-
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%234-%E2%80%90-9th-March-2025" > Meeting #4 - 9th March 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-With-Assistant-%232-%E2%80%90-13rd-March-2025"> Meeting with Assistant #2 - 13th March 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%235-%E2%80%90-31-03-2025"> Meeting #5 - 31st March 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%236-%E2%80%90-16-April-2025"> Meeting #6 - 16th April 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Frontend-Meeting-%231-04%E2%80%9020"> Frontend Meeting #1 - 20th April 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-7%E2%80%90-4th-May-2025"> Meeting #7- 4th May 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-8-%E2%80%90-7th-May-2025"> Meeting #8- 7th May 2025 </a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/10.06.2025-%E2%80%90-11.06.2025-Weekend-Sprint-Report"> Meeting #9 & #10 - 10th May 2025 & 11th May 2025</a>
-</li>
-
-<li>
-<a href= "https://github.com/bounswe/bounswe2025group7/wiki/Sprint-Report-13-05-2025-%E2%80%90-14-05-2025"> Meeting #11 - 13th May 2025 - 14th May 2025</a>
-</li>
-
-</li>
-
 </ul>
 </details>
 
