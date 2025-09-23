@@ -145,3 +145,8 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Git">👨🏻‍💻 Git Resources</a></li>
 </ul>
 </details>
+
+
+
+## [🗃️ CMPE 352 Archive](https://github.com/bounswe/bounswe2025group7/wiki/CMPE-352-Archive)
+
