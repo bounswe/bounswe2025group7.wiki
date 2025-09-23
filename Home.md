@@ -44,8 +44,6 @@
 </details>
 
 
-## [📋 Requirements](https://github.com/bounswe/bounswe2025group7/wiki/Requirements)
-
 
 
 ## 🔀 UML Diagrams
