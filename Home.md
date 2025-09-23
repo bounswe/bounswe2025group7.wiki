@@ -1,4 +1,4 @@
-# CMPE 352 Group 7 - 2025 Spring
+# CMPE 451 Group 7 - 2025 Fall
 
 # **HeatH**
 
@@ -8,22 +8,14 @@
 ## 🎓 Group Members
 <details>
 <ul>
-<li>
-<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Amin-Abu%E2%80%90Hilga">Amin Abu-Hilga</a>
-</li>
+
 <li>
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
 </li>
 <li>
  <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
 </li>
-<li>
- <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Burak-Ögüt">Burak Ögüt</a>
-</li>
 
-<li>
-<a href = "https://github.com/bounswe/bounswe2025group7/wiki/Dağlar-Eren-Tekşen">Dağlar Eren Tekşen</a>
-</li>
 
 <li>
 <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Hasan-Arda-Güneş">Hasan Arda Güneş</a>
