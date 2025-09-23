@@ -29,6 +29,10 @@
  <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Kerem-Haktan-Kurt">Kerem Haktan Kurt</a>
 </li>
 
+<li>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Yiğit-Memceroktay">Yiğit Memceroktay</a>
+</li>
+
 
 
 </ul>
