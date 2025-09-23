@@ -1,0 +1,1 @@
+* Documented lab 1 meeting
