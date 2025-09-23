@@ -1,4 +1,4 @@
-# Meeting \12 X
+# Meeting 12
 ## Details
 **📅 Date:** 23/09/2025
 
