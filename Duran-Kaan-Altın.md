@@ -17,6 +17,8 @@ I'm a 3rd-grade computer engineering student at **Bogazici University**.
 - Desktop/Mobile/Web App Development
 - Sports
 
+## CMPE 451 Lab Contributions
+- [Lab 1](https://github.com/bounswe/bounswe2025group7/wiki/Lab1_Duran_Kaan_Altin)
 ---
 
 ## Contact Information
