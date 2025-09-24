@@ -1,2 +1,5 @@
-Hi! 
-I am Kerem Bozkurt
+- Update the wiki page according to the CMPE 451 course objectives [286](https://github.com/bounswe/bounswe2025group7/issues/286)
+- Created personal file for Lab1 [284](https://github.com/bounswe/bounswe2025group7/issues/284)
+- Adding Meeting Notes 12 to the wiki page [290](https://github.com/bounswe/bounswe2025group7/issues/290)
+- Created the issue for moving the old project to archive folder. [287](https://github.com/bounswe/bounswe2025group7/issues/287)
+- Discussed the project with team members.
