@@ -27,6 +27,8 @@
 ## Yiğit Memceroktay
 - Discussed planning of the project
 - Created a personal introductory page for the wiki 
+- Created a [mobile issue template](https://github.com/bounswe/bounswe2025group7/blob/main/.github/ISSUE_TEMPLATE/mobile_issue_template.md) for the mobile project
+- Took on the role of initializing the mobile project [294](https://github.com/bounswe/bounswe2025group7/issues/294)
 
 ## Kerem Bozkurt
 - Update the wiki page according to the CMPE 451 course objectives [286](https://github.com/bounswe/bounswe2025group7/issues/286)
