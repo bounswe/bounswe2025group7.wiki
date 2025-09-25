@@ -21,7 +21,8 @@
 - Created the milestone report page with Kerem Bozkurt. [291](https://github.com/bounswe/bounswe2025group7/issues/291)
 
 ## Yiğit Kağan Poyrazoğlu
-- Created Lab 1 page for the repository wiki
+- Created Lab 1 page for the repository wiki [284](https://github.com/bounswe/bounswe2025group7/issues/284)
+- Worked on the project planning with the team
 - Created personal information page for the repository wiki
 
 ## Yiğit Memceroktay
