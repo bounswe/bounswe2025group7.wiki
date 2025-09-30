@@ -9,9 +9,8 @@
 
 ### Issues
 
-* [Mobile] Implement Personal Page
-
-* Strengthen Security & Data Retention
+* [Mobile] Implement Personal Page [#306](https://github.com/bounswe/bounswe2025group7/issues/309)
+* Strengthen Security & Data Retention [#312](https://github.com/bounswe/bounswe2025group7/issues/308)
 
 
 ## Yiğit Memceroktay
