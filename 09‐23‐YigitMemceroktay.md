@@ -5,7 +5,7 @@
 - Conducted research regarding the web content accessibility guidelines.
 - Took on the role of implementing the router and the navigation page for the mobile project.
 - Took on the role of connecting the login and register pages with the navigation page via router.
-** Issues: **
+**Issues:**
 [#309](https://github.com/bounswe/bounswe2025group7/issues/309)
 [#308](https://github.com/bounswe/bounswe2025group7/issues/308)
 [#307](https://github.com/bounswe/bounswe2025group7/issues/307)
