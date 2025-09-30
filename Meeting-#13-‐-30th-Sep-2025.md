@@ -9,16 +9,16 @@
 **✍️ Note Taker:** Yigit Kagan Poyrazoglu
 
 **👥 Participants:** 
-    - [x] Duran Kaan Altın
-    - [x] Kerem Bozkurt
-    - [ ] Muhammet Ekrem Gezgen
-    - [x] Hasan Arda Güneş
-    - [ ] Orkun Mahir Kılıç
-    - [x] Burak Korkmaz
-    - [x] Kerem Haktan Kurt
-    - [x] Yiğit Memceroktay
-    - [x] Erencem Özbey
-    - [x] Yiğit Kağan Poyrazoğlu
+- [x] Duran Kaan Altın
+- [x] Kerem Bozkurt
+- [ ] Muhammet Ekrem Gezgen
+- [x] Hasan Arda Güneş
+- [ ] Orkun Mahir Kılıç
+- [x] Burak Korkmaz
+- [x] Kerem Haktan Kurt
+- [x] Yiğit Memceroktay
+- [x] Erencem Özbey
+- [x] Yiğit Kağan Poyrazoğlu
 
 
 ## Agenda
