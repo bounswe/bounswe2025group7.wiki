@@ -34,7 +34,9 @@
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Personal_Yigit_Kagan_Poyrazoglu">Yigit Kagan Poyrazoglu</a>
 </li>
 
-
+<li>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Personal_Erencem_Ozbey">Erencem Ozbey</a>
+</li>
 
 </ul>
 </details>
