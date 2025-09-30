@@ -30,5 +30,5 @@
 - **LinkedIn**: [linkedin.com/in/kerem-haktan-kurt/](https://linkedin.com/in/kerem-haktan-kurt/)  
 - **GitHub**: [github.com/Kerem-Kurt](https://github.com/Kerem-Kurt)
 
-### CMPE 451 Lab 1 (23 September) Contributions
+### (23 September) CMPE 451 Lab 1 Contributions
 - [Lab1](https://github.com/bounswe/bounswe2025group7/wiki/Lab1_Kerem_Haktan_Kurt)
