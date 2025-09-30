@@ -33,7 +33,7 @@
 - Erencem Ozbey: Personal page
 - Kerem Haktan Kurt: Feed page
 3. We decided on redeploying the project by the next lab.
-4. We decided on modifying our project to adhere to W3 Accessibility Guidelines and Security & Privacy concerns explained in the Moodle page.
+4. We decided on modifying our project to adhere to W3 Accessibility Guidelines and Security & Privacy concerns explained in the Moodle page. We distributed the tasks for the long term as follows: Implementing accessibility standards, ensuring internationalization, ensuring safety, privacy and security criteria, ensuring transparency and fairness, and finally community recognition.
 
 ## Action Items
 | # | Details | Assignee(s) | Due | Issue |  
