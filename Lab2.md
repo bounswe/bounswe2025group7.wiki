@@ -2,6 +2,18 @@
 
 ## Erencem Özbey
 
+* Discussed about the state of the project and mobile development. 
+* Detailed task assesment
+* Meeting Planning
+* Mobile development setup
+
+### Issues
+
+* [Mobile] Implement Personal Page
+
+* Strengthen Security & Data Retention
+
+
 ## Yiğit Memceroktay
 - Took on the role of implementing web content accessibility guidelines.
 - Took on the role of implementing inclusive design for both web and mobile projects.
