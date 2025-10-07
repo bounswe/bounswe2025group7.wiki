@@ -4,6 +4,7 @@
 
 - Profile Page Discussion for mobile development.
 - Mobile development planning and progress discussion.
+- SRS Discussion
 
 ### Issues 
 
