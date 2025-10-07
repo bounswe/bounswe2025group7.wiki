@@ -29,6 +29,10 @@
 
 ## Burak Korkmaz
 
+* Discussed nutrition data implementation
+* Discussed efficient recipe frontend page with updated fields
+* Taking Meeting Notes of this week.
+
 ## Kerem Bozkurt
 
 ## Hasan Arda Güneş
