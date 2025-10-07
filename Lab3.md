@@ -2,9 +2,9 @@
 
 ## Erencem Özbey
 
-- Profile Page Discussion for mobile development.
+- Profile page discussion for mobile development.
 - Mobile development planning and progress discussion.
-- SRS Discussion
+- SRS discussion.
 
 ### Issues 
 
