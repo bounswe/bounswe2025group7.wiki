@@ -34,6 +34,10 @@
 * Taking Meeting Notes of this week.
 
 ## Kerem Bozkurt
+* Contributed to expanding the SRS document with the newly introduced requirements from the course.
+* Collaborated on defining responsibilities for the mobile application's UI development tasks.
+* Finalized action items and deliverables for the next sprint based on team discussions.
+* Reviewed and confirmed the upcoming milestones in the project timeline.
 
 ## Hasan Arda Güneş
 * Discussed SRS with teammates
