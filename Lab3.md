@@ -7,8 +7,8 @@
 
 ### Issues 
 
-- [Mobile] Like Button in Feed #(https://github.com/bounswe/bounswe2025group7/issues/351)
-- [Mobile] API Endpoint Testing for Mobile Integration #(https://github.com/bounswe/bounswe2025group7/issues/347)
+- [Mobile] Like Button in Feed #[351](https://github.com/bounswe/bounswe2025group7/issues/351)
+- [Mobile] API Endpoint Testing for Mobile Integration #[347](https://github.com/bounswe/bounswe2025group7/issues/347)
 
 ## Yiğit Memceroktay
 - Took on the role of creating the first-time login personal information page for mobile->[353](https://github.com/bounswe/bounswe2025group7/issues/353)
