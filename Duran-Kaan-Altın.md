@@ -20,7 +20,7 @@ I'm a 4th-grade computer engineering student at **Bogazici University**.
 ## CMPE 451 Lab Contributions
 - [Lab 1](https://github.com/bounswe/bounswe2025group7/wiki/09%E2%80%9022%E2%80%90DuranKaanAltin)
 - [Lab 2](https://github.com/bounswe/bounswe2025group7/wiki/09%E2%80%9029%E2%80%90DuranKaanAltin)
-- [Lab 2](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9006%E2%80%90DuranKaanAltin)
+- [Lab 3](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9006%E2%80%90DuranKaanAltin)
 ---
 
 ## Contact Information
