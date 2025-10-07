@@ -2,6 +2,14 @@
 
 ## Erencem Özbey
 
+- Profile Page Discussion for mobile development.
+- Mobile development planning and progress discussion.
+
+### Issues 
+
+- [Mobile] Like Button in Feed #(https://github.com/bounswe/bounswe2025group7/issues/351)
+- [Mobile] API Endpoint Testing for Mobile Integration #(https://github.com/bounswe/bounswe2025group7/issues/347)
+
 ## Yiğit Memceroktay
 - Took on the role of creating the first-time login personal information page for mobile->[353](https://github.com/bounswe/bounswe2025group7/issues/353)
 - Discussed SRS with teammates
