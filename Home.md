@@ -88,9 +88,9 @@
 ## 🗂️ Documentation 
 <details>
 <ul>
-  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/SRS_Final">SRS</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/ProjectPlan">Project Plan</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Ethics-And-Accessibility">Ethics and Accessibility</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/SRS_Final">📋✔️🧾 SRS</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/ProjectPlan">🗺️ Project Plan</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Ethics-And-Accessibility">🌐 Ethics and Accessibility</a></li>
 </ul>
 </details>
 
