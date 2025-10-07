@@ -3,6 +3,9 @@
 ## Erencem Özbey
 
 ## Yiğit Memceroktay
+- Took on the role of creating the first-time login personal information page for mobile->[353](https://github.com/bounswe/bounswe2025group7/issues/353)
+- Discussed SRS with teammates
+- Took on the role of enhancing the search page for the mobile->[352](https://github.com/bounswe/bounswe2025group7/issues/352)
 
 ## Duran Kaan Altın
 
