@@ -17,6 +17,10 @@
 - Took on the role of enhancing the search page for the mobile->[352](https://github.com/bounswe/bounswe2025group7/issues/352)
 
 ## Duran Kaan Altın
+* Documented Project Plan [#356](https://github.com/bounswe/bounswe2025group7/issues/356)
+* Documented Ethics and Accessibility Form [#356](https://github.com/bounswe/bounswe2025group7/issues/356)
+* Closed [#324](https://github.com/bounswe/bounswe2025group7/issues/324)
+
 
 ## Yiğit Kağan Poyrazoğlu
 
