@@ -24,6 +24,9 @@
 * Help extend the SRS to accommodate new requirements outlined by the course.
 * Discussed task partitioning for UI design of the mobile app.
 
+### Issues
+* https://github.com/bounswe/bounswe2025group7/issues/354
+
 ## Burak Korkmaz
 
 ## Kerem Bozkurt
