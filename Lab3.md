@@ -8,6 +8,10 @@
 
 ## Yiğit Kağan Poyrazoğlu
 
+* Discussed and finalized the project roadmap for coming milestones.
+* Help extend the SRS to accommodate new requirements outlined by the course.
+* Discussed task partitioning for UI design of the mobile app.
+
 ## Burak Korkmaz
 
 ## Kerem Bozkurt
