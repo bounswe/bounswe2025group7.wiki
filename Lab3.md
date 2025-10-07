@@ -32,6 +32,9 @@
 ## Kerem Bozkurt
 
 ## Hasan Arda Güneş
+* Discussed SRS with teammates
+* REviewed and closed the issues
+* Opened the issue to extend semantic search to frontend
 
 ## Kerem Haktan Kurt
 * Discussed on the SRS. (My main focus was on the functional requirements.)
