@@ -13,7 +13,7 @@
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
 </li>
 <li>
- <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
+ <a href = "https://github.cmom/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
 </li>
 
 
@@ -56,7 +56,11 @@
 <li>
  <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%2313-%E2%80%90-30th-Sep-2025">Meeting Notes 13</a>
 </li>
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%2314-%E2%80%90-7th-Oct-2025">Meeting Notes 14</a>
+</li>
 </ul>
+
 </details>
 
 
