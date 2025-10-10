@@ -1,5 +1,8 @@
 # CMPE 451 Group 7 - 2025 Fall
 
+# **HeatH**
+
+![logo 2627bc3787d5fd14fdbd](https://github.com/user-attachments/assets/f4777439-5604-4c6b-b707-25deb317b015)
 
 
 ## 🎓 Group Members
@@ -10,7 +13,7 @@
 <a href ="https://github.com/bounswe/bounswe2025group7/wiki/Burak-Korkmaz">Burak Korkmaz</a>
 </li>
 <li>
- <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
+ <a href = "https://github.cmom/bounswe/bounswe2025group7/wiki/Duran-Kaan-Altın">Duran Kaan Altın</a>
 </li>
 
 
@@ -35,8 +38,9 @@
 </li>
 
 <li>
-<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Personal_Erencem_Ozbey">Erencem Ozbey</a>
+<a href ="https://github.com/bounswe/bounswe2025group7/wiki/Personal_Erencem_Ozbey">Erencem Ozbey </a>
 </li>
+
 
 </ul>
 </details>
@@ -46,11 +50,17 @@
 ## 📒 Meeting Notes
 <details>
 <ul>
-
 <li>
  <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%2312-%E2%80%90-23th-Sep-2025-%E2%80%90-23th-Sep-2025">Meeting Notes 12</a>
 </li>
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%2313-%E2%80%90-30th-Sep-2025">Meeting Notes 13</a>
+</li>
+<li>
+ <a href = "https://github.com/bounswe/bounswe2025group7/wiki/Meeting-%2314-%E2%80%90-7th-Oct-2025">Meeting Notes 14</a>
+</li>
 </ul>
+
 </details>
 
 
@@ -79,10 +89,6 @@
 </ul>
 </details>
 
-
-
-## [🗃️ CMPE 352 Archive](https://github.com/bounswe/bounswe2025group7/wiki/CMPE-352-Archive)
-
 ## 🗂️ Documentation 
 <details>
 <ul>
@@ -91,5 +97,4 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Ethics-And-Accessibility">🌐 Ethics and Accessibility</a></li>
 </ul>
 </details>
-
 
