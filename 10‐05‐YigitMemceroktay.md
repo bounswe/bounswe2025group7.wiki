@@ -1,7 +1,7 @@
 # CMPE 451 Weekly Report 09-29-2025
 
 ## Issues Worked On
-- Enhanced the design of the user information form -> [https://github.com/bounswe/bounswe2025group7/issues/353]
+- Enhanced the design of the user information form -> [353](https://github.com/bounswe/bounswe2025group7/issues/353)
 - Adopt the Web Content Accessibility Guidelines (WCAG) 2.1 AA [309](https://github.com/bounswe/bounswe2025group7/issues/309)
 
 ## Detailed Description
