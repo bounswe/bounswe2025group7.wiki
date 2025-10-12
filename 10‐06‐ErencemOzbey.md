@@ -8,5 +8,4 @@
 ## Issues: 
 
 * Opened an issue about api endpoint testing. [347](https://github.com/bounswe/bounswe2025group7/issues/347)
-* Opened an issue about the like button implementation for the feed page. [351]
-(https://github.com/bounswe/bounswe2025group7/issues/351)
+* Opened an issue about the like button implementation for the feed page. [351](https://github.com/bounswe/bounswe2025group7/issues/351)
