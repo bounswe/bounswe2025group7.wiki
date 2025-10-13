@@ -3,7 +3,7 @@
 ## Issues Worked On
 
 - [Wiki] Finalized all software requirements after team discussion. [#356](https://github.com/bounswe/bounswe2025group7/issues/356)
-- [Wiki] Completed Ethics and Accessibility Form. [356](https://github.com/bounswe/bounswe2025group7/issues/356)
+- [Wiki] Completed Ethics and Accessibility Form. [#356](https://github.com/bounswe/bounswe2025group7/issues/356)
 - [Frontend] Internationalization (i18n) Support [#324](https://github.com/bounswe/bounswe2025group7/issues/324)
 - [Mobile] SavedRecipe Page [#337](https://github.com/bounswe/bounswe2025group7/issues/337)
 
