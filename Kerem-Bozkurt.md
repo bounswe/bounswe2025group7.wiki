@@ -12,6 +12,11 @@ I'm a 4th-grade computer engineering student at Bogazici University.
 
 # CMPE 451 Lab Contributions
 - [Lab 1](https://github.com/bounswe/bounswe2025group7/wiki/Lab1_Kerem_Bozkurt)
+- [Lab 2](https://github.com/bounswe/bounswe2025group7/wiki/09%E2%80%9030%E2%80%90KeremBozkurt)
+- [Lab 3](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9006%E2%80%90KeremBozkurt)
+
+# CMPE 451 Weekly Contribution Report
+- [10-13-2025](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9013%E2%80%90KeremBozkurt)
 
 
 # Contact Information
