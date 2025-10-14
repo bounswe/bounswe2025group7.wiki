@@ -1,8 +1,9 @@
 ## Yigit Kagan Poyrazoglu
 
 * Helped prepare demo with my teammates.
-* Started generating mock data for the application.
-* Started work on services at mobile app.
+* Tried to obtain a domain for the application, which got postponed because I had no Github Student plan.
+* Started generating mock data for the application. [#369](https://github.com/bounswe/bounswe2025group7/issues/369)
+* Started work on services at mobile app. [#378](https://github.com/bounswe/bounswe2025group7/issues/378)
 
 ## Erencem Ozbey
 
