@@ -15,6 +15,10 @@
 
 ## Duran Kaan Altin
 
+* Worked on RecipeDetail Page [#333](https://github.com/bounswe/bounswe2025group7/issues/333)
+* Worked on MyRecipe Page [#334](https://github.com/bounswe/bounswe2025group7/issues/334)
+* Discussed demo with team
+
 ## Kerem Haktan Kurt
 
 * Talked with the teammates on the demo.
