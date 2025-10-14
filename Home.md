@@ -98,3 +98,13 @@
 </ul>
 </details>
 
+## Lab Reports
+<details>
+<ul>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab1">Lab 1</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab2">Lab 2</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab3">Lab 3</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab4">Lab 4</a></li>
+</ul>
+</details>
+
