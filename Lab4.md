@@ -14,6 +14,10 @@
 
 ## Burak Korkmaz
 
+* Helped prepare demo with my teammates.
+* Merged and deployed the latest upgrades.
+* Hotfixed small bugs in Recipe Creation Page.
+
 ## Hasan Arda Gunes
 
 ## Yigit Memceroktay
