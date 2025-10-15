@@ -21,6 +21,9 @@
 ## Hasan Arda Gunes
 
 ## Yigit Memceroktay
+* Created a markdown template for the demo outline -> [372](https://github.com/bounswe/bounswe2025group7/issues/372)
+* Worked on enhancing the design of login and register pages for mobile app -> [381](https://github.com/bounswe/bounswe2025group7/issues/381) 
+* Worked on implementing error messages for login and register pages for mobile app -> [377](https://github.com/bounswe/bounswe2025group7/issues/377)
 
 ## Duran Kaan Altin
 
