@@ -7,6 +7,12 @@
 
 ## Erencem Ozbey
 
+* Created the demo planning page. [Demo Plan](https://github.com/bounswe/bounswe2025group7/wiki/Milestone-1-Demo-Plan)
+* Updated profile page for mobile development.[Branch]
+(https://github.com/bounswe/bounswe2025group7/tree/mobile-development-profil-page-14oct)
+* Discussed on demo with teammates.
+
+
 ## Burak Korkmaz
 
 ## Hasan Arda Gunes
