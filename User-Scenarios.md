@@ -24,7 +24,6 @@ He appreciates the **fast loading times** and **intuitive navigation**, which fi
 - Web-based recipe search  
 - Social sharing functionality  
 - Bookmarking system  
-- Responsive design  
 
 ---
 
@@ -46,7 +45,6 @@ This **language support** helps him reconnect with his culture while easily unde
 
 **Key Features Used**  
 - Multi-language support (Turkish)  
-- Cultural recipe database  
 - Language switching functionality  
 - Web accessibility  
 
@@ -70,7 +68,6 @@ These smart predictions reduce typing effort and frustration, helping him enjoy 
 **Key Features Used**  
 - Autocomplete functionality  
 - Predictive text input  
-- Voice recognition compatibility  
 - Web accessibility  
 
 ---
@@ -93,8 +90,7 @@ She browses comfortably, finds a simple pasta recipe, and cooks it while reading
 
 **Key Features Used**  
 - Dark mode toggle  
-- Mobile-optimized interface  
-- Quick recipe access  
+- Mobile-optimized interface    
 - Eye strain reduction  
 
 ---
@@ -117,7 +113,6 @@ Now she can follow recipes clearly, enjoying cooking without frustration.
 **Key Features Used**  
 - OpenDyslexic font integration  
 - Font toggle functionality  
-- Mobile accessibility  
 - Improved readability  
 
 ---
@@ -141,8 +136,7 @@ He can now instantly tell when a recipe saves successfully or when an error occu
 **Key Features Used**  
 - Color-blind mode toggle  
 - Green-to-blue color transformation  
-- High-contrast design  
-- Accessibility indicators  
+- High-contrast design   
 
 ---
 
