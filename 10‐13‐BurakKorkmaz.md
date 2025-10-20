@@ -1,4 +1,4 @@
-Week 4
+# Contributions
 
 * Meeting up with team in Hall Cafe
 * Implement SSL to the server [issue](https://github.com/bounswe/bounswe2025group7/issues/429)
