@@ -27,6 +27,7 @@ I'm a 4th-grade computer engineering student at **Bogazici University**.
 ## CMPE 451 Weekly Contribution Report
 
 - [10-13-2025](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9013%E2%80%90DuranKaanAltin)
+- [10-20-2025](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9020%E2%80%90DuranKaanAltin)
 
 ## Contact Information
 
