@@ -20,6 +20,11 @@
 
 ## Hasan Arda Gunes
 
+* Helped prepare demo with my teammates.
+* Hotfixed small bugs in backend
+* Started generating mock data for the application.[issue](https://github.com/bounswe/bounswe2025group7/issues/369)
+* Assisted in creating RecipeDetail Page.
+
 ## Yigit Memceroktay
 * Created a markdown template for the demo outline -> [372](https://github.com/bounswe/bounswe2025group7/issues/372)
 * Worked on enhancing the design of login and register pages for mobile app -> [381](https://github.com/bounswe/bounswe2025group7/issues/381) 
