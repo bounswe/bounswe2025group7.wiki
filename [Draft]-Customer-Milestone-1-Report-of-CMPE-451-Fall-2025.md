@@ -10,13 +10,15 @@
 
 At this stage, the team successfully completed **Milestone 1: Mobile App Development, Semantic Search & FatSecret API Integration**.  
 The **mobile application** has reached feature parity with the web version, providing consistent functionality across platforms.  
-The **backend** now supports **semantic search** for recipes and integrates with the **FatSecret API** to fetch nutrition data such as calories and macronutrients.  
-A **new DigitalOcean deployment** was completed for this iteration, ensuring stable hosting and continuous testing capabilities.
+The **backend** now supports **semantic search** for recipes and integrates with the **FatSecret API** to fetch nutrition data such as calories and macronutrients. 
+The project was **DigitalOcean** from the ground up.
+
 
 ### Planned Changes
 - Implement **meal planning** and **calorie tracking** features to support personalized healthy-eating goals.  
 - Add **recipe healthiness badges** (e.g., “High Protein”, “Low Carb”) and **allergen indicators** (e.g., “Lactose-Free”, “Nut-Free”).  
-- Further utilize the **language support** system to enhance inclusivity and localization.
+- Extend the **language support** system in number and in quality to enhance inclusivity and localization.
+- Add **ingredient measurement units** to provide a better idea about the recipes hosted on the app.
 
 ---
 
