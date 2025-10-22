@@ -1,7 +1,7 @@
 # 🧩 Milestone Report — Customer Milestone 1
 **Project:** HeatH – Affordable and Healthy Eating Hub  
 **Team:** bounswe2025group7  
-**Date:** October 2025  
+**Date:** 22 October 2025  
 **Repository:** [https://github.com/bounswe/bounswe2025group7](https://github.com/bounswe/bounswe2025group7)
 
 ---
