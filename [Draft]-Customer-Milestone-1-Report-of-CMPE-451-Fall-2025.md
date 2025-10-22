@@ -131,15 +131,15 @@ The timely delivery of this milestone allows the overall project plan to continu
 
 ---
 
-### **6. Yiğit Poyrazoğlu**
-- **Responsibilities:** Frontend developer, authentication & branding.  
-- **Main Contributions:** Built login/auth pages and added project logo assets.  
+### **6. Yiğit Kağan Poyrazoğlu**
+- **Responsibilities:** Mobile frontend developer, authentication & branding.  
+- **Main Contributions:** Built login/auth pages on mobile. 
 - **Key PRs:** [#434](https://github.com/bounswe/bounswe2025group7/pull/434), [#441](https://github.com/bounswe/bounswe2025group7/pull/441)  
-- **Non-Code:** Created visual assets and contributed to UI branding.
+- **Non-Code:** Created visual assets and contributed to UI branding. Organized Github project to reflect the potential roadmap for the coming milestones.
 
 ---
 
-### **7. Yiğit Memçeroğtay**
+### **7. Yiğit Memceroktay**
 - **Responsibilities:** Testing & QA.  
 - **Main Contributions:** Developed unit test suite for mobile and API modules.  
 - **Key PR:** [#448](https://github.com/bounswe/bounswe2025group7/pull/448)  
