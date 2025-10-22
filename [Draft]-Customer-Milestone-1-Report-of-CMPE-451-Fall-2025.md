@@ -170,5 +170,3 @@ The timely delivery of this milestone allows the overall project plan to continu
 The project is progressing according to schedule and aligns with the feedback and expectations provided by our instructor.
 
 ---
-
-✅ *Milestone 1 successfully delivered. The HeatH project continues to meet its goals for accessibility, usability, and healthy-lifestyle support.*
