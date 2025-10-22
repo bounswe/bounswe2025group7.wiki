@@ -41,15 +41,13 @@ We also learned that maintaining localization across both web and mobile interfa
 
 | Deliverable | Description | Status |
 |--------------|-------------|--------|
-| **Mobile App Root Project** | React Native base with navigation and core screens | ✅ Completed |
+| **Mobile App ** | React Native app fully implementing web features | ✅ Completed |
 | **Semantic Search Backend** | Recipe search with semantic filtering | ✅ Completed |
 | **FatSecret API Integration** | Nutrition and calorie data retrieval | ✅ Completed |
 | **Nutrition Data Display** | Calories and macros shown in recipe details | ✅ Completed |
 | **Language Switch Service** | Global multilingual support for UI | ✅ Completed |
-| **Login & Authentication Pages** | JWT-based auth for web/mobile | ✅ Completed |
 | **Accessibility Features** | Dark mode, dyslexic font, color-blind options | ✅ Completed |
 | **DigitalOcean Deployment** | Updated environment with new backend | ✅ Completed |
-| **Mobile RecipeDetail Screen** | Displays full recipe info with nutrition data | ✅ Completed |
 | **Unit Tests (Mobile)** | Implemented base test coverage | ✅ Completed |
 
 ---
@@ -68,9 +66,8 @@ The timely delivery of this milestone allows the overall project plan to continu
 
 | Tool / Process | Purpose | Evaluation |
 |----------------|----------|-------------|
-| **GitHub Projects (Kanban)** | Sprint & issue tracking | Very effective for team coordination |
+| **GitHub Projects** | Sprint & issue tracking | Very effective for team coordination |
 | **Pull Requests & Code Reviews** | Code quality control | Used consistently with detailed discussions |
-| **GitHub Actions CI/CD** | Automated testing and build checks | Stable; ensures clean merges |
 | **DigitalOcean Deployment** | Cloud hosting for backend | Reliable and easy to maintain |
 | **Figma + Mockups** | UI/UX consistency | Helped maintain visual alignment between web and mobile |
 | **Agile Scrum (2-week sprints)** | Iterative development | Kept deliverables manageable and reviewable |
