@@ -41,7 +41,7 @@ We also learned that maintaining localization across both web and mobile interfa
 
 | Deliverable | Description | Status |
 |--------------|-------------|--------|
-| **Mobile App ** | React Native app fully implementing web features | ✅ Completed |
+| **Mobile App** | React Native app fully implementing web features | ✅ Completed |
 | **Semantic Search Backend** | Recipe search with semantic filtering | ✅ Completed |
 | **FatSecret API Integration** | Nutrition and calorie data retrieval | ✅ Completed |
 | **Nutrition Data Display** | Calories and macros shown in recipe details | ✅ Completed |
