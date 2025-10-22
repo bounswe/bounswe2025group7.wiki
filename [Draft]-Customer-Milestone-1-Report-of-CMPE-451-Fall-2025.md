@@ -29,7 +29,7 @@ During the milestone review, our instructor provided the following feedback:
 - The **FatSecret API integration** and **semantic search** were well executed and aligned with the project’s vision.  
 - The instructor encouraged extending the project toward **calorie tracking** and **meal planning**, since these features would increase the platform’s practical value.  
 - It was suggested to explore **badges for recipe healthiness** and **possible allergen indicators** to guide users with dietary restrictions.  
-- The **language switch functionality** was highlighted as a positive and inclusive design choice, and its **further utilization** (for dynamic recipe labels or local nutritional data) was recommended.
+- The **language switch functionality** was highlighted as a positive and inclusive design choice; however, it was pointed out that it **could benefit from extensions** for dynamic recipe labels or local nutritional data.
 
 ### Reflections
 The team realized the importance of designing for diverse dietary needs and plans to incorporate these suggestions in upcoming milestones.  
