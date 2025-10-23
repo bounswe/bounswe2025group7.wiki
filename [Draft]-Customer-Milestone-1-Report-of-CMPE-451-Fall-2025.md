@@ -123,10 +123,10 @@ The timely delivery of this milestone allows the overall project plan to continu
 ---
 
 ### **5. Duran Kaan Altın**
-- **Responsibilities:** Mobile frontend development, documentation.  
+- **Responsibilities:** Mobile and web frontend development, documentation.  
 - **Main Contributions:** Implemented `RecipeDetail` and `MyRecipe` screens; handled navigation refactors and minor bug fixes.  
 - **Key PRs:** [#435](https://github.com/bounswe/bounswe2025group7/pull/435), [#450](https://github.com/bounswe/bounswe2025group7/pull/450), [#461](https://github.com/bounswe/bounswe2025group7/pull/461)  
-- **Non-Code:** Authored milestone report sections and maintained release notes.
+- **Non-Code:** Authored milestone report sections and documentation for Software Requirement, Project Plan, Ethics and Accessibility also maintained release notes.
 
 ---
 
@@ -156,7 +156,7 @@ The timely delivery of this milestone allows the overall project plan to continu
 
 ## 8. Reflection & Next Steps
 
-**Milestone 1** was fully successful and established a strong technical base for the upcoming iterations.
+**Customer Milestone 1** was fully successful and established a strong technical base for the upcoming iterations.
 
 ### Next Focus Areas
 - **Meal planning module** with daily calorie recommendations.  
