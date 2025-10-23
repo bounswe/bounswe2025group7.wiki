@@ -140,9 +140,9 @@ The timely delivery of this milestone allows the overall project plan to continu
 ---
 
 ### **7. Yiğit Memceroktay**
-- **Responsibilities:** Testing & QA.  
-- **Main Contributions:** Developed unit test suite for mobile and API modules.  
-- **Key PR:** [#448](https://github.com/bounswe/bounswe2025group7/pull/448)  
+- **Responsibilities:** Mobile Developer, Testing & QA.  
+- **Main Contributions:** Developed unit test suite for mobile and API modules. Created the authentication system for the mobile.
+- **Key PR:** [#448](https://github.com/bounswe/bounswe2025group7/pull/448), [#340](https://github.com/bounswe/bounswe2025group7/pull/340)
 - **Non-Code:** Maintained test coverage metrics and CI integration.
 
 ---
