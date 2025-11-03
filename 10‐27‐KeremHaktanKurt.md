@@ -1,3 +1,3 @@
-- Discussed the new functionalities to be implemented.
-- Examined the translation errors in the feed.
-- Extended how to extend translation to mobile development.
+- New functionalities for the project is discussed.
+- Translation options and method is discussed with Kerem.
+- The differences between the mobile and the web is discussed.
