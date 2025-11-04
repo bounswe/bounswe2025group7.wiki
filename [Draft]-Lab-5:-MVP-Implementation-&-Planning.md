@@ -17,7 +17,9 @@ Our next milestone focuses on personalization, accessibility, and inclusivity th
   - Enable users to log meals, calculate daily intake, and visualize calorie data integrated with the FatSecret API.
 - **3.Meal Planning Module**
   - Allow users to plan weekly meals aligned with calorie goals and dietary preferences.
-- **4.Recipe Badges (Optional)**
+- **4.Micronutrients Information Display**
+  - Display micronutrient information for recipes.
+- **5.Recipe Badges (Optional)**
   - Display badges such as “Vegan,” “Lactose-Free,” and “High-Protein” for improved user awareness.
 
 #### Justification
