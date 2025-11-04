@@ -43,6 +43,7 @@ These features were identified based on user stories, FatSecret API dependencies
 
 #### 2.2 Issue Tracking
 
+Issues will be under three main activities; Backend, Web and Mobile. All features will be under the according activity.
 
 ---
 
