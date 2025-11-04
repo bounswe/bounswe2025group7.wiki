@@ -12,7 +12,7 @@
 
 Our next milestone focuses on personalization, accessibility, and inclusivity through the following objectives:
 - **1.Full Translation of All Features**
-  - Extend multilingual support (English ↔ Turkish) for all frontend, backend, and mobile components using dynamic i18n files.	
+  - Extend multilingual support (English ↔ Turkish) for all frontend, backend, and mobile.	
 - **2.Calorie Tracking System**
   - Enable users to log meals, calculate daily intake, and visualize calorie data integrated with the FatSecret API.
 - **3.Meal Planning Module**
