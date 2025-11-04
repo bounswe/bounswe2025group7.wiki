@@ -51,7 +51,7 @@ Issues will be under three main activities; Backend, Web and Mobile. All feature
 -	Methodology: Agile–Scrum (2-week sprints)
 -	Workflow: feature branch → pull request → code review → merge → deploy
 -	Tools: Github, WhatsApp
--	Coordination: Api-docs for backend/frontend alignment
+-	Coordination: Weekly meetings, and off-schedule meetings on need.
 -	Testing: Unit, integration, and manual acceptance tests at each sprint end
 
 ---
@@ -60,9 +60,8 @@ Issues will be under three main activities; Backend, Web and Mobile. All feature
 
 | Mechanism | Description |
 |------------|-------------|
-| GitHub Insights | Tracks commit frequency and issue resolution |
-| CI/CD Reports | Automated test coverage results |
-| Burndown Charts | Sprint task progress tracking |
+| GitHub Project | Overview of the workflow |
+| GitHub Issues | Tracks bits of work completed by each member |
 | Milestone Reviews | Weekly instructor feedback checkpoint |
 
 **Progress Snapshot:**
@@ -144,5 +143,6 @@ Acceptance Benchmarks
 
 - @duran0
 - @kerembozkurt2002
+- @poyrazogluyigit
 
 ---
