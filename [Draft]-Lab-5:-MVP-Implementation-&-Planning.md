@@ -77,13 +77,7 @@ Issues will be under three main activities; Backend, Web and Mobile. All feature
 
 ### 3. Lessons Learned and Mitigation
 
-| Challenge | Lesson Learned | Mitigation |
-|------------|----------------|-------------|
-| Integration delays | Need clearer API contracts | Introduced Swagger validation before merge |
-| Late accessibility checks | Should start earlier | Added WCAG validation to CI pipeline |
-| Unclear issue ownership | Needed explicit roles | Each issue now assigned with responsible developer |
-
-These steps improved collaboration, test consistency, and delivery speed.
+We did not encounter any major challenges during the previous milestone. This should be interpreted as an evidence of how our team works smoothly and efficiently.
 
 ---
 
