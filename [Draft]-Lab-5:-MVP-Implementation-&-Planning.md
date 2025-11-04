@@ -12,7 +12,7 @@
 
 Our next milestone focuses on personalization, accessibility, and inclusivity through the following objectives:
 - **1.Full Translation of All Features**
-  - Extend multilingual support (English ↔ Turkish) for all frontend, backend, and mobile.	
+  - Extend multilingual support (English ↔ Turkish ↔ Mandarin) for all frontend, backend, and mobile.	
 - **2.Calorie Tracking System**
   - Enable users to log meals, calculate daily intake, and visualize calorie data integrated with the FatSecret API.
 - **3.Meal Planning Module**
@@ -50,7 +50,7 @@ Issues will be under three main activities; Backend, Web and Mobile. All feature
 #### 2.3 Execution Practice
 -	Methodology: Agile–Scrum (2-week sprints)
 -	Workflow: feature branch → pull request → code review → merge → deploy
--	Tools: GitHub Actions (build, test, deploy automation)
+-	Tools: Github, WhatsApp
 -	Coordination: Api-docs for backend/frontend alignment
 -	Testing: Unit, integration, and manual acceptance tests at each sprint end
 
