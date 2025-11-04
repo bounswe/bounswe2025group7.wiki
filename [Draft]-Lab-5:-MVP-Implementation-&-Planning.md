@@ -149,5 +149,6 @@ Acceptance Benchmarks
 #### **Team Members**
 
 - @duran0
+- @kerembozkurt2002
 
 ---
