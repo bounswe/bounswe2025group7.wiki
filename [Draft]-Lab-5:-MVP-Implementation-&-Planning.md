@@ -98,7 +98,7 @@ These steps improved collaboration, test consistency, and delivery speed.
 | Mobile | Mocha | Expo Jest | ~40% |
 
 #### Focus Areas
--	Calorie tracking logic and i18n language switch
+-	Calorie tracking logic and language switch
 -	Black-box and white-box testing for all core modules
 -	Regression tests run automatically on every CI/CD pipeline build
 
