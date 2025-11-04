@@ -11,14 +11,14 @@
 #### MVP Goals
 
 Our next milestone focuses on personalization, accessibility, and inclusivity through the following objectives:
-**1.	Full Translation of All Features**
- -	Extend multilingual support (English ↔ Turkish) for all frontend, backend, and mobile components using dynamic i18n files.	
-**2.	Calorie Tracking System**
- - 	Enable users to log meals, calculate daily intake, and visualize calorie data integrated with the FatSecret API.
-**3.	Meal Planning Module**
- -	Allow users to plan weekly meals aligned with calorie goals and dietary preferences.
-**4.	Recipe Badges (Optional)**
- -	Display badges such as “Vegan,” “Lactose-Free,” and “High-Protein” for improved user awareness.
+- **1.Full Translation of All Features**
+  - Extend multilingual support (English ↔ Turkish) for all frontend, backend, and mobile components using dynamic i18n files.	
+- **2.Calorie Tracking System**
+  - Enable users to log meals, calculate daily intake, and visualize calorie data integrated with the FatSecret API.
+- **3.Meal Planning Module**
+  - Allow users to plan weekly meals aligned with calorie goals and dietary preferences.
+- **4.Recipe Badges (Optional)**
+  - Display badges such as “Vegan,” “Lactose-Free,” and “High-Protein” for improved user awareness.
 
 #### Justification
 
