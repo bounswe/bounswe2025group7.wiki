@@ -84,11 +84,11 @@ We did not encounter any major challenges during the previous milestone. This sh
 
 #### Frameworks and Coverage
 
-| Platform | Framework | Coverage Tool | Current Coverage |
-|-----------|------------|----------------|------------------|
-| Backend | JUnit | Jacoco | ~62% |
-| Frontend | Jest | Istanbul | ~55% |
-| Mobile | Mocha | Expo Jest | ~40% |
+| Platform | Framework |
+|-----------|------------|
+| Backend | JUnit | 
+| Frontend | Jest | 
+| Mobile | Jest|
 
 #### Focus Areas
 -	Calorie tracking logic and language switch
