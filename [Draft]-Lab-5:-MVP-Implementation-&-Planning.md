@@ -91,7 +91,7 @@ We did not encounter any major challenges during the previous milestone. This sh
 | Mobile | Jest|
 
 #### Focus Areas
--	Calorie tracking logic and language switch
+-	Styling unit tests for web frontend and mobile to prevent unintended UI and UX changes.
 -	Black-box and white-box testing for all core modules
 -	Regression tests run automatically on every CI/CD pipeline build
 
