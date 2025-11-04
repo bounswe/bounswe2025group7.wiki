@@ -43,6 +43,14 @@
 
 ## Burak Korkmaz
 
+* Meeting Planning
+* Apply Privacy by Design Principles
+* Collect minimal personal data 
+* Create new issues
+* Create new VM
+* Disscuss W3C Standards
+* Deploy backend and database
+
 ## Kerem Bozkurt
 
 ## Hasan Arda Güneş
