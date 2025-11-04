@@ -48,6 +48,6 @@
 ---
 
 ## Kerem Haktan Kurt
-- Reviewed backend–frontend integration points  
+- Reviewed frontend integration points  
 - Planned validation rules for new features  
 - Checked needed integration tests  
