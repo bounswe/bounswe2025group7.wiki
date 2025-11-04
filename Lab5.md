@@ -1,55 +1,53 @@
-## **Kerem Bozkurt**
-- Calorie Tracking System backend logic  
-- FatSecret API integration & data parsing  
-- Nutrition service test cases (JUnit)  
-- Progress tracking + GitHub Project updates  
+## Kerem Bozkurt
+- Looked at needed features for the Calorie Tracking System  
+- Checked FatSecret API docs and how we can use it  
+- Helped plan the GitHub Project board structure  
 
 ---
 
-## **Yigit Kagan Poyrazoglu**
-- Translation system (web frontend) — i18n integration  
-- Language switcher UI development  
-- Accessibility checks (WCAG AA)  
-- Jest test coverage for UI text updates  
+## Yigit Kagan Poyrazoglu
+- Reviewed requirements for full translation (EN–TR–Mandarin)  
+- Listed web components that need i18n  
+- Planned basic accessibility checks  
 
 ---
 
-## **Erencem Ozbey**
-- Meal Planning backend models & endpoints  
-- Weekly meal plan database schema design  
-- End-to-end tests for meal creation/edit/delete  
+## Erencem Ozbey
+- Reviewed Meal Planning feature ideas  
+- Planned database and backend model  
+- Listed possible backend endpoints  
 
 ---
 
-## **Burak Korkmaz**
-- Mobile app translation coverage  
-- Mobile UI calorie visualization components  
-- Jest unit tests for styling and UX stability  
+## Burak Korkmaz
+- Checked translation needs on mobile  
+- Planned mobile calorie visualization  
+- Reviewed UI elements for updates  
 
 ---
 
-## **Hasan Arda Gunes**
-- Recipe Badges schema extension (vegan, lactose-free, etc.)  
-- JSON-LD & ActivityStreams interoperability validation  
-- Badge display logic on web frontend  
+## Hasan Arda Gunes
+- Reviewed how to add Recipe Badges (vegan, lactose-free, etc.)  
+- Planned schema changes  
+- Checked how badges will appear on the recipe page  
 
 ---
 
-## **Yigit Memceroktay**
-- Frontend micronutrient information display  
-- Integrating backend nutrition data into UI  
-- Manual cross-browser regression testing  
+## Yigit Memceroktay
+- Planned micronutrient information UI  
+- Checked required backend data  
+- Listed UI components to update  
 
 ---
 
-## **Duran Kaan Altin**
-- Sprint coordination & weekly meeting summaries  
-- Acceptance test plan preparation  
-- Demo preparation & documentation alignment  
+## Duran Kaan Altin
+- Helped plan sprint tasks and weekly meetings  
+- Prepared first draft of acceptance test checklist  
+- Organized notes for future demo preparation  
 
 ---
 
-## **Kerem Haktan Kurt**
-- Backend–frontend API interface documentation  
-- Input validation & error-handling improvements  
-- Integration tests for calorie + meal planning modules  
+## Kerem Haktan Kurt
+- Reviewed backend–frontend integration points  
+- Planned validation rules for new features  
+- Checked needed integration tests  
