@@ -1,10 +1,9 @@
-## Contributions
 
-- Implemented micronutrients.
+- Started and finished micronutrients backend.
 - Started calorie tracking.
-- Added new models.
+- Discuss calorie tracking fields.
 - Created new issues.
 
 ## Issues
-- Adding calorie tracking. [see issue](https://github.com/bounswe/bounswe2025group7/issues/473)
-- Adding micro nutrients. [see issue](https://github.com/bounswe/bounswe2025group7/issues/474)
+- Micro nutrients. [issue](https://github.com/bounswe/bounswe2025group7/issues/474)
+- Calorie Tracking [issue](https://github.com/bounswe/bounswe2025group7/issues/473)
