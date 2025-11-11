@@ -14,6 +14,8 @@
 - Reviewed and discussed new MVP features with the team.  
 - Coordinated the division of micronutrient and calorie-related tasks among team members.  
 - Evaluated possible backend architecture scenarios for upcoming MVP functionalities.
+- Added calorie tracking functions for backend.
+- Unit test check for services.
 
 ---
 
