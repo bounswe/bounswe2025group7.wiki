@@ -27,9 +27,10 @@
 
 ---
 
-## Yiğit Memçeroğtay
+## Yiğit Memceroktay
 - Discussed the implementation of translation functionality for the recipe page.  
 - Reviewed UI options for the mobile interface with the team.
+- Implemented the recent feed unit test for the backend -> [493](https://github.com/bounswe/bounswe2025group7/issues/493)
 
 ---
 
