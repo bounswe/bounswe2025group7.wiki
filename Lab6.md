@@ -22,6 +22,8 @@
 ## Hasan Arda Güneş
 - Discussed backend translation possibilities.  
 - Reviewed the current translation structure with the team for potential improvements.
+- Reviewed MVP features with the team.
+- Unit test for submit interest form.
 
 ---
 
