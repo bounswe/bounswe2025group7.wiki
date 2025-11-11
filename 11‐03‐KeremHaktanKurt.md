@@ -1,0 +1,1 @@
+* Researched on the furthere implementation regarding mobile calorie page.
