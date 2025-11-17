@@ -33,9 +33,11 @@
 
 ## Burak Korkmaz
 
-* Discussed nutrition data implementation
-* Discussed efficient recipe frontend page with updated fields
-* Taking Meeting Notes of this week.
+* Discussed nutrition data implementation [issue](https://github.com/bounswe/bounswe2025group7/issues/350)
+* Discussed efficient recipe frontend page with updated fields [issue] (https://github.com/bounswe/bounswe2025group7/issues/348)
+* Discussed SRS with teammates
+* Discussed and finalized the project roadmap for coming milestones.
+* Taking Meeting Notes of this week. [issue](https://github.com/bounswe/bounswe2025group7/issues/358)
 
 ## Kerem Bozkurt
 * Contributed to expanding the SRS document with the newly introduced requirements from the course.
