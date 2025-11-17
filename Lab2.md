@@ -43,13 +43,13 @@
 
 ## Burak Korkmaz
 
-* Meeting Planning
-* Apply Privacy by Design Principles
-* Collect minimal personal data 
-* Create new issues
-* Create new VM
-* Disscuss W3C Standards
-* Deploy backend and database
+* Meeting Planning 
+* Apply Privacy by Design Principles [issue](https://github.com/bounswe/bounswe2025group7/issues/310)
+* Collect minimal personal data [issue](https://github.com/bounswe/bounswe2025group7/issues/311)
+* Pseudonymize sensitive fields [issue](https://github.com/bounswe/bounswe2025group7/issues/313)
+* Create new VM on Google Cloud Platform [link](http://35.198.76.72:3000)
+* Disscuss W3C Standards 
+* Deploy backend and database [issue](https://github.com/bounswe/bounswe2025group7/issues/296)
 
 ## Kerem Bozkurt
 
