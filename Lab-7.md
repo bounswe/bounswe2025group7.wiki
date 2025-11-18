@@ -7,7 +7,7 @@
 * Introduction and Problem definition part of Demo [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/508)
 * New User Scenario for Translation [Issue](https://github.com/bounswe/bounswe2025group7/issues/504)
 * ReDeploy app in GCP [Issue](https://github.com/bounswe/bounswe2025group7/issues/515)
-### Opened Issues:
+### Opened Issues for my teammates:
 * [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/503)
 * [Issue 3](https://github.com/bounswe/bounswe2025group7/issues/505)
 * [Issue 4](https://github.com/bounswe/bounswe2025group7/issues/507)
