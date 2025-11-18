@@ -17,6 +17,20 @@
 * Created the outline document for Demo the second demo -> [502](https://github.com/bounswe/bounswe2025group7/issues/502)
 * Created the demo use case scenario of demonstrating the translation feature for the mobile app -> [504](https://github.com/bounswe/bounswe2025group7/issues/504)
 * Identified the progress status of milestone 2 delivarables 
+
+
+***
+
+# Erencem Özbey
+* Devised user scenarios for MVP with Yiğit Kağan Poyrazoğlu [https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation]
+* Tested the semantic search functionality for micro-nutrients.
+* Generated mock data for the MVP user scenarios.
+* Investigated how to deploy Expo mobile from local.  
+* Opened an issue for an MVP demonstration requirement [516](https://github.com/bounswe/bounswe2025group7/issues/516)
+
+
+
+
 ***
 
 # Yigit Kagan Poyrazoglu 
