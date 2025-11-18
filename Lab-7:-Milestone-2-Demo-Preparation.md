@@ -66,7 +66,7 @@
 | UX Strategy Presenter | Burak Korkmaz | Explains UX rationale |
 | Web Demo Operator | Duran Kaan Altın | Runs live web demo |
 | Mobile Demo Operator | Kerem Haktan Kurt | Walks through mobile app |
-| Observer / Feedback Recorder | - | Takes notes on feedback & timing |
+| Observer / Feedback Recorder | Every Team Member | Takes notes on feedback & timing |
 
 ---
 
