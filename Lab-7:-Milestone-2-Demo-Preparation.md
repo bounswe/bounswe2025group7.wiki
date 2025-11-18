@@ -2,14 +2,14 @@
 
 ## 1. Tech Status Check
 - **Web Application:**  
-  - Deployment link: [Insert URL]  
-  - Current status: [Deployed / Pending / In Progress]  
-  - Known issues: [List any]  
+  - Deployment link: [Website URL](https://heath.engineer)  
+  - Current status: [Deployed]  
+  - Known issues: [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/296) [Issue 2](https://github.com/bounswe/bounswe2025group7/issues/370)  
 
 - **Mobile Application:**  
   - Demo build version: [Insert version / link]  
-  - Current status: [Ready / Pending / In Progress]  
-  - Known issues: [List any]  
+  - Current status: [Ready]  
+  - Known issues: [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/507)
 
 ---
 
