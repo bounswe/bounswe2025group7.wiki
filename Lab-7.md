@@ -19,6 +19,13 @@
 * Identified the progress status of milestone 2 delivarables 
 ***
 
+# Yigit Kagan Poyrazoglu 
+
+* Devised user scenarios for micronutrient demo with Erencem Ozbey [https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation]
+* Devised user scenarios for calorie tracking demo with Erencem Ozbey, Duran Kaan Altin
+* Discussed the upcoming modifications to the recipe detail page with Burak Korkmaz
+
+
 ***
 
 # Kerem Haktan Kurt
