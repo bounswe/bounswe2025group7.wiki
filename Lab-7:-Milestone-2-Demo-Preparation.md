@@ -70,6 +70,6 @@
 
 ---
 
-##5. Status of software requirements compliance
+## 5. Status of software requirements compliance
 
 ---
