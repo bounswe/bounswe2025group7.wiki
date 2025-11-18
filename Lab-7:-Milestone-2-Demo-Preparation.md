@@ -59,7 +59,7 @@
 
 ---
 
-## 4. Role Assignments
+## 4. Demo Plan
 | Role | Team Member | Responsibilities |
 |------|--------------|------------------|
 | Presenter (Intro & Problem) | [Name] | Introduces project, sets context |
@@ -67,5 +67,9 @@
 | Web Demo Operator | [Name] | Runs live web demo |
 | Mobile Demo Operator | [Name] | Walks through mobile app |
 | Observer / Feedback Recorder | [Name] | Takes notes on feedback & timing |
+
+---
+
+##5. Status of software requirements compliance
 
 ---
