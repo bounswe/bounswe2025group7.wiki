@@ -18,8 +18,8 @@
 1. Introduction  
 2. Problem Definition  
 3. UX Strategy  
-4. Web Demo (User Scenario 1)  
-5. Mobile Demo (User Scenario 2)  
+4. Web Demo 
+5. Mobile Demo 
 6. Feedback & Discussion  
 
 ---
