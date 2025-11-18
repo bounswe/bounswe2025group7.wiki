@@ -49,13 +49,15 @@
 - **Expected Outcome:** [The translation feature is demonstrated successfully]  
 
 ### **User Scenario 3 – Web Application**
-- **Goal:** [The user tries to track of calorie record]  
+- **Goal:** The user tries to track calorie record  
+- **Precondition:** 1. After the partner in [User scenario 1] dies, the user has opened the recipe page for the banana cake.  
 - **Steps:**  
-  1. [Step 1 description]  
-  2. [Step 2 description]  
-  3. [Step 3 description]  
-- **Feature(s) Highlighted:** [List specific features you want feedback on]  
-- **Expected Outcome:** [Briefly state the intended result]  
+  1. Other members of the group attempt to carry the partner's corpse away, but fail.
+  2. The user wonders what the partner ate.
+  3. Another member from the group takes over as the user and navigates to the calorie tracking page. 
+  4. Now it is visible that the dead partner ate around 15000 kcals of banana cake. 
+- **Feature(s) Highlighted:** Users can track what they ate; calorie of what they ate is also stored. 
+- **Expected Outcome:** The functionality is successfully demonstrated.
 
 ---
 
@@ -66,13 +68,10 @@
 | UX Strategy Presenter | Burak Korkmaz | Explains UX rationale |
 | Web Demo Operator | Duran Kaan Altın | Runs live web demo |
 | Mobile Demo Operator | Kerem Haktan Kurt | Walks through mobile app |
-| Observer / Feedback Recorder | Every Team Member | Takes notes on feedback & timing |
+| Observer / Feedback Recorder | - | Takes notes on feedback & timing |
 
 ---
 
 ## 5. Status of software requirements compliance
-| Platform | Expected Days until completion | 
-|------|--------------|
-| Web | 5 days |
-| Mobile | 5 days |
+
 ---
