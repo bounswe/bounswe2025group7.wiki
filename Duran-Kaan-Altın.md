@@ -31,6 +31,7 @@ I'm a 4th-grade computer engineering student at **Bogazici University**.
 - [10-27-2025](https://github.com/bounswe/bounswe2025group7/wiki/10%E2%80%9027%E2%80%90DuranKaanAltin)
 - [11-03-2025](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9003%E2%80%90DuranKaanAltin)
 - [11-10-2025](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9010%E2%80%90DuranKaanAltin)
+- [11-17-2025](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9017%E2%80%90DuranKaanAltin)
 ## Contact Information
 
 - **Email:** [duran.altin@std.bogazici.edu.tr](mailto:duran.altin@std.bogazici.edu.tr)  
