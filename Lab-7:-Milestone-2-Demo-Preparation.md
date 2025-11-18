@@ -35,14 +35,15 @@
 - **Feature(s) Highlighted:** [List specific features you want feedback on]  
 - **Expected Outcome:** [Briefly state the intended result]  
 
-### **User Scenario 2 – Mobile Application**
-- **Goal:** [Describe what the user is trying to accomplish]  
+### **User Scenario 2 – Mobile-Translation**
+- **Goal:** The user tries to translate a English recipe to Japanese
 - **Steps:**  
-  1. [Step 1 description]  
-  2. [Step 2 description]  
-  3. [Step 3 description]  
-- **Feature(s) Highlighted:** [List specific features you want feedback on]  
-- **Expected Outcome:** [Briefly state the intended result]  
+  1. The user browses the recent feed 
+  2. The user picks a recipe
+  3. The user clicks on the Japanese button on the recipe page
+  4. The user verifies that the recipe is translated to Japanese correctly
+- **Feature(s) Highlighted:** [Translation]  
+- **Expected Outcome:** [The translation feature is demonstrated successfully]  
 
 ---
 
