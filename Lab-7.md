@@ -23,8 +23,8 @@
 
 # Kerem Haktan Kurt
 * Prepared for the mobile demo. [509](https://github.com/bounswe/bounswe2025group7/issues/509)
-* Scenarios to be done is discussed with teammates.
-* Finalize the unit tests that and review them. [490](https://github.com/bounswe/bounswe2025group7/issues/490), [491](https://github.com/bounswe/bounswe2025group7/issues/491)
+* Scenarios to be done are discussed with teammates.
+* Finalize the unit tests and review them. [490](https://github.com/bounswe/bounswe2025group7/issues/490), [491](https://github.com/bounswe/bounswe2025group7/issues/491)
 ### Opened/Closed/Assigned Issues:
 * [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/491)
 * [Issue 2](https://github.com/bounswe/bounswe2025group7/issues/490)
