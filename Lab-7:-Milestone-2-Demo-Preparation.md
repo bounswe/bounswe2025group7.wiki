@@ -15,11 +15,11 @@
 
 ## 2. Demo Structure Overview
 **Proposed Flow:**
-1. Introduction  
-2. Problem Definition  
-3. UX Strategy  
-4. Web Demo 
-5. Mobile Demo 
+1. Introduction  [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/508)
+2. Problem Definition  [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/508)
+3. UX Strategy
+4. Web Demo [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/510)
+5. Mobile Demo [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/509)
 6. Feedback & Discussion  
 
 ---
