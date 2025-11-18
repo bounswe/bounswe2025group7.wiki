@@ -24,7 +24,7 @@
 
 ---
 
-## 3. User Scenarios
+## 3. Demo Cases
 
 ### **User Scenario 1 – Web Application**
 - **Goal:** The user tries to check micronutrient info of a recipe (namely, potassium amount in a banana cake)  
