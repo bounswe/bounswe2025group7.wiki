@@ -14,7 +14,7 @@
 
 ***
 # Yiğit Memceroktay
-* Created the outline document for Demo the second demo -> [502](https://github.com/bounswe/bounswe2025group7/issues/502)
+* Created the outline document for the second demo -> [502](https://github.com/bounswe/bounswe2025group7/issues/502)
 * Created the demo use case scenario of demonstrating the translation feature for the mobile app -> [504](https://github.com/bounswe/bounswe2025group7/issues/504)
 * Identified the progress status of milestone 2 delivarables 
 ***
