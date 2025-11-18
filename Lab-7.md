@@ -37,7 +37,7 @@
 
 * Devised user scenarios for micronutrient demo with Erencem Ozbey [https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation]
 * Devised user scenarios for calorie tracking demo with Erencem Ozbey, Duran Kaan Altin
-* Discussed the upcoming modifications to the recipe detail page with Burak Korkmaz
+* Discussed the upcoming modifications to the recipe detail page with Burak Korkmaz [#519](https://github.com/bounswe/bounswe2025group7/issues/519)
 
 
 ***
