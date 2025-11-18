@@ -64,3 +64,15 @@
 ### Opened Issues:
 * [#510](https://github.com/bounswe/bounswe2025group7/issues/510)
 
+***
+# Hasan Arda Güneş
+* Finished and opened PR for Submit Interest Form unit test. [#517](https://github.com/bounswe/bounswe2025group7/pull/517)
+* Discussed possible user scenerios. [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
+* Prepared user scenerio for calorie tracking. [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+* Helped prepare document for the demo.
+* Found a bug in backend, working to fix it. [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+
+### Opened/Assigned Issues:
+* [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+* [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+
