@@ -71,7 +71,7 @@
 ---
 
 ## 5. Status of software requirements compliance
-| Platform | Duration | 
+| Platform | Expected Days until completion | 
 |------|--------------|
 | Web | 5 days |
 | Mobile | 5 days |
