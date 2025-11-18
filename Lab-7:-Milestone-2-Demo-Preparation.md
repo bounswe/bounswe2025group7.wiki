@@ -45,6 +45,15 @@
 - **Feature(s) Highlighted:** [Translation]  
 - **Expected Outcome:** [The translation feature is demonstrated successfully]  
 
+### **User Scenario 3 – Web Application**
+- **Goal:** [The user tries to track of calorie record]  
+- **Steps:**  
+  1. [Step 1 description]  
+  2. [Step 2 description]  
+  3. [Step 3 description]  
+- **Feature(s) Highlighted:** [List specific features you want feedback on]  
+- **Expected Outcome:** [Briefly state the intended result]  
+
 ---
 
 ## 4. Role Assignments
