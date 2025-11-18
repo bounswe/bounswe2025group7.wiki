@@ -27,13 +27,16 @@
 ## 3. User Scenarios
 
 ### **User Scenario 1 – Web Application**
-- **Goal:** [Describe what the user is trying to accomplish]  
+- **Goal:** The user tries to check micronutrient info of a recipe (namely, potassium amount in a banana cake)  
 - **Steps:**  
-  1. [Step 1 description]  
-  2. [Step 2 description]  
-  3. [Step 3 description]  
-- **Feature(s) Highlighted:** [List specific features you want feedback on]  
-- **Expected Outcome:** [Briefly state the intended result]  
+  1. The user (and the partner) open the app
+  2. The partner talks about how they loved this specific banana cake recipe and ate it over 10 times in a single day. 
+  3. The partner dies of a heart attack.
+  4. The user decides to check the banana cake recipe. 
+  5. The user sees that the recipe contains an excessive amount of potassium.
+  6. The presentation goes on; the partner lies dead on the ground.
+- **Feature(s) Highlighted:** The recipes now track micronutrient info; namely, cholesterol, saturated fat, calcium, potassium, iron and sodium.
+- **Expected Outcome:** The feature is demonstrated successfully. Someone dies. 
 
 ### **User Scenario 2 – Mobile-Translation**
 - **Goal:** The user tries to translate a English recipe to Japanese
