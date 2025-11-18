@@ -62,11 +62,11 @@
 ## 4. Demo Plan
 | Role | Team Member | Responsibilities |
 |------|--------------|------------------|
-| Presenter (Intro & Problem) | [Name] | Introduces project, sets context |
-| UX Strategy Presenter | [Name] | Explains UX rationale |
-| Web Demo Operator | [Name] | Runs live web demo |
-| Mobile Demo Operator | [Name] | Walks through mobile app |
-| Observer / Feedback Recorder | [Name] | Takes notes on feedback & timing |
+| Presenter (Intro & Problem) | Burak Korkmaz | Introduces project, sets context |
+| UX Strategy Presenter | Burak Korkmaz | Explains UX rationale |
+| Web Demo Operator | Duran Kaan Altın | Runs live web demo |
+| Mobile Demo Operator | Kerem Haktan Kurt | Walks through mobile app |
+| Observer / Feedback Recorder | - | Takes notes on feedback & timing |
 
 ---
 
