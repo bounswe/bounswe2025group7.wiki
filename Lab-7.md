@@ -14,7 +14,7 @@
 
 ***
 # Yiğit Memceroktay
-* Created the outline document for the second demo -> [502](https://github.com/bounswe/bounswe2025group7/issues/502)
+* Created the outline document for Demo the second demo -> [502](https://github.com/bounswe/bounswe2025group7/issues/502)
 * Created the demo use case scenario of demonstrating the translation feature for the mobile app -> [504](https://github.com/bounswe/bounswe2025group7/issues/504)
 * Identified the progress status of milestone 2 delivarables 
 ***
@@ -23,7 +23,7 @@
 
 # Kerem Haktan Kurt
 * Prepared for the mobile demo. [509](https://github.com/bounswe/bounswe2025group7/issues/509)
-* Scenarios to be done are discussed with teammates.
+* Scenarios to be done are discussed with teammates. [Wiki Page](https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 * Finalize the unit tests and review them. [490](https://github.com/bounswe/bounswe2025group7/issues/490), [491](https://github.com/bounswe/bounswe2025group7/issues/491)
 ### Opened/Closed/Assigned Issues:
 * [Issue 1](https://github.com/bounswe/bounswe2025group7/issues/491)
