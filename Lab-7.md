@@ -22,7 +22,7 @@
 ***
 
 # Erencem Özbey
-* Devised user scenarios for MVP with Yiğit Kağan Poyrazoğlu [https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation]
+* Devised user scenarios for MVP with Yiğit Kağan Poyrazoğlu [scenarios](https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 * Tested the semantic search functionality for micro-nutrients.
 * Generated mock data for the MVP user scenarios.
 * Investigated how to deploy Expo mobile from local.  
