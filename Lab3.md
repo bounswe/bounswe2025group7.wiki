@@ -50,10 +50,12 @@
 
 
 ## Hasan Arda Güneş
-* Discussed SRS with teammates
-* Reviewed and closed the issues
-* Opened the issue to extend semantic search to frontend [issue](https://github.com/bounswe/bounswe2025group7/issues/355)
-* Update classes for external API
+* Discussed SRS with teammates. (Main focus was on backend)
+* Reviewed and closed the issues related to Privacy by Design Principles. [#311](https://github.com/bounswe/bounswe2025group7/issues/310), [#313](https://github.com/bounswe/bounswe2025group7/issues/313)
+* Worked on extending semantic search to frontend [issue](https://github.com/bounswe/bounswe2025group7/issues/355)
+* Updated and added classes in backend to work with nutrition external API. (Recipe,Ingredients, etc.)
+* Discussed how the current features will appear in the milestone.
+
 
 ## Kerem Haktan Kurt
 * Discussed on the SRS. (My main focus was on the functional requirements.)
