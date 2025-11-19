@@ -22,9 +22,10 @@
 ## Hasan Arda Gunes
 
 * Helped prepare demo with my teammates.
-* Hotfixed small bugs in backend
-* Started generating mock data for the application.[issue](https://github.com/bounswe/bounswe2025group7/issues/369)
-* Assisted in creating RecipeDetail Page.
+* Found and fixed a bug in backend in semantic search. [#382](https://github.com/bounswe/bounswe2025group7/pull/382)
+* Started generating mock recipes for the application.[issue](https://github.com/bounswe/bounswe2025group7/issues/369)
+* Assisted in creating RecipeDetail Page (Created alternative versions to choose from).
+* Arranged the macro nutrients into a better composed form in frontend.
 
 ## Yigit Memceroktay
 * Created a markdown template for the demo outline -> [372](https://github.com/bounswe/bounswe2025group7/issues/372)
