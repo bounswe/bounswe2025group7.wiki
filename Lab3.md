@@ -36,7 +36,7 @@
 * Discussed nutrition data implementation [issue](https://github.com/bounswe/bounswe2025group7/issues/350)
 * Discussed efficient recipe frontend page with updated fields [issue](https://github.com/bounswe/bounswe2025group7/issues/348)
 * Discussed SRS with teammates, finalize deliverables. (Main focus was on backend and devops side)
-* Discussed and finalized the project roadmap for coming milestones.
+* Discussed and finalized the project roadmap for coming milestones. Decided what will be shown in milestone for new features.
 * Taking Meeting Notes of this week. [issue](https://github.com/bounswe/bounswe2025group7/issues/358)
 
 ## Kerem Bozkurt
