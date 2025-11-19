@@ -23,7 +23,7 @@
 
 * Helped prepare demo with my teammates.
 * Found and fixed a bug in backend in semantic search. [#382](https://github.com/bounswe/bounswe2025group7/pull/382)
-* Started generating mock recipes for the application.[issue](https://github.com/bounswe/bounswe2025group7/issues/369)
+* Started generating mock recipes for the application.[#369](https://github.com/bounswe/bounswe2025group7/issues/369)
 * Assisted in creating RecipeDetail Page (Created alternative versions to choose from).
 * Arranged the macro nutrients into a better composed form in frontend.
 
