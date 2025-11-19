@@ -1,3 +1,3 @@
 - Implemented on the Saved Recipe Page in mobile with all functionalities (337)[https://github.com/bounswe/bounswe2025group7/issues/337]
 - Implemented Internationalization (i18n) Support so users can change the application language via the settings page. [324](https://github.com/bounswe/bounswe2025group7/issues/324)
-- Test the backend API endpoints that are integrated into the mobile application. [347] (https://github.com/bounswe/bounswe2025group7/issues/347)
+- Test the backend API endpoints that are integrated into the mobile application. [347](https://github.com/bounswe/bounswe2025group7/issues/347)
