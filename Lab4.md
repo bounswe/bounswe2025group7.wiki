@@ -44,6 +44,6 @@
 * Reviewed 3 prs from my teammates. [375](https://github.com/bounswe/bounswe2025group7/pull/375), [374](https://github.com/bounswe/bounswe2025group7/pull/374), [367](https://github.com/bounswe/bounswe2025group7/pull/367)
 
 ## Kerem Bozkurt
+* Worked on SavedRecipe page for mobile. [issue](https://github.com/bounswe/bounswe2025group7/issues/337)
 * Worked about the demo with teammates
-* Prepared the Lab44 report.
-* Worked on SavedRecipe page for mobile.
+* Prepared the Lab4 report.
