@@ -20,10 +20,11 @@
 ---
 
 ## Hasan Arda Güneş
-- Discussed backend translation possibilities.  
+- Discussed backend translation possibilities and its design.  
+- Created the relevant classes for translation in backend(service,response,request,controller). [#470](https://github.com/bounswe/bounswe2025group7/issues/470)
 - Reviewed the current translation structure with the team for potential improvements.
-- Reviewed MVP features with the team.
-- Unit test for submit interest form.
+- Reviewed MVP features with the team. Discussed about the features from milestone 1 feedback and how it will affect the backend.
+- Worked on creating unit test for submit interest form with junit. [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
 
 ---
 
