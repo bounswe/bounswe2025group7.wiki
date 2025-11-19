@@ -7,5 +7,13 @@
 - Implement color and design structure [407](https://github.com/bounswe/bounswe2025group7/issues/407)
 - Implement feed by user in the api test page in mobile [410](https://github.com/bounswe/bounswe2025group7/issues/410)
 - Implementing the Share Recipe functionality in mobile. [431](https://github.com/bounswe/bounswe2025group7/issues/431)
--
-- Test the backend API endpoints that are integrated into the mobile application. [347](https://github.com/bounswe/bounswe2025group7/issues/347)
+- Implementing API endpoints in SavedRecipe page for mobile. [430](https://github.com/bounswe/bounswe2025group7/issues/430)
+- Implement check-first-login in tests [428](https://github.com/bounswe/bounswe2025group7/issues/428)
+- Implement delete comment in the tests. [426](https://github.com/bounswe/bounswe2025group7/issues/430)
+- Implement get-feed-comments in tests [423](https://github.com/bounswe/bounswe2025group7/issues/423)
+- Implement comment-feed in the test [420](https://github.com/bounswe/bounswe2025group7/issues/420)
+- Implement get-feed-other-user in the tests [419](https://github.com/bounswe/bounswe2025group7/issues/419)
+-  Implement like and unlike feed tests in the test page. [416](https://github.com/bounswe/bounswe2025group7/issues/416)
+-  Create create-feed and add it to api test [413](https://github.com/bounswe/bounswe2025group7/issues/413)
+-  Implement get-recent-feeds in the api test [412](https://github.com/bounswe/bounswe2025group7/issues/412)
+
