@@ -11,10 +11,10 @@
 ---
 
 ## Burak Korkmaz
-- Reviewed and discussed new MVP features with the team.  
+- Reviewed and discussed new MVP features with the team. We talked about what our app needs.
 - Coordinated the division of micronutrient and calorie-related tasks among team members.  
-- Evaluated possible backend architecture scenarios for upcoming MVP functionalities.
-- Added calorie tracking functions for backend.
+- Evaluated possible backend architecture scenarios for upcoming MVP functionalities. It was mostly related to feedback from milestone 1.
+- Added calorie tracking functions for backend. [issue](https://github.com/bounswe/bounswe2025group7/issues/473)
 - Unit test check for services. [issue](https://github.com/bounswe/bounswe2025group7/issues/496)
 
 ---
