@@ -14,10 +14,10 @@
 
 ## Burak Korkmaz
 
-* Helped prepare demo with my teammates.
-* Merged and deployed the latest upgrades.
+* Helped prepare demo with my teammates. I focused on mostly introduction part of demoç
+* Merged and deployed the latest upgrades. Synchronize new features with app and website.
 * Hotfixed small bugs in Recipe Creation Page. [commit](https://github.com/bounswe/bounswe2025group7/commit/3eec6e9dd23faeb7212586ec7b63ad831d8af3bf)
-* Tried to obtain a domain for the application with Yigit Kagan. [issue](https://github.com/bounswe/bounswe2025group7/issues/370)
+* Started to obtain a domain for the application with Yigit Kagan. [issue](https://github.com/bounswe/bounswe2025group7/issues/370)
 
 ## Hasan Arda Gunes
 
