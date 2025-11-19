@@ -52,6 +52,10 @@
 * Deploy backend and database [issue](https://github.com/bounswe/bounswe2025group7/issues/296)
 
 ## Kerem Bozkurt
+* Opened an issue regarding Internationalization (i18n) support and assigned it to myself.  [issue](https://github.com/bounswe/bounswe2025group7/issues/324) 
+* Reviewed the latest W3C standards and examined the sections relevant to our project.
+* Organized the mobile development tasks and distributed the pages among team members.
+* Helped arda 
 
 ## Hasan Arda Güneş
 * Strengthen Security & Data Retention [issue](https://github.com/bounswe/bounswe2025group7/issues/322)
