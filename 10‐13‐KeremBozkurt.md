@@ -6,5 +6,5 @@
 - Implement InterestFormService with all functions in mobile (400)[https://github.com/bounswe/bounswe2025group7/issues/400]
 - Implement color and design structure (407)[https://github.com/bounswe/bounswe2025group7/issues/407]
 - Implement feed by user in the api test page in mobile (410)[https://github.com/bounswe/bounswe2025group7/issues/410]
-
+- Implementing the Share Recipe functionality in mobile (431)
 - Test the backend API endpoints that are integrated into the mobile application. [347](https://github.com/bounswe/bounswe2025group7/issues/347)
