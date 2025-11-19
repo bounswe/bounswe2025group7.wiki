@@ -40,10 +40,14 @@
 * Taking Meeting Notes of this week. [issue](https://github.com/bounswe/bounswe2025group7/issues/358)
 
 ## Kerem Bozkurt
+* Consolidated and finalized all software requirements following team discussions. [issue](https://github.com/bounswe/bounswe2025group7/issues/356)
 * Contributed to expanding the SRS document with the newly introduced requirements from the course.
+* Completed the Ethics and Accessibility Form as part of the requirements process. [issue](https://github.com/bounswe/bounswe2025group7/issues/356)
 * Collaborated on defining responsibilities for the mobile application's UI development tasks.
 * Finalized action items and deliverables for the next sprint based on team discussions.
 * Reviewed and confirmed the upcoming milestones in the project timeline.
+* Reviewed and closed issues: [issue](https://github.com/bounswe/bounswe2025group7/issues/323) [issue](https://github.com/bounswe/bounswe2025group7/issues/321) [issue](https://github.com/bounswe/bounswe2025group7/issues/319)
+
 
 ## Hasan Arda Güneş
 * Discussed SRS with teammates
