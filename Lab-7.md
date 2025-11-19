@@ -76,3 +76,15 @@
 * [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
 * [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
 
+***
+# Kerem Bozkurt
+* Implemented and opened PR for the Calorie Tracking system in Frontend. [#518](https://github.com/bounswe/bounswe2025group7/pull/518)
+* Participated in discussions about potential user scenarios. [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
+* Created user scenerio for calorie tracking. [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+* Contributed to preparing the documentation for the demo.
+
+### Opened/Closed/Assigned Issues:
+* [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+* [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+* [#520](https://github.com/bounswe/bounswe2025group7/issues/485)
+
