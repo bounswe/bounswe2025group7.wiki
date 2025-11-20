@@ -70,7 +70,7 @@
 * Discussed possible user scenerios related to new features with the teammates. [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
 * Prepared user scenerio for calorie tracking. [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
 * Helped the document preparation for the demo.
-* Found an issue in backend about Database, working to fix it. [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+* Found and worked on an issue in backend related to the Database. [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
 
 ### Opened/Assigned Issues:
 * [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
