@@ -10,6 +10,11 @@
 - Listed web components that need i18n  
 - Planned basic accessibility checks  
 
+### Assigned Issues
+* [#469](https://github.com/bounswe/bounswe2025group7/issues/469)
+* [#471](https://github.com/bounswe/bounswe2025group7/issues/471)
+* [#477](https://github.com/bounswe/bounswe2025group7/issues/477)
+
 ---
 
 ## Erencem Ozbey
