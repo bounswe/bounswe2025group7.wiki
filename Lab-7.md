@@ -35,10 +35,16 @@
 
 # Yigit Kagan Poyrazoglu 
 
-* Devised user scenarios for micronutrient demo with Erencem Ozbey [https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation]
-* Devised user scenarios for calorie tracking demo with Erencem Ozbey, Duran Kaan Altin
+* Prepared [user scenario](https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation) for micronutrient demo with Erencem Ozbey
+* Devised [user scenario](https://github.com/bounswe/bounswe2025group7/wiki/Lab-7:-Milestone-2-Demo-Preparation) for calorie tracking demo with Duran Kaan Altin
 * Discussed the upcoming modifications to the recipe detail page with Burak Korkmaz [#519](https://github.com/bounswe/bounswe2025group7/issues/519)
+    * As was decided in the previous meetings, the recipe detail page needs an overhaul in terms of UI. Specifically, this extends to the recipe information section pertaining to nutrition and cost; however, the rest can also use an overhaul.
 
+### Assigned issues
+* [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
+* [#505](https://github.com/bounswe/bounswe2025group7/issues/505)
+* [#516](https://github.com/bounswe/bounswe2025group7/issues/516)
+* [#519](https://github.com/bounswe/bounswe2025group7/issues/519)
 
 ***
 
