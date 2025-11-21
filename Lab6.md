@@ -1,6 +1,14 @@
 ## Yiğit Kağan Poyrazoğlu
-- Discussed the micronutrient structure and its components.  
-- Reviewed available UI options for displaying micronutrients on the web interface.
+- Discussed the micronutrient structure and its components with Burak Korkmaz.
+    - The app is to be updated with micronutrient data, extending the current display of macronutrient data. We discussed the sort of micronutrient data we can fetch from FatSecret API and should display.  
+- Reviewed available UI options for displaying micronutrients on the web interface. 
+    - The current layout of the recipe page can be extended; however, it is not aesthetically pleasing. Brainstormed two possible options; namely, keeping the current layout and only appending new micronutrient data to it, or changing the page design. 
+- Wrote the unit test of recipe creation page.
+
+### Issues assigned
+* [#486](https://github.com/bounswe/bounswe2025group7/issues/486)
+* [#487](https://github.com/bounswe/bounswe2025group7/issues/487)
+* [#494](https://github.com/bounswe/bounswe2025group7/issues/494)
 
 ---
 
