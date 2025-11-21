@@ -1,2 +1,2 @@
-* Updated the recipe detail front-end to include micronutrient info.
-* Started working on the UI design of the recipe detail page.
+* Updated the recipe detail front-end to include micronutrient info. [#486](https://github.com/bounswe/bounswe2025group7/issues/486)
+* Started working on the UI design of the recipe detail page. [#487](https://github.com/bounswe/bounswe2025group7/issues/487)
