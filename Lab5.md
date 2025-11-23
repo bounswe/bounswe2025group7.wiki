@@ -39,7 +39,7 @@
 ---
 
 ## Yigit Memceroktay
-- Planned the structure of micronutritient UI table that we decided to add after the project demo 1 feedbaks.
+- Planned the structure of micronutritient UI table that we decided to add after the project demo 1 feedbacks.
 - Checked required backend data for the translation feature of the mobile app -> [472](https://github.com/bounswe/bounswe2025group7/issues/472)
 - Took on the role of creating an onboarding screen for the mobile application and discussed its structure with the team -> [475](https://github.com/bounswe/bounswe2025group7/issues/475)
 
