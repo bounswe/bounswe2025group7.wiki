@@ -35,7 +35,7 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 ## **2. List & Status of Project Deliverables**
 | Deliverable | Status | Notes |
 |------------|--------|-------|
-| Weekly reports, meeting notes | Completed | Stored in wiki ([#481](https://github.com/bounswe/bounswe2025group7/issues/481), [#468](https://github.com/bounswe/bounswe2025group7/issues/468), etc.) |
+| Weekly reports, meeting notes | Completed | Documented in the GitHub Wiki section ([#481](https://github.com/bounswe/bounswe2025group7/issues/481), [#468](https://github.com/bounswe/bounswe2025group7/issues/468), etc.) |
 | Updated use cases | Completed | Use cases for Calorie Tracking ([#506](https://github.com/bounswe/bounswe2025group7/issues/506)), Micro Nutrients ([#505](https://github.com/bounswe/bounswe2025group7/issues/505)), Translation ([#504](https://github.com/bounswe/bounswe2025group7/issues/504)) |
 | Main feature implementations (MVP) | Completed | Backend + Web + Mobile integration |
 | Unit and integration tests | In Progress / Partial | Most core services tested; UI tests ongoing |
