@@ -64,7 +64,7 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 - GitHub Projects, Issues, PRs
 - GitHub Actions
 - Docker & Docker Compose
-- PostgreSQL + Spring Boot
+- PostgreSQL + MongoDB + Spring Boot
 - React & React Native
 - Jest, JUnit, Expo Jest
 - JSON-LD + W3C ActivityStreams
