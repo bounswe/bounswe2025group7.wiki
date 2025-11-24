@@ -1,4 +1,4 @@
-# 📘 **Customer Milestone 2 Report — CMPE 451 Fall 2025**
+# 📘 **Customer Milestone 2 Report - CMPE 451 Fall 2025**
 
 ## **1. Summary of Customer Feedback & Reflections**
 During Customer Milestone 1, feedback focused on improving:
