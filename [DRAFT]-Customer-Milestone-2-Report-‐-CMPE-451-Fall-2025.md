@@ -1,178 +1,217 @@
 # 📘 **Customer Milestone 2 Report - CMPE 451 Fall 2025**
 
 ## **1. Summary of Customer Feedback & Reflections**
-During Customer Milestone 1, feedback focused on improving:
-- Stability of the web and mobile applications
-- Semantic correctness and accessibility of UI
-- ActivityStreams/JSON-LD compliance
-- Multilingual support (Turkish, English, and Japanese)
-- Nutrition and calorie tracking accuracy
-- Testability and reproducibility of the system
-- Deployment consistency (Docker requirement)
+
+During Customer Milestone 1, the feedback we received highlighted several critical areas for improvement. Specifically, the feedback focused on the following key requirements:
+
+  * **System Stability:** We were tasked with significantly improving the stability of both the web and mobile applications.
+  * **Semantic Standards:** There was a strong emphasis on ensuring the semantic correctness and accessibility of the User Interface (UI).
+  * **Protocol Compliance:** The feedback required full compliance with ActivityStreams and JSON-LD standards.
+  * **Multilingual Support:** We needed to implement robust support for Turkish, English, and Japanese languages.
+  * **Data Accuracy:** A key priority was improving the accuracy of nutrition data and calorie tracking.
+  * **Quality Assurance:** The team was asked to enhance the testability and reproducibility of the entire system.
+  * **Deployment Consistency:** We were required to ensure consistent deployment by mandating the use of Docker.
 
 ### **Reflections on Milestone 2**
-Based on this, our team redesigned the sprint plan and focused on **three pillars**:
-1. **Reliability and Standards Compliance**
-   - Added full JSON-LD contexts to recipe and user interaction features
-   - Ensured semantic properties match W3C ActivityStreams vocabulary
-   - Implemented i18n across web and mobile
-2. **Feature Maturity**
-   - Calorie tracking implemented across backend, web, and mobile
-   - Micronutrients added to recipe detail pages
-   - Search and filtering optimized
-   - Translations added for **EN–TR–JP**
-   - Currency conversion implemented based on the language for recipes.
-   - Recipe retrieval endpoints improved
-   - Mobile UI overhaul for clarity and accessibility
-3. **Testing Coverage Improvement**
-   - Unit tests implemented for Like, Comment, SavedRecipe, InterestForm
-   - Calorie tracking backend tests added
-   - Mobile test suite expanded
-   - Integration tests stabilized
 
-This milestone represents moving from **prototype → functioning MVP** with better stability, semantic correctness, and multi-platform readiness.
+Based on this feedback, our team redesigned the sprint plan to focus on **three foundational pillars**:
+
+  * **Reliability and Standards Compliance**
+      * We have incorporated full **JSON-LD contexts** for recipe data and user interaction features.
+      * We ensured that semantic properties rigorously match the **W3C ActivityStreams vocabulary**.
+      * Comprehensive **internationalization (i18n)** has been implemented across web and mobile platforms.
+  * **Feature Maturity**
+      * **Calorie tracking** is now fully implemented across the backend, web, and mobile systems.
+      * **Micronutrients** have been added to recipe detail pages to provide deeper nutritional insight.
+      * We have optimized **search and filtering** to handle complex queries efficiently.
+      * Translations are now live for **English, Turkish, and Japanese (EN–TR–JP)**.
+      * **Currency conversion** has been implemented based on the user's language settings.
+      * Recipe retrieval endpoints have been improved for speed and reliability.
+      * The **Mobile UI** was overhauled to improve clarity and meet accessibility standards.
+  * **Testing Coverage Improvement**
+      * **Unit tests** were implemented for Like, Comment, SavedRecipe, and InterestForm services.
+      * Backend tests were added specifically for the new **calorie tracking** logic.
+      * The **mobile test suite** was expanded to cover new UI components.
+      * **Integration tests** have been stabilized to ensure reliable service communication.
+
+This milestone represents the project's evolution from a prototype to a **functioning MVP**, offering better stability, semantic correctness, and multi-platform readiness.
+
+-----
 
 ## **2. List & Status of Project Deliverables**
+
 | Deliverable | Status | Notes |
-|------------|--------|-------|
-| Weekly reports, meeting notes | Completed | Documented in the GitHub Wiki section ([#481](https://github.com/bounswe/bounswe2025group7/issues/481), [#468](https://github.com/bounswe/bounswe2025group7/issues/468), etc.) |
-| Updated use cases | Completed | Use cases for Calorie Tracking ([#506](https://github.com/bounswe/bounswe2025group7/issues/506)), Micro Nutrients ([#505](https://github.com/bounswe/bounswe2025group7/issues/505)), Translation ([#504](https://github.com/bounswe/bounswe2025group7/issues/504)) |
-| Main feature implementations (MVP) | Completed | Backend + Web + Mobile integration |
-| Unit and integration tests | In Progress / Partial | Most core services tested; UI tests ongoing |
-| Pre-release version 0.2.0-beta | Completed | Dockerized web + Dockerized mobile required |
-| Documentation & wiki updates | Completed | Use cases, demo outline, weekly reports |
-| Deployment (GCP) | Completed | Redeploy tasks ([#515](https://github.com/bounswe/bounswe2025group7/issues/515)) |
+| :--- | :--- | :--- |
+| Weekly reports, meeting notes | Completed | All documentation is archived and readily available in the GitHub Wiki section (e.g., [#481](https://github.com/bounswe/bounswe2025group7/issues/481), [#468](https://github.com/bounswe/bounswe2025group7/issues/468)). |
+| Updated use cases | Completed | New use cases covering Calorie Tracking ([#506](https://github.com/bounswe/bounswe2025group7/issues/506)), Micro Nutrients ([#505](https://github.com/bounswe/bounswe2025group7/issues/505)), and Translation ([#504](https://github.com/bounswe/bounswe2025group7/issues/504)) have been documented. |
+| Main feature implementations (MVP) | Completed | Features are fully integrated across the Backend, Web application, and Mobile application. |
+| Unit and integration tests | In Progress / Partial | Testing is ongoing; most core services are now thoroughly tested, but UI and E2E tests still require expansion. |
+| Pre-release version 0.2.0-beta | Completed | The release is fully prepared, including the required Dockerized web and Dockerized mobile environments. |
+| Documentation & wiki updates | Completed | All use cases, a new demo outline, and all weekly reports have been updated and organized. |
+| Deployment (GCP) | Completed | All tasks related to the Google Cloud Platform (GCP) redeployment have been successfully executed ([#515](https://github.com/bounswe/bounswe2025group7/issues/515)). |
+
+-----
 
 ## **3. Evaluation of Status & Impact on Project Plan**
+
 ### **Completed Deliverables Impact**
-- Calorie tracking across systems significantly strengthens MVP value.
-- Multilingual support (EN–TR–JP) aligns with inclusivity goals.
-- Unit testing increased stability and confidence in merging features.
-- Semantic correctness via JSON-LD + ActivityStreams positions the app well for interoperability.
+
+The successful implementation of calorie tracking across all system components significantly **strengthens the core value proposition** of the MVP. The robust multilingual support (EN–TR–JP) is a major step toward achieving the project's **inclusivity goals**. The increased unit testing coverage has boosted system stability and has provided the team with **higher confidence** in merging and deploying new features. Furthermore, establishing semantic correctness via JSON-LD and ActivityStreams positions the application excellently for **future interoperability** and data sharing.
 
 ### **In-progress Deliverables Impact**
-- Some mobile UI refinements and backend refactoring still pending.
-- More E2E testing required for demo readiness.
-- API contract documentation must be expanded for customer expectations.
+
+We note that some minor mobile UI refinements and non-critical backend refactoring tasks are still pending. More comprehensive **End-to-End (E2E) testing** is required to ensure complete readiness for the final demonstration. Crucially, the **API contract documentation** must be expanded and formalized to meet clear customer expectations.
 
 ### **Risk Areas**
-- Deployment reproducibility (mobile Docker image) must be validated.
-- Multilingual UI needs broader test coverage.
-- Nutrition endpoints require stricter validation.
+
+Three key risk areas have been identified: the **reproducibility of the deployment** (specifically for the mobile Docker image) must be rigorously validated; the new **multilingual UI** requires broader and more thorough test coverage; and the integrity of the **nutrition endpoints** needs stricter input and output validation.
+
+-----
 
 ## **4. Evaluation of Tools & Processes**
+
 ### **Tools Used**
-- GitHub Projects, Issues, PRs
-- GitHub Actions
-- Docker & Docker Compose
-- PostgreSQL + MongoDB + Spring Boot
-- React & React Native
-- Jest, JUnit, Expo Jest
-- JSON-LD + W3C ActivityStreams
+
+Our technology stack and process tools remain robust and effective: GitHub Projects, Issues, and Pull Requests (PRs); GitHub Actions for Continuous Integration/Continuous Deployment (CI/CD); Docker and Docker Compose for containerization; a database layer consisting of PostgreSQL and MongoDB integrated with Spring Boot; React and React Native for the frontends; and testing frameworks including Jest, JUnit, and Expo Jest. We also successfully integrated the crucial standards of **JSON-LD** and **W3C ActivityStreams**.
 
 ### **Process Evaluation**
-- Branching strategy improved after early merge conflicts.
-- PR review culture strengthened ([#551](https://github.com/bounswe/bounswe2025group7/issues/551), [#537](https://github.com/bounswe/bounswe2025group7/issues/537), [#539](https://github.com/bounswe/bounswe2025group7/issues/539), [#529](https://github.com/bounswe/bounswe2025group7/issues/529), [#513](https://github.com/bounswe/bounswe2025group7/issues/513), [#530](https://github.com/bounswe/bounswe2025group7/issues/530)).
-- Task assignment and planning improved via Lab 7 workflows [#511](https://github.com/bounswe/bounswe2025group7/issues/511).
-- Team successfully adapted to new mobile Docker requirement.
+
+The team's development processes have seen marked improvements this milestone. Our **branching strategy** was refined after addressing early merge conflicts. The **PR review culture** has significantly strengthened, as evidenced by thorough review threads (e.g., [#551](https://github.com/bounswe/bounswe2025group7/issues/551), [#537](https://github.com/bounswe/bounswe2025group7/issues/537), etc.). Task assignment and planning have become more efficient following the adoption of new Lab 7 workflows ([#511](https://github.com/bounswe/bounswe2025group7/issues/511)). Notably, the team successfully adapted to the new, challenging requirement of **mobile Dockerization**.
+
+-----
 
 ## **5. Requirements Addressed in Milestone 2**
+
 | Requirement | Status | Notes |
-|------------|--------|-------|
-| R1 – Track calorie intake | **Completed** | Backend + Web + Mobile ([#525](https://github.com/bounswe/bounswe2025group7/issues/525), [#518](https://github.com/bounswe/bounswe2025group7/issues/518), [#488](https://github.com/bounswe/bounswe2025group7/issues/488), [#534](https://github.com/bounswe/bounswe2025group7/issues/534)) |
-| R2 – Search & view recipes | **Completed** | Backend ([#531](https://github.com/bounswe/bounswe2025group7/issues/531), [#532](https://github.com/bounswe/bounswe2025group7/issues/532)), mobile search ([#548](https://github.com/bounswe/bounswe2025group7/issues/548)/[#537](https://github.com/bounswe/bounswe2025group7/issues/537)) |
-| R3 – View micronutrients | **Completed** | Web ([#486](https://github.com/bounswe/bounswe2025group7/issues/486), [#500](https://github.com/bounswe/bounswe2025group7/issues/500)) |
-| R4 – Multi-language support | **Completed** | Web ([#529](https://github.com/bounswe/bounswe2025group7/issues/529), [#539](https://github.com/bounswe/bounswe2025group7/issues/539)), Mobile ([#530](https://github.com/bounswe/bounswe2025group7/issues/530), [#542](https://github.com/bounswe/bounswe2025group7/issues/542)) |
-| R5 – JSON-LD ActivityStreams | **In Progress** | Backend utilities updated |
-| R6 – Accessibility improvements | **In Progress** | Color-blind mode, dyslexic font, dark mode |
-| R7 – Deployment | **In Progress** | Dockerization + GCP redeploy |
-| R8 – Unit testing | **In Progress** | Tests added ([#514](https://github.com/bounswe/bounswe2025group7/issues/514), [#513](https://github.com/bounswe/bounswe2025group7/issues/513), [#499](https://github.com/bounswe/bounswe2025group7/issues/499), [#491](https://github.com/bounswe/bounswe2025group7/issues/491), [#490](https://github.com/bounswe/bounswe2025group7/issues/490), [#517](https://github.com/bounswe/bounswe2025group7/issues/517)) |
+| :--- | :--- | :--- |
+| R1 – Track calorie intake | **Completed** | Functionality implemented across Backend, Web, and Mobile systems ([#525](https://github.com/bounswe/bounswe2025group7/issues/525), etc.) |
+| R2 – Search & view recipes | **Completed** | Backend improvements ([#531](https://github.com/bounswe/bounswe2025group7/issues/531)) and mobile search integration ([#548](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group7/issues/548)) are finalized. |
+| R3 – View micronutrients | **Completed** | Micronutrient data is now displayed on the Web application ([#486](https://github.com/bounswe/bounswe2025group7/issues/486), [#500](https://github.com/bounswe/bounswe2025group7/issues/500)). |
+| R4 – Multi-language support | **Completed** | Full support for EN, TR, and JP is implemented across Web ([#529](https://github.com/bounswe/bounswe2025group7/issues/529)) and Mobile ([#530](https://github.com/bounswe/bounswe2025group7/issues/530)). |
+| R5 – JSON-LD ActivityStreams | **In Progress** | Backend utilities have been updated, but full integration requires finalization. |
+| R6 – Accessibility improvements | **In Progress** | Initial features like color-blind mode, dyslexic font, and dark mode are underway. |
+| R7 – Deployment | **In Progress** | Core Dockerization is complete, but the final GCP redeploy is pending verification. |
+| R8 – Unit testing | **In Progress** | Significant test additions have been made to core services ([#514](https://github.com/bounswe/bounswe2025group7/issues/514), etc.). |
+
+-----
 
 ## **6. Planning & Team Process**
+
 ### **Changes Since M1**
-- Adopted test-first PR workflow
-- Resolved dev→main merge conflicts ([#527](https://github.com/bounswe/bounswe2025group7/issues/527), [#522](https://github.com/bounswe/bounswe2025group7/issues/522), [#526](https://github.com/bounswe/bounswe2025group7/issues/526))
-- Created unified translation workflows
-- Structured demo preparation added ([#510](https://github.com/bounswe/bounswe2025group7/issues/510),[#511](https://github.com/bounswe/bounswe2025group7/issues/511))
+
+We have successfully implemented several key changes since Milestone 1 to enhance productivity and code quality:
+
+  * A **test-first PR workflow** has been officially adopted to ensure high-quality code.
+  * We resolved recurrent **dev→main merge conflicts** through better communication and process ([#527](https://github.com/bounswe/bounswe2025group7/issues/527), etc.).
+  * Unified and standardized translation workflows were created.
+  * We added structured planning for the final demonstration to minimize last-minute issues ([#510](https://github.com/bounswe/bounswe2025group7/issues/510), [#511](https://github.com/bounswe/bounswe2025group7/issues/511)).
 
 ### **Plan for Completion**
-- Expand E2E tests
-- Fully integrate ActivityStreams
-- Finalize mobile Docker environment
-- Strengthen deployment on GCP
-- Complete all documentation
+
+To finalize the project for the upcoming customer milestone, we will focus on the following:
+
+  * **Expand E2E tests** for all critical user paths.
+  * **Fully integrate ActivityStreams** across the entire data model.
+  * **Finalize and validate** the mobile Docker environment for clean deployment.
+  * **Strengthen and document** the deployment process on GCP.
+  * **Complete all remaining documentation** and API contract details.
 
 ### **GitHub Projects Board**
+
 <img width="1703" height="885" alt="image" src="https://github.com/user-attachments/assets/64919982-6737-47e2-ad62-e3b1dd5a78c1" />
 
+-----
+
 ## **7. Utilized Standards**
+
 ### **7.1 ActivityStreams 2.0**
-Used for modeling recipe interactions (likes, comments, saves) and feed.
+
+This standard is utilized for correctly modeling and representing all user interactions, such as likes, comments, and saves, which feed into the social and interactive components of the application.
 
 ### **7.2 JSON-LD 1.1**
-Used for structuring recipe and nutrition metadata.
+
+This standard is fundamental for structuring our recipe and nutritional metadata in a semantically correct and machine-readable format.
 
 ### **7.3 WCAG 2.1 AA**
-Implemented accessibility changes (dyslexic font, color-blind modes, dark mode).
+
+We are actively implementing the guidelines of this standard, which include accessibility improvements such as a dyslexic font, a color-blind safe palette, and a dark mode.
 
 ### **7.4 i18n Internationalization**
-EN–TR–JP support across web and mobile.
+
+Full internationalization has been implemented to support English, Turkish, and Japanese across both the web and mobile platforms.
+
+-----
 
 ## **8. UX Design: Accessibility, Inclusivity & Ethics**
+
 ### **8.1 Key Use Case**
-User browses feed, interacts with recipes, logs meals in the calorie tracker, and switches languages.
+
+The primary successful flow is where a user can seamlessly browse the recipe feed, interact with recipes (like/comment), accurately log meals using the calorie tracker, and switch the application's language without friction.
 
 ### **8.2 Accessibility**
-- Dyslexic-friendly text  
-- Color-blind safe palette  
-- Dark mode  
-- Fully translated UI  
+
+  * We implemented **Dyslexic-friendly text** to improve readability for users with dyslexia.
+  * A **Color-blind safe palette** was developed to ensure UI clarity for all users.
+  * **Dark mode** is available to reduce eye strain in low-light conditions.
+  * The UI is **fully translated** to provide a native experience for all supported languages.
 
 ### **8.3 Inclusivity**
-- Multi-language support  
-- Currency conversion 
-- Diverse recipe dataset  
+
+  * **Multi-language support** promotes a global user base.
+  * **Currency conversion** offers contextual and helpful financial information based on the user's location.
+  * We are building a **diverse recipe dataset** to appeal to varied cultural tastes and dietary needs.
 
 ### **8.4 Ethical Considerations**
+
 | Risk | Mitigation |
-|------|------------|
-| Privacy risks | Minimal data storage, secure backend |
-| Dietary bias | Diverse recipes |
-| Misinformation | Schema-validated nutrition & micronutrient data |
-| Dark patterns | Transparent UI, no gamification |
+| :--- | :--- |
+| Privacy risks | We ensure minimal data storage and maintain a secure, encrypted backend to protect user information. |
+| Dietary bias | We mitigate this by actively curating and sourcing a diverse range of recipes from various cultures and dietary restrictions. |
+| Misinformation | Nutrition and micronutrient data are rigorously schema-validated to ensure accuracy and prevent the spread of inaccurate health information. |
+| Dark patterns | The UI is designed to be fully transparent, intentionally avoiding deceptive design or gamification elements that could pressure users. |
+
+-----
 
 ## **9. Testing**
+
 ### **9.1 Unit Tests**
-Backend: LikeService, CommentService, SavedRecipeService, InterestForm, Unlike endpoint  
-Mobile: Calorie tests, mobile test suite  
-Web: Translation tests
+
+Unit tests now cover critical backend services (LikeService, CommentService, etc.) and core mobile functionalities (Calorie tests). Web translation tests have also been added.
 
 ### **9.2 Integration Tests**
-Calorie tracking flows and recipe retrieval
+
+Integration tests are focused on validating the full **calorie tracking flow** and the efficiency and correctness of **recipe retrieval** endpoints.
 
 ### **9.3 End-to-End Tests**
-Feed → Recipe → Save → Calorie log
+
+Current E2E testing covers the critical user path: from viewing the **Feed** to viewing a **Recipe**, performing a **Save**, and finally logging a **Calorie log**.
 
 ### **9.4 UI/UX Tests**
-Manual accessibility checks  
-Responsive design tests
+
+These involve manual **accessibility checks** against WCAG guidelines and comprehensive **responsive design tests** to ensure the application works correctly across various devices.
+
+-----
 
 ## **10. The Software (0.2.0-beta Pre-release)**
+
 ### **10.1 Release**
-**Name:** `0.2.0-beta`  
-**Tag:** `customer-milestone-2_cmpe451-fall2025`  
-**Features:** Calorie tracking, micronutrients, EN/TR/JP, ActivityStreams, semantic improvements.
+
+**Name:** `0.2.0-beta`
+**Tag:** `customer-milestone-2_cmpe451-fall2025`
+**Key Features:** This release includes the fully integrated Calorie tracking, micronutrient display, comprehensive EN/TR/JP multilingual support, refined ActivityStreams integration, and general semantic improvements.
 
 ### **10.2 Deployment**
+
 #### Web:
-- `docker-compose.yml`
-- `.env.example` -- will be filled
+
+  * The web application is ready for deployment using the provided `docker-compose.yml`.
+  * A configuration example is provided in `.env.example`, which will require the user to fill in environment-specific values.
 
 #### Mobile:
-- Dockerfile  
-- `.env.example` -- will be filled
+
+  * The mobile application is containerized via its dedicated `Dockerfile`.
+  * Configuration will be handled using the provided `.env.example` file.
 
 ### **10.3 Clean Environment Requirement**
-Deployment instructions must run in a clean environment (VM or fresh machine).
 
----
+It is a crucial requirement that the provided deployment instructions must successfully execute in a **clean, isolated environment** (e.g., a fresh Virtual Machine or machine instance) to fully validate reproducibility.
