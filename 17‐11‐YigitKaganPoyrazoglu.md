@@ -1,0 +1,2 @@
+- Fixed an issue with micronutrient information not being displayed on the recipe detail page.
+- Fixed an issue with recipe detail page not being translated. 
