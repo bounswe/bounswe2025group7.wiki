@@ -130,7 +130,7 @@ User browses feed, interacts with recipes, logs meals in the calorie tracker, an
 
 ### **8.3 Inclusivity**
 - Multi-language support  
-- Currency switching  
+- Currency conversion 
 - Diverse recipe dataset  
 
 ### **8.4 Ethical Considerations**
