@@ -93,7 +93,7 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 - Adopted test-first PR workflow
 - Resolved dev→main merge conflicts ([#527](https://github.com/bounswe/bounswe2025group7/issues/527), [#522](https://github.com/bounswe/bounswe2025group7/issues/522), [#526](https://github.com/bounswe/bounswe2025group7/issues/526))
 - Created unified translation workflows
-- Structured demo preparation added ([#510](https://github.com/bounswe/bounswe2025group7/issues/510), [#511](https://github.com/bounswe/bounswe2025group7/issues/511))
+- Structured demo preparation added ([#510](https://github.com/bounswe/bounswe2025group7/issues/510),[#511](https://github.com/bounswe/bounswe2025group7/issues/511))
 
 ### **Plan for Completion**
 - Expand E2E tests
