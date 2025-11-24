@@ -73,7 +73,7 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 ### **Process Evaluation**
 - Branching strategy improved after early merge conflicts.
 - PR review culture strengthened ([#551](https://github.com/bounswe/bounswe2025group7/issues/551), [#537](https://github.com/bounswe/bounswe2025group7/issues/537), [#539](https://github.com/bounswe/bounswe2025group7/issues/539), [#529](https://github.com/bounswe/bounswe2025group7/issues/529), [#513](https://github.com/bounswe/bounswe2025group7/issues/513), [#530](https://github.com/bounswe/bounswe2025group7/issues/530)).
-- Task assignment and planning improved via Lab 7 workflows (#511).
+- Task assignment and planning improved via Lab 7 workflows (#511)[https://github.com/bounswe/bounswe2025group7/issues/511].
 - Team successfully adapted to new mobile Docker requirement.
 
 ## **5. Requirements Addressed in Milestone 2**
