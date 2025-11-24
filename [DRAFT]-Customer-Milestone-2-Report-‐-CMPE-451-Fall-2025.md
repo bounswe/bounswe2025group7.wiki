@@ -5,7 +5,7 @@ During Customer Milestone 1, feedback focused on improving:
 - Stability of the web and mobile applications
 - Semantic correctness and accessibility of UI
 - ActivityStreams/JSON-LD compliance
-- Multilingual support
+- Multilingual support (Turkish, English, and Japanese)
 - Nutrition and calorie tracking accuracy
 - Testability and reproducibility of the system
 - Deployment consistency (Docker requirement)
@@ -21,8 +21,9 @@ Based on this, our team redesigned the sprint plan and focused on **three pillar
    - Micronutrients added to recipe detail pages
    - Search and filtering optimized
    - Translations added for **EN–TR–JP**
+   - Currency conversion implemented based on the language for recipes.
    - Recipe retrieval endpoints improved
-   - Mobile UI redesigned for clarity and accessibility
+   - Mobile UI overhaul for clarity and accessibility
 3. **Testing Coverage Improvement**
    - Unit tests implemented for Like, Comment, SavedRecipe, InterestForm
    - Calorie tracking backend tests added
