@@ -41,7 +41,7 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 | Unit and integration tests | In Progress / Partial | Most core services tested; UI tests ongoing |
 | Pre-release version 0.2.0-beta | Completed | Dockerized web + Dockerized mobile required |
 | Documentation & wiki updates | Completed | Use cases, demo outline, weekly reports |
-| Deployment (GCP) | Completed | Redeploy tasks (#515) |
+| Deployment (GCP) | Completed | Redeploy tasks ([#515](https://github.com/bounswe/bounswe2025group7/issues/515)) |
 
 ## **3. Evaluation of Status & Impact on Project Plan**
 ### **Completed Deliverables Impact**
@@ -79,14 +79,14 @@ This milestone represents moving from **prototype → functioning MVP** with bet
 ## **5. Requirements Addressed in Milestone 2**
 | Requirement | Status | Notes |
 |------------|--------|-------|
-| R1 – Track calorie intake | **Completed** | Backend + Web + Mobile (#525, #518, #488, #534) |
-| R2 – Search & view recipes | **Completed** | Backend (#531, #532), mobile search (#548/#537) |
-| R3 – View micronutrients | **Completed** | Web (#486, #500) |
-| R4 – Multi-language support | **Completed** | Web (#529, #539), Mobile (#530, #542) |
+| R1 – Track calorie intake | **Completed** | Backend + Web + Mobile ([#525](https://github.com/bounswe/bounswe2025group7/issues/525), [#518](https://github.com/bounswe/bounswe2025group7/issues/518), [#488](https://github.com/bounswe/bounswe2025group7/issues/488), [#534](https://github.com/bounswe/bounswe2025group7/issues/534)) |
+| R2 – Search & view recipes | **Completed** | Backend ([#531](https://github.com/bounswe/bounswe2025group7/issues/531), [#532](https://github.com/bounswe/bounswe2025group7/issues/532)), mobile search ([#548](https://github.com/bounswe/bounswe2025group7/issues/548)/[#537](https://github.com/bounswe/bounswe2025group7/issues/537)) |
+| R3 – View micronutrients | **Completed** | Web ([#486](https://github.com/bounswe/bounswe2025group7/issues/486), [#500](https://github.com/bounswe/bounswe2025group7/issues/500)) |
+| R4 – Multi-language support | **Completed** | Web ([#529](https://github.com/bounswe/bounswe2025group7/issues/529), [#539](https://github.com/bounswe/bounswe2025group7/issues/539)), Mobile ([#530](https://github.com/bounswe/bounswe2025group7/issues/530), [#542](https://github.com/bounswe/bounswe2025group7/issues/542)) |
 | R5 – JSON-LD ActivityStreams | **In Progress** | Backend utilities updated |
 | R6 – Accessibility improvements | **In Progress** | Color-blind mode, dyslexic font, dark mode |
 | R7 – Deployment | **In Progress** | Dockerization + GCP redeploy |
-| R8 – Unit testing | **In Progress** | Tests added (#514, #513, #499, #491, #490, #517) |
+| R8 – Unit testing | **In Progress** | Tests added ([#514](https://github.com/bounswe/bounswe2025group7/issues/514), [#513](https://github.com/bounswe/bounswe2025group7/issues/513), [#499](https://github.com/bounswe/bounswe2025group7/issues/499), [#491](https://github.com/bounswe/bounswe2025group7/issues/491), [#490](https://github.com/bounswe/bounswe2025group7/issues/490), [#517](https://github.com/bounswe/bounswe2025group7/issues/517)) |
 
 ## **6. Planning & Team Process**
 ### **Changes Since M1**
