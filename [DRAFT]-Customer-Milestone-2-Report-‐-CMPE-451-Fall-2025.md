@@ -88,10 +88,10 @@ The team's development processes have seen marked improvements this milestone. O
 | R2 – Search & view recipes | **Completed** | Backend improvements ([#531](https://github.com/bounswe/bounswe2025group7/issues/531)) and mobile search integration ([#548](https://www.google.com/search?q=https://github.com/bounswe/bounswe2025group7/issues/548)) are finalized. |
 | R3 – View micronutrients | **Completed** | Micronutrient data is now displayed on the Web application ([#486](https://github.com/bounswe/bounswe2025group7/issues/486), [#500](https://github.com/bounswe/bounswe2025group7/issues/500) , [#474](https://github.com/bounswe/bounswe2025group7/issues/474)). |
 | R4 – Multi-language support | **Completed** | Full support for EN, TR, and JP is implemented across Web ([#529](https://github.com/bounswe/bounswe2025group7/issues/529)) and Mobile ([#530](https://github.com/bounswe/bounswe2025group7/issues/530)). |
-| R5 – JSON-LD ActivityStreams | **In Progress** | Backend utilities have been updated, but full integration requires finalization. |
-| R6 – Accessibility improvements | **In Progress** | Initial features like color-blind mode, dyslexic font, and dark mode are underway. |
+| R5 – JSON-LD ActivityStreams | **Completed** | Backend utilities have been updated, but full integration requires finalization. |
+| R6 – Accessibility improvements | **Completed** | Initial features like color-blind mode, dyslexic font, and dark mode are underway. |
 | R7 – Deployment | **Completed** | Core Dockerization is complete, but the final GCP redeploy is pending verification. ([#515](https://github.com/bounswe/bounswe2025group7/issues/515)) |
-| R8 – Unit testing | **In Progress** | Significant test additions have been made to core services ([#514](https://github.com/bounswe/bounswe2025group7/issues/514), [#496](https://github.com/bounswe/bounswe2025group7/issues/496)). |
+| R8 – Unit testing | **Completed** | Significant test additions have been made to core services ([#514](https://github.com/bounswe/bounswe2025group7/issues/514), [#496](https://github.com/bounswe/bounswe2025group7/issues/496)). |
 
 -----
 
