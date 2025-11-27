@@ -339,9 +339,6 @@ Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
 
 Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
 
-**Adding mock recipes**
-
-Issue: [#369](https://github.com/bounswe/bounswe2025group7/issues/369)
 
 #### Issues Reviewed
 - Issue: [#468](https://github.com/bounswe/bounswe2025group7/issues/468)
