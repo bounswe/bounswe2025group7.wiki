@@ -300,6 +300,50 @@ Throughout Milestone 2, my work strengthened the project’s multilingual capabi
 
 ---
 
+### **Hasan Arda Güneş (@Hasan-Arda-Gunes)**
+#### Responsibilities
+I am responsible for the backend of the project, reviewing others' work and mobile and frontend testing. My Milestone 2 work includes:
+- Translation feature on backend
+- Backend bug fix
+- Unit test
+- Adding mock recipes
+- Tests for web and mobile
+
+#### Main Contributions
+- Adding Translation Service to backend. The request body consists of text, source language and target language and it gives a response body containing the translated text.
+- Fixing the database related bug in backend
+- Testing the web and mobile for any issues before the mergs.
+- Reviewing others' issues and the PR's related to those issues. Informing others if there is any problem with their work.
+- Writing unit test for interest form using junit.
+- Adding UI components for the macro nutritions for web and updating the recipe detail page in mobile.
+- Preparing Calorie Tracking Use Case for the demo.
+
+#### Significant Issues
+** Adding translation for backend **
+Issue: [#470](https://github.com/bounswe/bounswe2025group7/issues/470)
+
+** Backend bug fix **
+Issue: [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+
+** Unit test **
+Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
+
+** Calorie Tracking Use Case **
+Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+
+#### Issues Reviewed
+- Issue: [#468](https://github.com/bounswe/bounswe2025group7/issues/468)
+- Issue: [#492](https://github.com/bounswe/bounswe2025group7/issues/492)
+- Issue: [#496](https://github.com/bounswe/bounswe2025group7/issues/496)
+- Issue: [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
+- Issue: [#504](https://github.com/bounswe/bounswe2025group7/issues/504)
+- Issue: [#505](https://github.com/bounswe/bounswe2025group7/issues/505)
+- Issue: [#527](https://github.com/bounswe/bounswe2025group7/issues/527)
+- Issue: [#528](https://github.com/bounswe/bounswe2025group7/issues/528)
+- Issue: [#531](https://github.com/bounswe/bounswe2025group7/issues/531)
+
+---
+
 ### **Burak Korkmaz (@burakorkmaz)**
 #### Responsibilities  
 I am responsible for backend side, devops of the project and UI testing of the mobile and web application. My work during Milestone 2 focus on:
