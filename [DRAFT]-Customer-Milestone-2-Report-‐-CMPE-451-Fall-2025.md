@@ -300,6 +300,78 @@ Throughout Milestone 2, my work strengthened the project’s multilingual capabi
 
 ---
 
+### **Burak Korkmaz (@burakorkmaz)**
+#### Responsibilities  
+I am responsible for backend side, devops of the project and UI testing of the mobile and web application. My work during Milestone 2 focus on:
+- Calorie tracking backend enhancement.
+- Micronutrient backend enhancement.
+- Dockerisation of project.
+- Unit test.
+- UI and UX test for web and mobile.
+
+#### Main Contributions
+- Adding Calorie Tracking feature with extensive date parameter. Adding CRUD models of the Calorie Tracking side. User may create, update, read and delete their tracking for specific recipe.
+- Relating the recipes to the calorie tracking and calculating their calorie properly. The portion size is considered, so the calorie calculation is close to reality.
+- Adding micronutrients of the recipes by using external API to fetch the micronutrients of the ingredients. Micronutrients says to user that how much recipe has Iron, Potassium, and etc. 
+- Adding docker-compose-local.yaml file for the local deployment of the web application and backend application. Adding local database 
+- Adding Dockerfile for creating apk file of the mobile application.
+- Writing unit test of the calorie tracking.
+- Testing UI of the mobile and web application.
+
+#### Significant Issues
+
+##### Code-Related (Top 3)
+1. **Adding Calorie Tracking**
+Issue : [#473](https://github.com/bounswe/bounswe2025group7/issues/473)
+
+2. **Adding Micronutrients**
+Issue : [#474](https://github.com/bounswe/bounswe2025group7/issues/474)
+
+3. **Docker-compose and Dockerfile**
+Issue : [#553](https://github.com/bounswe/bounswe2025group7/issues/553)
+
+##### Non-Code-Related
+1. **Gcp Deployment of the app**
+Issue : [#515](https://github.com/bounswe/bounswe2025group7/issues/515)
+
+2. **Task Distribution during Lab 7**
+Issue : [#511](https://github.com/bounswe/bounswe2025group7/issues/511)
+
+3. **Use case of Japanese Translation**
+Issue : [#504](https://github.com/bounswe/bounswe2025group7/issues/504)
+
+#### Pull Requests Created & Merged
+
+1. **Calorie Tracking**
+PR : [#488](https://github.com/bounswe/bounswe2025group7/pull/488)
+
+2. **Micro Nutrient**
+PR : [#479](https://github.com/bounswe/bounswe2025group7/pull/479)
+
+3. **Adding Get All Recipe Endpoint**
+PR : [#532](https://github.com/bounswe/bounswe2025group7/pull/532)
+
+4. **Equalizing Test branch to Main Branch**
+PR : [#489](https://github.com/bounswe/bounswe2025group7/pull/489)
+
+5. **Unit test for Calorie Tracking**
+PR : [#495](https://github.com/bounswe/bounswe2025group7/pull/495)
+
+6. **Equalizing Dev to Main**
+PRs : [#526](https://github.com/bounswe/bounswe2025group7/pull/526) , [#533](https://github.com/bounswe/bounswe2025group7/pull/533), [#540](https://github.com/bounswe/bounswe2025group7/pull/540), [#546](https://github.com/bounswe/bounswe2025group7/pull/546), [#555](https://github.com/bounswe/bounswe2025group7/pull/555)
+
+There were conflicts between them sometimes. Especially in translation files. I have solved them one by one.
+
+#### Pull Requests Reviewed
+1. PR : [#537](https://github.com/bounswe/bounswe2025group7/pull/537)
+2. PR : [#539](https://github.com/bounswe/bounswe2025group7/pull/539)
+3. PR : [#551](https://github.com/bounswe/bounswe2025group7/pull/551)
+4. PR : [#530](https://github.com/bounswe/bounswe2025group7/pull/530)
+5. PR : [#529](https://github.com/bounswe/bounswe2025group7/pull/529)
+6. PR : [#525](https://github.com/bounswe/bounswe2025group7/pull/525)
+
+---
+
 ### **Kerem Haktan Kurt (@Kerem-Kurt)**
 
 #### Responsibilities
