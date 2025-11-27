@@ -299,3 +299,71 @@ Throughout Milestone 2, my work strengthened the project’s multilingual capabi
 - Assisted teammates with semantic alignment and UI consistency during integration.  
 
 ---
+
+### **Kerem Haktan Kurt (@Kerem-Kurt)**
+
+#### Responsibilities
+I am responsible for **Mobile Frontend Development**, specifically focusing on the health tracking modules and data visualization. Additionally, I contribute to **Backend Quality Assurance** by ensuring service stability through unit testing. My work during Milestone 2 focused on:
+- Developing the Calorie Tracking interface for mobile.
+- Implementing data visualization (Charts) for nutritional intake.
+- Ensuring data integrity through strict Date Validation in forms.
+- Implementing Search functionality within the recipe creation flow.
+- Writing backend unit tests for the Like/Unlike endpoints.
+- Managing form state integrity and input validation across the mobile application.
+
+---
+
+#### Main Contributions
+Throughout Milestone 2, my work significantly enhanced the mobile user experience regarding health tracking and improved backend reliability. Key contributions include:
+- Created the **Mobile Calorie Tab**, allowing users to view and manage their daily intake.
+- Designed and implemented **Calorie and Nutrition Charts**, providing visual feedback on user diet data.
+- Implemented **Date Validation** logic across required forms to prevent data entry errors.
+- Developed **Search Functionality** for the "Add Recipe" page to streamline ingredient/recipe selection.
+- Wrote **Unit Tests for Unlike Endpoint**, ensuring the stability of user interaction features on the backend.
+- Integrated responsive design principles into the calorie tracking modules to support various device sizes.
+
+---
+
+#### Significant Issues
+
+##### Code-Related (Top 3)
+1.  **Create Calorie Tab (Mobile)**
+    Issue: [#501](https://github.com/bounswe/bounswe2025group7/issues/501)
+    Created the dedicated screen and tab navigation for calorie management, ensuring proper layout and data binding.
+
+2.  **Implement Search Functionality for Calorie Recipes**
+    Issue: [#535](https://github.com/bounswe/bounswe2025group7/issues/535)
+    Implemented the search logic required during the recipe creation process to filter items effectively.
+
+3.  **Implement Unit Test for Unlike Endpoint (Backend)**
+    Issue: [#490](https://github.com/bounswe/bounswe2025group7/issues/490)
+    Implemented backend unit tests covering unlike logic to ensure service reliability and prevent regressions.
+
+##### Non-Code-Related
+1.  **Preparation for Mobile Demo**
+    Issue: [#509](https://github.com/bounswe/bounswe2025group7/issues/509)
+    Assisted in preparing the mobile application flow for the milestone demonstration, ensuring all features functioned seamlessly.
+
+---
+
+#### Pull Requests Created & Merged
+
+1.  **Implement Calorie Tracking Feature with UI Integration**
+    PR: [#525](https://github.com/bounswe/bounswe2025group7/pull/525)
+    Implemented the core calorie tracking UI, including the calorie tab and nutritional charts for visual feedback.
+
+2.  **Implement Recipe Search Functionality in CalorieScreen**
+    PR: [#537](https://github.com/bounswe/bounswe2025group7/pull/537)
+    Added search functionality to the recipe adding flow to allow users to easily find and log foods.
+
+3.  **Enhance Date Validation in CalorieScreen**
+    PR: [#549](https://github.com/bounswe/bounswe2025group7/pull/549)
+    Enforced strict date validation rules to ensure that calorie logs are accurate and consistent.
+
+---
+
+#### Additional Information
+- Focused on optimizing mobile performance when rendering complex chart data.
+- Collaborated with the backend team to ensure the `LikeService` tests matched the API contract requirements.
+- Ensured input validations on the mobile side were consistent with backend constraints.
+- Refined the mobile folder structure to better accommodate the new chart and tracking components.
