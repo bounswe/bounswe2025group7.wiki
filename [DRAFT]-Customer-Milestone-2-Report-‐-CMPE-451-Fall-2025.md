@@ -318,7 +318,8 @@ I am responsible for the backend of the project, reviewing others' work and mobi
 - Adding UI components for the macro nutritions for web and updating the recipe detail page in mobile.
 - Preparing Calorie Tracking Use Case for the demo.
 
-##### Significant Issues
+#### Significant Issues
+##### Code-Related (Top 3)
 
 **Adding translation for backend**
 
@@ -331,6 +332,8 @@ Issue: [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
 **Unit test**
 
 Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
+
+##### Non-Code-Related
 
 **Calorie Tracking Use Case**
 
