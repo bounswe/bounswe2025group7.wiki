@@ -215,3 +215,87 @@ These involve manual **accessibility checks** against WCAG guidelines and compre
 ### **10.3 Clean Environment Requirement**
 
 It is a crucial requirement that the provided deployment instructions must successfully execute in a **clean, isolated environment** (e.g., a fresh Virtual Machine or machine instance) to fully validate reproducibility.
+
+## **11. Indıvıdual COntributions**
+
+### **Duran Kaan Altın (@duran0)**
+
+#### Responsibilities  
+I am responsible for **frontend web internationalization (i18n)**, semantic refinement of UI components, and **backend unit testing** for comment-related services. My work during Milestone 2 focused on:  
+- Extending multilingual support (EN–TR–JP)  
+- Fixing untranslated or inconsistent UI elements  
+- Expanding the translation system to newly added pages  
+- Improving semantic correctness and accessibility  
+- Adding backend unit tests for comment operations  
+- Supporting web demo preparation and UI refinement  
+
+---
+
+#### Main Contributions  
+Throughout Milestone 2, my work strengthened the project’s multilingual capabilities, frontend semantic quality, and backend reliability. Key contributions include:  
+- Added **Japanese and expanded Turkish** translation support for the web application.  
+- Integrated translations for newly added calorie-tracking pages and components.  
+- Fixed untranslated UI elements, ensuring a fully internationalized and consistent user experience.  
+- Implemented backend **unit tests for CommentService**, increasing reliability of user-generated content features.  
+- Contributed to the preparation and refinement of the web demo flow.  
+
+---
+
+#### Significant Issues
+
+##### Code-Related (Top 3)
+1. **Japanese & Turkish Translation Initial Addition**  
+   Issue: [#483](https://github.com/bounswe/bounswe2025group7/issues/483)  
+   Added initial Japanese and extended Turkish language support in the web frontend.
+
+2. **Addition of New Pages to Translation System**  
+   Issue: [#538](https://github.com/bounswe/bounswe2025group7/issues/538)  
+   Added translation keys and implementation for newly introduced UI sections.
+
+3. **Fix Untranslated Button in Calorie Page**  
+   Issue: [#544](https://github.com/bounswe/bounswe2025group7/issues/544)  
+   Resolved untranslated UI elements to ensure consistent multilingual behavior.
+
+##### Non-Code-Related
+1. **Web Demo Preparation**  
+   Issue: [#510](https://github.com/bounswe/bounswe2025group7/issues/510)  
+   Assisted with planning demo flow, verifying interface readiness, and ensuring multilingual consistency.
+
+---
+
+#### Pull Requests Created & Merged
+
+1. **Japanese & Turkish Support (Web)**  
+   PR: [#529](https://github.com/bounswe/bounswe2025group7/pull/529)  
+   Added Japanese language support, updated Turkish translations, and improved language-switching behavior.
+
+2. **Translations for Newly Added Pages**  
+   PR: [#539](https://github.com/bounswe/bounswe2025group7/pull/539)  
+   Integrated translations for additional pages, especially those related to calorie tracking.
+
+3. **Fix Untranslated UI + Semantic Refactor**  
+   PR: [#551](https://github.com/bounswe/bounswe2025group7/pull/551)  
+   Fixed untranslated UI components and refactored semantic logic related to the calorie and search modules.
+
+4. **Unit Test: CommentService**  
+   PR: [#513](https://github.com/bounswe/bounswe2025group7/pull/513)  
+   Implemented backend unit tests covering comment creation, deletion, and error paths.
+
+---
+
+#### Pull Requests Reviewed
+
+1. **Mobile Translate + Currency Support**  
+   PR Reviewed: [#542](https://github.com/bounswe/bounswe2025group7/pull/542)
+
+2. **Mobile Profile Page Translation Fix**  
+   PR Reviewed: [#552](https://github.com/bounswe/bounswe2025group7/pull/552)
+
+---
+
+#### Additional Information
+- Improved translation key structure in the web side, across modules for future maintainability.  
+- Helped verify multilingual behavior across EN/TR/JP in preparation for customer demo.  
+- Assisted teammates with semantic alignment and UI consistency during integration.  
+
+---
