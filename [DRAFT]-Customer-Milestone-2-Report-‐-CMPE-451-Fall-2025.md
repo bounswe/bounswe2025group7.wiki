@@ -305,31 +305,40 @@ Throughout Milestone 2, my work strengthened the project’s multilingual capabi
 I am responsible for the backend of the project, reviewing others' work and mobile and frontend testing. My Milestone 2 work includes:
 - Translation feature on backend
 - Backend bug fix
-- Unit test
-- Adding mock recipes
+- Unit test for interest form backend
+- Adding UI components to web and mobile
 - Tests for web and mobile
 
 #### Main Contributions
 - Adding Translation Service to backend. The request body consists of text, source language and target language and it gives a response body containing the translated text.
 - Fixing the database related bug in backend
-- Testing the web and mobile for any issues before the mergs.
+- Testing the web and mobile for any issues before the merges.
 - Reviewing others' issues and the PR's related to those issues. Informing others if there is any problem with their work.
-- Writing unit test for interest form using junit.
+- Writing unit test for interest form in backend using junit.
 - Adding UI components for the macro nutritions for web and updating the recipe detail page in mobile.
 - Preparing Calorie Tracking Use Case for the demo.
 
-#### Significant Issues
-** Adding translation for backend **
+##### Significant Issues
+
+**Adding translation for backend**
+
 Issue: [#470](https://github.com/bounswe/bounswe2025group7/issues/470)
 
-** Backend bug fix **
+**Backend bug fix**
+
 Issue: [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
 
-** Unit test **
+**Unit test**
+
 Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
 
-** Calorie Tracking Use Case **
+**Calorie Tracking Use Case**
+
 Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+
+**Adding mock recipes**
+
+Issue: [#369](https://github.com/bounswe/bounswe2025group7/issues/369)
 
 #### Issues Reviewed
 - Issue: [#468](https://github.com/bounswe/bounswe2025group7/issues/468)
