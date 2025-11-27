@@ -216,7 +216,7 @@ These involve manual **accessibility checks** against WCAG guidelines and compre
 
 It is a crucial requirement that the provided deployment instructions must successfully execute in a **clean, isolated environment** (e.g., a fresh Virtual Machine or machine instance) to fully validate reproducibility.
 
-## **11. Indıvıdual COntributions**
+## **11. Individual Contributions**
 
 ### **Duran Kaan Altın (@duran0)**
 
