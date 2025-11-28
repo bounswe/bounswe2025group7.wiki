@@ -644,3 +644,16 @@ My contributions during Milestone 2 focused on lifting the web interface to supp
 - Ensured front-end logic remained compatible with evolving API schemas.
 - Assisted in aligning micronutrient display with mobile and backend expectations for consistency.
 
+---
+
+### Yiğit Memceroktay
+#### Responsibilities
+
+During this milestone, I was mainly responsible for the development of the **Mobile Project** since I was more experienced in that area. I focused more on the internationalization of the mobile project and small UI Bug Fixes
+
+### Main Contributions
+- Implemented I18n for the internationalization of the mobile project interface
+- Implemented the translation feature of the recipes using MyMemoryAPI
+- Improving the overall mobile UI for better user experience and consistency
+- Implemented a backend unit test for the recent feed functionality
+- Helped design a coherent demo scenario, ensuring the milestone presentation accurately showcased the translation features of our mobile project
