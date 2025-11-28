@@ -660,7 +660,6 @@ During this milestone, I was mainly responsible for the development of the **Mob
 
 #### Significant Issues
 ##### Code-Related (Top Issues)
-##### Code-Related (Top 3)
 1. **I18n Internationalization**
 Issue : [#541](https://github.com/bounswe/bounswe2025group7/issues/541)
 
@@ -669,4 +668,9 @@ Issue : [#472](https://github.com/bounswe/bounswe2025group7/issues/472)
 
 3. **Backend Unit Test for the Recent Feed Utility**
 Issue : [#493](https://github.com/bounswe/bounswe2025group7/issues/493)
+
+##### Non-Code-Related
+1. **Demo Outline Preparation**  
+   Issue: [#502](https://github.com/bounswe/bounswe2025group7/issues/502)  
+   Created an outline for the milestone 2 demo
 
