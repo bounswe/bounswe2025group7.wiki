@@ -674,3 +674,14 @@ Issue : [#493](https://github.com/bounswe/bounswe2025group7/issues/493)
    Issue: [#502](https://github.com/bounswe/bounswe2025group7/issues/502)  
    Created an outline for the milestone 2 demo
 
+#### Pull Requests Created & Merged
+1. **Translation for the mobile project**
+   PR: [#530](https://github.com/bounswe/bounswe2025group7/pull/530)
+   Implemented I18n internationalization and translation for the mobile recipes using MyMemoryAPI
+2. **Mobile UI Bug Fixing**
+   PR: [#552](https://github.com/bounswe/bounswe2025group7/pull/552) 
+   Fixed some significant UI bugs for the profile page of our mobile application
+
+3. **Backend Unit Test**
+   PR: [#448](https://github.com/bounswe/bounswe2025group7/pull/448)
+   Implemented backend unit test for the recent feed utility of our mobile project
