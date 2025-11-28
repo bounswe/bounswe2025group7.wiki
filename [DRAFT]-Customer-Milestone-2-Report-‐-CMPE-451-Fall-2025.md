@@ -577,3 +577,70 @@ Throughout Milestone 2, my work strengthened our mobile application's accessibil
 - Improved **user interface consistency** by reviewing element spacing, alignment, and scaling across languages.
 - Coordinated with the nutrition and backend teams to ensure translated fields aligned with API structures.
 - Helped optimize the translation and formatting to reduce redundancy and improve maintainability.
+
+---
+
+### Yiğit Kağan Poyrazoğlu (@poyrazogluyigit)
+#### Responsibilities
+
+I am responsible for **Web Frontend Development**, specifically the components related to recipe management, nutrition details, and the integration of micronutrient data into the web interface. I also contribute to frontend testing to ensure reliability and alignment with backend API expectations. During Milestone 2, I focused on:
+- Integrating micronutrient information into recipe views.
+- Redesigning the Recipe Detail Page to support richer nutritional data.
+- Improving the overall web UI for consistency and clarity.
+- Writing unit tests for recipe creation logic.
+- Co-creating the demo flow and user scenarios with Erencem Özbey.
+
+#### Main Contributions
+
+My contributions during Milestone 2 focused on lifting the web interface to support the new nutrition features and improving navigability and clarity for end users. Key work includes:
+- Implemented full micronutrient integration on the web, updating recipe components to display extended nutrition data.
+- Redesigned the Recipe Detail Page, fixing layout issues and improving readability across devices.
+-Ensured UI consistency after the nutrition expansion, adjusting styles and component structure.
+- Wrote unit tests for recipe creation, covering the core logic to reduce regression risk.
+- Helped design a coherent demo scenario, ensuring the milestone presentation accurately showcased the nutrition-related features.
+
+---
+
+#### Significant Issues
+##### Code-Related (Top Issues)
+
+1. **Frontend Recipe Detail Page Redesign**
+   Issue: [#519](https://github.com/bounswe/bounswe2025group7/issues/519)
+   Reworked the recipe detail UI to support new micronutrient data and improve visual structure.
+
+2. **Micronutrient Information Integration**
+  Issue: [#486](https://github.com/bounswe/bounswe2025group7/issues/486)
+  Added micronutrient fields to the web interface, ensuring proper API alignment and rendering.
+
+3. **Unit Test for Recipe Creation**
+   Issue: [#494](https://github.com/bounswe/bounswe2025group7/issues/494)
+   Implemented frontend test coverage for recipe creation, focusing on validation and data-flow correctness.
+
+##### Non-Code-Related
+
+1. **Demo Preparation & User Scenarios**
+   Issue: [#516](https://github.com/bounswe/bounswe2025group7/issues/516) 
+   Co-designed milestone demo flow and user journey walkthrough with Erencem Özbey.
+
+---
+
+#### Pull Requests Created & Merged
+
+1. **Micronutrients Implemented in Frontend**
+   PR: [#500](https://github.com/bounswe/bounswe2025group7/pull/500)
+   Added full micronutrient support to recipe components and updated UI accordingly.
+
+2. **Unit Test for Recipe Creation**
+   PR: [#498](https://github.com/bounswe/bounswe2025group7/pull/498) 
+   Added initial test suite for recipe creation (currently pending merge due to conflict).
+
+3. **Re-added Micronutrients After Merge Conflicts + Translation Fixes**
+   PR: [#545](https://github.com/bounswe/bounswe2025group7/pull/545)
+   Restored micronutrient features and ensured compatibility with the project’s translation updates.
+
+#### Additional Information
+
+- Improved internal component structure to support future nutrition-related features.
+- Ensured front-end logic remained compatible with evolving API schemas.
+- Assisted in aligning micronutrient display with mobile and backend expectations for consistency.
+
