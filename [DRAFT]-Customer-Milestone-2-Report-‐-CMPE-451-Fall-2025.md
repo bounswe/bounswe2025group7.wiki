@@ -425,6 +425,90 @@ There were conflicts between them sometimes. Especially in translation files. I 
 
 ---
 
+### **Kerem Bozkurt (@kerembozkurt2002)**
+
+#### Responsibilities
+I am responsible for **frontend web development**, **backend unit testing**, and **Calorie Tracking feature improvements**. My work during Milestone 2 focused on:  
+- Implementing the **Calorie Tracking Page** with full functionality  
+- Adding and refining the **update flow** in the Calorie Tracking module  
+- Writing **backend unit tests** (Like Utility, Interest Form utility)  
+- Creating documentation for the Calorie Tracking use case  
+- Reviewing and merging PRs related to calorie tracking and backend testing  
+
+---
+
+#### Main Contributions
+Throughout Milestone 2, my contributions improved the usability, correctness, and reliability of the Calorie Tracking system. Key highlights include:  
+- Developed the **Calorie Tracking Page** for the web frontend with create/update functionality.  
+- Added the **update functionality** for calorie entries, ensuring correct calorie recalculation.  
+- Wrote backend **unit tests** for multiple utilities, including Like and Submit Interest Form logic.  
+- Authored the **Calorie Tracking Use Case** documentation for the project wiki.  
+- Reviewed and merged critical PRs such as calorie tracking mocks, update logic, and recipe-related endpoints.  
+
+---
+
+#### Significant Issues
+
+##### Code-Related (Top 3)
+1. **Calorie Tracking Page with Functionality (Web)**  
+   Issue: [#485](https://github.com/bounswe/bounswe2025group7/issues/485)
+
+2. **Unit Testing for Like Utility**  
+   Issue: [#492](https://github.com/bounswe/bounswe2025group7/issues/492)
+
+
+##### Non-Code-Related
+1. **Wiki – Calorie Tracking Use Case**  
+   Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+
+---
+
+#### Pull Requests Created & Merged
+
+1. **Calorie Tracking Update Flow**  
+   PR: [#534](https://github.com/bounswe/bounswe2025group7/pull/534)
+
+2. **Frontend Enhancements for Calorie Tracking**  
+   PR: [#524](https://github.com/bounswe/bounswe2025group7/pull/524)
+
+3. **Calorie Tracking Integration Fixes**  
+   PR: [#523](https://github.com/bounswe/bounswe2025group7/pull/523)
+
+4. **Frontend Component Refinements**  
+   PR: [#522](https://github.com/bounswe/bounswe2025group7/pull/522)
+
+5. **Unit Tests for Interest Form**  
+   PR: [#518](https://github.com/bounswe/bounswe2025group7/pull/518)
+
+---
+
+#### Pull Requests Reviewed
+
+1. **Calorie Tracking Test Mock**  
+   PR Reviewed: [#495](https://github.com/bounswe/bounswe2025group7/pull/495)
+
+2. **Get All Recipes for All Users**  
+   PR Reviewed: [#532](https://github.com/bounswe/bounswe2025group7/pull/532)
+
+3. **Add Update Function to Calorie Tracking**  
+   PR Reviewed: [#521](https://github.com/bounswe/bounswe2025group7/pull/521)
+
+4. **Unit Tests for Submit Interest Form**  
+   PR Reviewed: [#517](https://github.com/bounswe/bounswe2025group7/pull/517)
+
+5. **Additional Review**  
+   PR Reviewed: [#514](https://github.com/bounswe/bounswe2025group7/pull/514)
+
+---
+
+#### Additional Information
+- Helped maintain consistency between frontend and backend calorie models.  
+- Ensured smooth integration of calorie tracking updates.  
+- Assisted teammates by reviewing PRs and validating frontend workflows.  
+
+---
+
+
 ### **Kerem Haktan Kurt (@Kerem-Kurt)**
 
 #### Responsibilities
