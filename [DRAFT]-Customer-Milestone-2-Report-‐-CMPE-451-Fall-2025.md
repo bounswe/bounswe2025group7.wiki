@@ -657,3 +657,16 @@ During this milestone, I was mainly responsible for the development of the **Mob
 - Improving the overall mobile UI for better user experience and consistency
 - Implemented a backend unit test for the recent feed functionality
 - Helped design a coherent demo scenario, ensuring the milestone presentation accurately showcased the translation features of our mobile project
+
+#### Significant Issues
+##### Code-Related (Top Issues)
+##### Code-Related (Top 3)
+1. **I18n Internationalization**
+Issue : [#541](https://github.com/bounswe/bounswe2025group7/issues/541)
+
+2. **Implemented Translation Feature for the Recipes**
+Issue : [#472](https://github.com/bounswe/bounswe2025group7/issues/472)
+
+3. **Backend Unit Test for the Recent Feed Utility**
+Issue : [#493](https://github.com/bounswe/bounswe2025group7/issues/493)
+
