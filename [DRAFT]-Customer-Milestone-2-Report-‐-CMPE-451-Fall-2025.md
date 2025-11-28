@@ -312,45 +312,53 @@ I am responsible for the backend of the project, reviewing others' work and mobi
 #### Main Contributions
 - Adding Translation Service to backend. The request body consists of text, source language and target language and it gives a response body containing the translated text.
 - Fixing the database related bug in backend
-- Testing the web and mobile for any issues before the merges.
+- Testing the web and mobile for any problems before the merges.
 - Reviewing others' issues and the PR's related to those issues. Informing others if there is any problem with their work.
 - Writing unit test for interest form in backend using junit.
-- Adding UI components for the macro nutritions for web and updating the recipe detail page in mobile.
+- Adding UI components for the nutritions for web and updating the recipe detail page in mobile.
 - Preparing Calorie Tracking Use Case for the demo.
 
 #### Significant Issues
 ##### Code-Related (Top 3)
 
-**Adding translation for backend**
+1. **Adding translation for backend**
 
-Issue: [#470](https://github.com/bounswe/bounswe2025group7/issues/470)
+   Issue: [#470](https://github.com/bounswe/bounswe2025group7/issues/470)
 
-**Backend bug fix**
+2. **Backend bug fix**
 
-Issue: [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
+   Issue: [#520](https://github.com/bounswe/bounswe2025group7/issues/520)
 
-**Unit test**
+3. **Unit test**
 
-Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
+   Issue: [#497](https://github.com/bounswe/bounswe2025group7/issues/497)
 
 ##### Non-Code-Related
 
-**Calorie Tracking Use Case**
+1. **Calorie Tracking Use Case**
 
-Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
+   Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
 
 
-#### Issues Reviewed
-- Issue: [#468](https://github.com/bounswe/bounswe2025group7/issues/468)
-- Issue: [#492](https://github.com/bounswe/bounswe2025group7/issues/492)
-- Issue: [#496](https://github.com/bounswe/bounswe2025group7/issues/496)
-- Issue: [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
-- Issue: [#504](https://github.com/bounswe/bounswe2025group7/issues/504)
-- Issue: [#505](https://github.com/bounswe/bounswe2025group7/issues/505)
-- Issue: [#527](https://github.com/bounswe/bounswe2025group7/issues/527)
-- Issue: [#528](https://github.com/bounswe/bounswe2025group7/issues/528)
-- Issue: [#531](https://github.com/bounswe/bounswe2025group7/issues/531)
+#### Pull Requests Created and Reviewed
+1. **PR: Add Like Unit Test** [#523](https://github.com/bounswe/bounswe2025group7/pull/523)
 
+2. **PR: Add Calorie Tracking Test Mock** [#495](https://github.com/bounswe/bounswe2025group7/pull/495)
+
+3. **PR: Merging Dev to Main** [#540](https://github.com/bounswe/bounswe2025group7/pull/540)
+
+4. **PR: Add Update Function to Calorie Tracking** [#521](https://github.com/bounswe/bounswe2025group7/pull/521)
+
+5. **PR: Add Get All Recipes For All Users** [#532](https://github.com/bounswe/bounswe2025group7/pull/532)
+
+6. **PR: Add Unit Test for Submit Interest Form** [#517](https://github.com/bounswe/bounswe2025group7/pull/517)
+
+The reviews for PRs exist in their corresponding issues.
+
+#### Additional information
+- Documented the feedbacks to prepare for the next milestone
+- Reviewed how to add a badge system for our app
+- Generated mock recipes for testing the nutrition data and showing in the demo
 ---
 
 ### **Burak Korkmaz (@burakorkmaz)**
