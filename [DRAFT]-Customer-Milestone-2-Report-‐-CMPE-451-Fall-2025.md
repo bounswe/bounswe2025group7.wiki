@@ -492,3 +492,88 @@ Throughout Milestone 2, my work significantly enhanced the mobile user experienc
 - Collaborated with the backend team to ensure the `LikeService` tests matched the API contract requirements.
 - Ensured input validations on the mobile side were consistent with backend constraints.
 - Refined the mobile folder structure to better accommodate the new chart and tracking components.
+
+
+
+
+
+### **Erencem Özbey (@ErencemOzbey)**
+
+#### Responsibilities
+I am responsible for **Mobile Development**, with a primary focus on **accessibility features**, particularly multi-language support and translation consistency across the application. Additionally, I contribute to the **micronutrient tracking functionalities** and ensure **overall service stability** by addressing UI integrity issues and validating data flow.
+
+During **Milestone 2**, my work focused on:
+- Implementing full translation coverage for all feed elements, posts, recipes, and search results.
+- Ensuring **correct currency conversion** based on the user’s selected language and locale.
+- Maintaining **UI integrity and accessibility**, ensuring consistent component behavior across languages.
+- Co-designing **user scenarios** and assisting in creating the demo flow with **Yiğit Kağan Poyrazoğlu**.
+- Supporting micronutrient-related features and ensuring their compatibility with multilingual functionality.
+
+---
+
+#### Main Contributions
+Throughout Milestone 2, my work strengthened our mobile application's accessibility and usability by ensuring language consistency, improving user experience, and supporting critical nutrition features. Key contributions include:
+- Implemented **comprehensive multi-language support** across all major pages: feed, posts, recipe details, and search views.
+- Ensured **accurate currency conversion**, allowing prices and nutritional data to adapt to the selected locale dynamically.
+- Improved **UI integrity**, resolving inconsistent layouts and ensuring all visual elements adapt properly across languages.
+- Helped shape the **demo scenarios and presentation flow**, ensuring a clear and realistic representation of user journeys.
+- Supported **micronutrient tracking functionality**, ensuring its correct integration into the mobile interface and multilingual structure.
+
+---
+
+#### Significant Issues
+
+##### Code-Related (Top Issues)
+
+1. **Multi-Language Support to Mobile**  
+   Issue: [#465](https://github.com/bounswe/bounswe2025group7/issues/465)  
+   Implemented translation logic and ensured all primary components and pages are fully localized.
+
+2. **Fix Problems with Translation**  
+   Issue: [#466](https://github.com/bounswe/bounswe2025group7/issues/466)  
+   Resolved inconsistencies in translated strings, addressed missing keys, and enforced a standardized internationalization structure.
+
+3. **Testing**  
+   Issue: [#480](https://github.com/bounswe/bounswe2025group7/issues/480)  
+   Contributed to mobile testing efforts to validate translation, formatting, and UI behavior across languages.
+
+4. **Calorie Tracking**  
+   Issue: [#482](https://github.com/bounswe/bounswe2025group7/issues/482)  
+   Ensured that calorie tracking views are fully translated and properly aligned with UI/UX requirements.
+
+5. **Micro Nutrition Story**  
+   Issue: [#516](https://github.com/bounswe/bounswe2025group7/issues/516)  
+   Collaborated on implementing micronutrient functionality and confirmed its compatibility with multilingual support.
+
+##### Non-Code-Related
+
+- **Demo Flow Planning**  
+  Designed the Milestone 2 demo scenarios with **Yiğit Kağan Poyrazoğlu**, ensuring the presentation accurately represented user journeys and feature functionality.
+
+---
+
+#### Pull Requests Created & Merged
+
+1. **Saved Recipe Functionality Testing**  
+   PR: [#499](https://github.com/bounswe/bounswe2025group7/pull/499)  
+   Contributed testing coverage to ensure saved recipe interactions function correctly across languages.
+
+2. **Mobile Translation + Currency Conversion**  
+   PR: [#542](https://github.com/bounswe/bounswe2025group7/pull/542)  
+   Added comprehensive translation support and implemented seamless currency conversion logic.
+
+3. **Add Recipe Ingredient and Search Improvements**  
+   PR: [#543](https://github.com/bounswe/bounswe2025group7/pull/543)  
+   Refined recipe ingredient input and improved search experience, ensuring compatibility with multi-language support.
+
+4. **Calorie Tracking Page – Translation**  
+   PR: [#550](https://github.com/bounswe/bounswe2025group7/pull/550)  
+   Added translation support for calorie tracking pages and ensured UI adaptability for multilingual layouts.
+
+---
+
+#### Additional Information
+- Ensured full **localization coverage** across newly developed features during the milestone.
+- Improved **user interface consistency** by reviewing element spacing, alignment, and scaling across languages.
+- Coordinated with the nutrition and backend teams to ensure translated fields aligned with API structures.
+- Helped optimize the translation and formatting to reduce redundancy and improve maintainability.
