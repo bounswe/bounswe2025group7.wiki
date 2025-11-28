@@ -315,7 +315,7 @@ I am responsible for the backend of the project, reviewing others' work and mobi
 - Testing the web and mobile for any problems before the merges.
 - Reviewing others' issues and the PR's related to those issues. Informing others if there is any problem with their work.
 - Writing unit test for interest form in backend using junit.
-- Adding UI components for the nutritions for web and updating the recipe detail page in mobile.
+- Adding UI components for the nutritions for web and the recipe detail page in mobile.
 - Preparing Calorie Tracking Use Case for the demo.
 
 #### Significant Issues
