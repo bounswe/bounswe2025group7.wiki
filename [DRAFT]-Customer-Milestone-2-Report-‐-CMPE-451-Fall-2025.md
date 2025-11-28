@@ -340,7 +340,10 @@ I am responsible for the backend of the project, reviewing others' work and mobi
    Issue: [#506](https://github.com/bounswe/bounswe2025group7/issues/506)
 
 
-#### Pull Requests Created and Reviewed
+#### Pull Requests Created
+- **PR: Add Unit Test for Submit Interest Form** [#517](https://github.com/bounswe/bounswe2025group7/pull/517)
+
+#### Pull Requests Reviewed
 1. **PR: Add Like Unit Test** [#523](https://github.com/bounswe/bounswe2025group7/pull/523)
 
 2. **PR: Add Calorie Tracking Test Mock** [#495](https://github.com/bounswe/bounswe2025group7/pull/495)
@@ -350,8 +353,6 @@ I am responsible for the backend of the project, reviewing others' work and mobi
 4. **PR: Add Update Function to Calorie Tracking** [#521](https://github.com/bounswe/bounswe2025group7/pull/521)
 
 5. **PR: Add Get All Recipes For All Users** [#532](https://github.com/bounswe/bounswe2025group7/pull/532)
-
-6. **PR: Add Unit Test for Submit Interest Form** [#517](https://github.com/bounswe/bounswe2025group7/pull/517)
 
 The reviews for PRs exist in their corresponding issues.
 
