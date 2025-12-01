@@ -1,4 +1,4 @@
-# CMPE 451 Weekly Report 11-23-2025
+# CMPE 451 Weekly Report 11-24-2025
 
 ## Issues worked on
 - User scenerio discussion [#503](https://github.com/bounswe/bounswe2025group7/issues/503)
