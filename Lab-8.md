@@ -3,7 +3,7 @@
 
 # Burak Korkmaz
 - We discussed with team how the latest feedback from milestone 2 should be impelemented.
-- We decided to use gram, millilitre, teaspoon, tablespoon, cup for our conversions.
+- We decided to use gram, millilitre, teaspoon, tablespoon, cup for our conversions. [#577](https://github.com/bounswe/bounswe2025group7/issues/577)
 - For the backend side, they should be kept as ENUM type for easy implementation.
 - Created related issue on backend side. [#567](https://github.com/bounswe/bounswe2025group7/issues/567)
 - Analyzed how users react to the health score and easiness score. They want to rate the easiness score. [#575](https://github.com/bounswe/bounswe2025group7/issues/575)
