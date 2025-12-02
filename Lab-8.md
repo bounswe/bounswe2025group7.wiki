@@ -53,6 +53,12 @@
 
 ***
 # Kerem Bozkurt
-
+- Discussed with the team how the healthiness and easiness features should be integrated into the recipe pages for the final milestone.
+- Took responsibility for implementing Healthiness Indicator, User Easiness Voting, and Easiness Score display on the frontend.
+- Coordinated with backend members to clarify how healthiness values and easiness ratings will be served through the API.
+- Ensured that the easiness score will be fetched directly from the backend in real time without applying additional formulas on the frontend.
 ### Opened/Closed/Assigned Issues:
-
+- Display Healthiness Indicator on Recipes [#572](https://github.com/bounswe/bounswe2025group7/issues/572)
+- Implement User Voting System for Recipe Easiness [#568](https://github.com/bounswe/bounswe2025group7/issues/568)
+- Add Easiness Score Calculation for Recipes [#564](https://github.com/bounswe/bounswe2025group7/issues/564)
+- Writing own contribution part in Lab 8 Report [#573](https://github.com/bounswe/bounswe2025group7/issues/573)
