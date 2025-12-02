@@ -2,27 +2,6 @@
 
 ---
 
-## Table of Contents
-- [1. Requirements Review](#1-requirements-review)  
-  - [1.1 Updated Functional Requirements](#11-updated-functional-requirements)  
-  - [1.2 Updated Non-Functional Requirements](#12-updated-non-functional-requirements)  
-  - [1.3 Remaining Gaps & Action Plan](#13-remaining-gaps--action-plan)  
-- [2. Acceptance Test Planning](#2-acceptance-test-planning)  
-  - [2.1 Strategy](#21-strategy)  
-  - [2.2 Acceptance Criteria Structure](#22-acceptance-criteria-structure)  
-  - [2.3 Acceptance Criteria Examples](#23-acceptance-criteria-examples)  
-- [3. Standards Compliance Status](#3-standards-compliance-status)  
-  - [3.1 ActivityStreams 2.0](#31-activitystreams-20)  
-  - [3.2 JSON-LD](#32-json-ld)  
-  - [3.3 Accessibility (WCAG AA)](#33-accessibility-wcag-aa)  
-  - [3.4 Plan for Full Compliance](#34-plan-for-full-compliance)  
-- [4. User Experience Assessment](#4-user-experience-assessment)  
-  - [4.1 Feedback Summary](#41-feedback-summary)  
-  - [4.2 UX Improvements Needed](#42-ux-improvements-needed)  
-  - [4.3 UX Goals for Final Delivery](#43-ux-goals-for-final-delivery)  
-- [Final Deliverables](#final-deliverables)
-
----
 
 # 1. Requirements Review
 
@@ -34,26 +13,22 @@
 | **FR-2** | Filter by dietary preferences, calorie ranges, allergens. | ✔ Completed | — |
 | **FR-3** | Display detailed recipe info. | ✔ Completed | — |
 | **FR-4** | **Healthiness score must be generated automatically from nutrition values (not user-rated).** | ⚠ In Progress | Updated per instructor feedback. |
-| **FR-5** | **Easiness score must be rated by users.** | ✔ Completed | UI updated accordingly. |
-| **FR-6** | Ingredient quantities support g/ml/piece. | ✔ Completed | — |
+| **FR-5** | **Easiness score must be rated by users.** |  ⚠ In Progress | UI updated accordingly. |
+| **FR-6** | Ingredient quantities support g/ml/piece. |  ⏳ Planned | — |
 | **FR-7** | **Add tablespoon (tbsp), teaspoon (tsp), and cup as measurement units.** | ⏳ Planned | Backend enum + UI dropdown updates required. |
 | **FR-8** | Favorite recipes. | ✔ Completed | — |
 | **FR-9** | Log meals & track calories. | ✔ Completed | — |
-| **FR-10** | Recommendation model based on caloric needs. | ⚠ In Progress | Model refinement planned. |
-| **FR-11** | Daily nutrition summary aggregated automatically. | ✔ Completed | — |
-| **FR-12** | ActivityStream messages for recipe creation/update. | ⚠ In Progress | Requires JSON-LD validation. |
-
+| **FR-10** | Daily nutrition summary aggregated automatically. | ✔ Completed | — |
+| **FR-11** |  General UI Improvements. | ⏳ Planned | Screen alignment + Button functionality check + Color Coherency |
 ---
 
 ## 1.2 Updated Non-Functional Requirements
 
 | ID | NFR | Status | Notes |
 |----|-----|--------|-------|
-| **NFR-1** | WCAG AA accessibility compliance. | ⚠ In Progress | Missing aria-labels, contrast fixes. |
-| **NFR-2** | ActivityStreams 2.0 compliance. | ⚠ In Progress | Vocabulary alignment pending. |
-| **NFR-3** | JSON-LD compliant API responses. | ⚠ Partial | Requires normalization & validation. |
-| **NFR-4** | Avg. API response < 400ms. | ✔ Completed | Load tests passed. |
-| **NFR-5** | Mobile offline usability via cached views. | ⚠ In Progress | Partial caching implemented. |
+| **NFR-1** | WCAG AA accessibility compliance. | ✔ Completed | - |
+| **NFR-2** | ActivityStreams 2.0 compliance. | ✔ Completed | - |
+| **NFR-3** | Avg. API response < 400ms. | ✔ Completed | Load tests passed. |
 
 ---
 
@@ -63,7 +38,6 @@
 |------------|-----|----------------|--------|----------|
 | Healthiness score auto-calculation | Algorithm missing | Design scoring model + integrate backend | Backend Team | 1 week |
 | New units (tbsp/tsp/cup) | Missing in schema & UI | Update enum + conversion logic + UI | Backend + Frontend Web | Next sprint |
-| ActivityStreams compliance | Missing fields | Normalize AS payloads | Standards Team | Before final demo |
 | Accessibility issues | Missing alt-texts, focus indicators | Automated + manual audits | UX Team | Before final delivery |
 
 ---
@@ -103,7 +77,7 @@ Each acceptance test follows the template:
 - **When** the user views the recipe  
 - **Then** the system displays an automatically calculated healthiness score  
 - **And the user must not be able to edit it**  
-- **Req:** FR-4  
+-
 
 ---
 
@@ -111,7 +85,7 @@ Each acceptance test follows the template:
 - **Given** a logged-in user  
 - **When** they provide an easiness rating  
 - **Then** the system saves and updates the average easiness score  
-- **Req:** FR-5  
+
 
 ---
 
@@ -119,7 +93,7 @@ Each acceptance test follows the template:
 - **Given** the recipe creation interface  
 - **When** the user enters quantities  
 - **Then** the unit dropdown must include **g, ml, piece, tbsp, tsp, cup**  
-- **Req:** FR-7  
+  
 
 ---
 
@@ -127,7 +101,7 @@ Each acceptance test follows the template:
 - **Given** a recipe creation or update  
 - **When** the system publishes an activity  
 - **Then** it must comply with AS vocabulary and JSON-LD context rules  
-- **Req:** NFR-2, NFR-3  
+
 
 ---
 
@@ -135,7 +109,7 @@ Each acceptance test follows the template:
 - **Given** a user navigating with keyboard or screen reader  
 - **When** they interact with any interface element  
 - **Then** the UI must remain perceivable, operable, and understandable  
-- **Req:** NFR-1  
+ 
 
 ---
 
