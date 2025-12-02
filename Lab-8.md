@@ -14,6 +14,7 @@
 - Discussed the requirements for the final milestone with the team members.
 - Took on the role of implementing enhanced measurement options for recipe creation for mobile app.
 - Took on the role of implementing the option of imperial measure system for the mobile app
+- Contributed to the Lab 8 requirement review document on wiki
 ### Opened/Closed/Assigned Issues:
 - Implement enhanced measurement options for recipe creation for the mobile app ->[571](https://github.com/bounswe/bounswe2025group7/issues/571)
 - Implement the option of the imperial measurement system for the mobile app  ->[563](https://github.com/bounswe/bounswe2025group7/issues/563)
