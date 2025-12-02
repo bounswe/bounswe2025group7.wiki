@@ -61,4 +61,3 @@
 - Display Healthiness Indicator on Recipes [#572](https://github.com/bounswe/bounswe2025group7/issues/572)
 - Implement User Voting System for Recipe Easiness [#568](https://github.com/bounswe/bounswe2025group7/issues/568)
 - Add Easiness Score Calculation for Recipes [#564](https://github.com/bounswe/bounswe2025group7/issues/564)
-- Writing own contribution part in Lab 8 Report [#573](https://github.com/bounswe/bounswe2025group7/issues/573)
