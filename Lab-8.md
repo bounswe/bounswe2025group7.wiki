@@ -8,7 +8,8 @@
 ***
 # Yiğit Memceroktay
 ### Opened/Closed/Assigned Issues:
-
+Implement enhanced measurement options for recipe creation for the mobile app ->[571](https://github.com/bounswe/bounswe2025group7/issues/571)
+Implement the option of imperial measurement system for theh mobile app  ->[563](https://github.com/bounswe/bounswe2025group7/issues/563)
 ***
 
 # Erencem Özbey
