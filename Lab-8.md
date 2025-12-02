@@ -39,7 +39,8 @@
 - Fixed the chart in the mobile calorie page that was displaying inaccurate numbers.
 
 ### Opened/Closed/Assigned Issues:
-- Fix Graph Functionality in Mobile Application [#559](https://github.com/bounswe/bounswe2025group7/issues/559) **Did the issue and opened a pr about it** [#578](https://github.com/bounswe/bounswe2025group7/pull/578)
+- Fix Graph Functionality in Mobile Application [#559](https://github.com/bounswe/bounswe2025group7/issues/559). 
+**Did the issue and opened a pr about it** -> [#578](https://github.com/bounswe/bounswe2025group7/pull/578)
 - Created activity issues for the final milestone for all mobile, web frontend, and backend. [#556](https://github.com/bounswe/bounswe2025group7/issues/556), [#557](https://github.com/bounswe/bounswe2025group7/issues/557), [#558](https://github.com/bounswe/bounswe2025group7/issues/558)
 - Easiness and healthiness score for mobile. [#559](https://github.com/bounswe/bounswe2025group7/issues/559), [#560](https://github.com/bounswe/bounswe2025group7/issues/560), [#562](https://github.com/bounswe/bounswe2025group7/issues/562)
 
