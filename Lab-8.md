@@ -3,12 +3,6 @@
 
 # Burak Korkmaz
 ### Opened/Closed/Assigned Issues:
-- We discussed with team how the latest feedback from milestone 2 should be impelemented.
-- We decided to use gram, millilitre, teaspoon, tablespoon, cup for our conversions.
-- For the backend side, they should be kept as ENUM type for easy implementation.
-- Created related issue on backend side. [#567](https://github.com/bounswe/bounswe2025group7/issues/567)
-- Analyzed how users react to the health score and easiness score. They want to rate the easiness score.
-- Discussed with Arda how to implement health score and easiness score. Easiness score should be rated by users. PostgreSQL must be used here and aggregate queries when coming get request.
 
 
 ***
@@ -17,8 +11,8 @@
 - Took on the role of implementing enhanced measurement options for recipe creation for mobile app.
 - Took on the role of implementing the option of imperial measure system for the mobile app
 ### Opened/Closed/Assigned Issues:
-Implement enhanced measurement options for recipe creation for the mobile app ->[571](https://github.com/bounswe/bounswe2025group7/issues/571)
-Implement the option of the imperial measurement system for the mobile app  ->[563](https://github.com/bounswe/bounswe2025group7/issues/563)
+- Implement enhanced measurement options for recipe creation for the mobile app ->[571](https://github.com/bounswe/bounswe2025group7/issues/571)
+- Implement the option of the imperial measurement system for the mobile app  ->[563](https://github.com/bounswe/bounswe2025group7/issues/563)
 ***
 
 # Erencem Özbey
