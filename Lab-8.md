@@ -20,13 +20,6 @@
 - Implement the option of the imperial measurement system for the mobile app  ->[563](https://github.com/bounswe/bounswe2025group7/issues/563)
 ***
 
-# Erencem Özbey
-### Opened/Closed/Assigned Issues:
-
-
-
-***
-
 # Yigit Kagan Poyrazoglu 
 
 - Discussed the revisions on the requirements for the final milestone with team members.
