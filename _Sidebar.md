@@ -111,6 +111,7 @@
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab5">Lab 5</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab6">Lab 6</a></li>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab-7">Lab 7</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Lab-8">Lab 8</a></li>
 </ul>
 </details>
 
@@ -119,6 +120,7 @@
 <details>
 <ul>
   <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025">Customer Milestone 1 Report (Fall 2025)</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2025group7/wiki/Customer-Milestone-2-Report-‐-CMPE-451-Fall-2025">Customer Milestone 2 Report (Fall 2025)</a></li>
 </ul>
 </details>
 
