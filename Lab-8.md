@@ -65,7 +65,17 @@
 ***
 # Hasan Arda Güneş
 
+- We have discussed about feedback and how to implement the features.
+- We decided on the measurement scales and how to implement them in backend.
+- Discussed with Burak how to implement health score and easiness score. Users should rate easiness and health score should be calculated in Recipe Service.
+- I was assigned with implementing easiness score in backend. 
+- I was assigned with implementing healthiness score in backend. 
+
 ### Opened/Closed/Assigned Issues:
+- Add Easiness Score [#570](https://github.com/bounswe/bounswe2025group7/issues/570)
+- Add Healthiness Score [#574](https://github.com/bounswe/bounswe2025group7/issues/574)
+- Ingredients Scale Discussion [#577](https://github.com/bounswe/bounswe2025group7/issues/577)
+- Score Discussion [#575](https://github.com/bounswe/bounswe2025group7/issues/575)
 
 ***
 # Kerem Bozkurt
