@@ -1,0 +1,3 @@
+- Started the implementation of the healthiness score. [#560](https://github.com/bounswe/bounswe2025group7/issues/560)
+- Started the implementation of the easiness score. [#562](https://github.com/bounswe/bounswe2025group7/issues/562)
+- Redesigning the structure of the mobile feed page is being done. Small tweaks are being adjusted.
