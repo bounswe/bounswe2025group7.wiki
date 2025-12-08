@@ -1,0 +1,4 @@
+- Discussed and prepared the Lab 8: Requirements Review & Acceptance Planning [Report](https://github.com/bounswe/bounswe2025group7/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- Started working on Implementing New Ingredient Measurement Units. [#561](https://github.com/bounswe/bounswe2025group7/issues/561)
+- Decided on the changes planned for Final Milestone. 
+- Assigned my teammate a fix issue: Fix Graph Functionality in Mobile Application [#559](https://github.com/bounswe/bounswe2025group7/issues/559)
