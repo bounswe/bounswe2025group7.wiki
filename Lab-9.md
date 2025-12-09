@@ -43,6 +43,7 @@
 - Took the role of preparing and presenting healthiness and easiness score user scenerios.
 - Planned the finalized version of the backend with Burak.
 - Finished and opened PR for easiness score feature [#584](https://github.com/bounswe/bounswe2025group7/pull/584).
+- Updated the Lab9 report with the prepared user scenerio
 
 ### Opened/Closed/Assigned Issues:
 - Add easiness score [#570](https://github.com/bounswe/bounswe2025group7/issues/570)
