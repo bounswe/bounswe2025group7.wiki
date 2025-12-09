@@ -67,9 +67,15 @@ Included for robustness:
 - Emphasis on user-focused demo and realistic data.
 
 ### 1:15 – 3:00 — Cup Size Demonstration (Speaker: Kerem Haktan Kurt)
-- Kerem Haktan Kurt creates a recipe by using ingredients.
-- He chooses different cup size for different ingredients.
-- He will select gram and tablespoon sizes for 2 different ingredient.
+
+**Mesut** opens the **HeatH mobile app** and mentions that he wants to prepare a quick, healthy lunch. He navigates to the **Simple Tomato Garlic Recipe**, which includes spaghetti, tomatoes, garlic, basil, olive oil, and Parmesan.
+
+- On the recipe page, **Mesut** scrolls through the ingredient list and highlights that the app now supports **multiple unit selections** such as cups, grams, tablespoons, and teaspoons, making cooking more intuitive for everyday users.
+- He taps on **Tomatoes (100g)** and changes the unit from **grams → ½ cup**, demonstrating how the equivalent weight and nutritional values recalculate instantly.
+- Next, he selects **Olive Oil (20g)** and switches the unit from **grams → 1 tablespoon**, showing another real-time conversion and nutrition update.
+- To showcase flexibility, he chooses **Garlic (10g)** and converts the amount from **grams → teaspoons**, illustrating how users can adapt ingredient measurements to what they have at home.
+- **Mesut** briefly opens the **Instructions** section and notes how these unit choices make following the recipe simpler—for example, “1 tablespoon olive oil” or “½ cup tomatoes” feels more natural than cooking entirely in grams.
+- Finally, he adds the customized recipe to the **meal log**. The app automatically computes the total calories based on his selected cup, tablespoon, and teaspoon values, ensuring precise nutrition tracking throughout the user’s day.
 
 ### 3:15 – 4:00 — Checking Healthiness score (Speaker: Hasan Arda Güneş)
 - Hasan Arda Güneş will want to see the healthiness score of the Banana Bread.
