@@ -30,7 +30,11 @@
 ***
 
 # Duran Kaan Altın
-### Opened/Closed/Assigned Issues:
+
+- Discussed and decided on [Milestone 3 Demo Preparation](url)
+- Discussed with my teammate Burak on how to go on with the implementation of Add New Ingredient Measurement Units [#561](https://github.com/bounswe/bounswe2025group7/issues/561)
+- [#583](https://github.com/bounswe/bounswe2025group7/issues/583)
+- [#590](https://github.com/bounswe/bounswe2025group7/issues/590)
 
 ***
 
