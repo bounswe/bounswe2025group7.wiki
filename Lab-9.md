@@ -23,7 +23,16 @@
 ***
 
 # Yigit Kagan Poyrazoglu 
+- Fixed a bug related with button labels in the home page. (Currently on branch change-layout)
+- Fixed a bug related with text labels in my recipe & create recipe pages. (Currently on branch recipe-pages-fix)
+- Worked on Milestone 9 Demo with teammates. 
+- We decided on making some 'fun' additions to the app with Erencem Ozbey.
+
 ### Opened/Closed/Assigned Issues:
+- [592](https://github.com/bounswe/bounswe2025group7/issues/592)
+- [590](https://github.com/bounswe/bounswe2025group7/issues/590)
+- [582](https://github.com/bounswe/bounswe2025group7/issues/582)
+***
 
 ***
 
