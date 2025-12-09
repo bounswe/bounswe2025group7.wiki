@@ -6,9 +6,8 @@
 
 | Role | Example User | Purpose in Demo |
 |------|--------------|-----------------|
-| **Standard User** | ayse.heath@example.com | Demonstrates daily usage: browsing recipes, logging meals, receiving recommendations. |
-| **Power User** | fitness.melike@example.com | Used to show analytics, long-term trends, and insights. |
-| **Content Creator** | chef.levent@example.com | Demonstrates curated recipe creation with metadata. |
+| **User 1 – Measurement Flow** | keremkurt@gmail.com | Used to demonstrate new measurement units (g/ml/piece/tsp/tbsp) both when adding ingredients and when viewing recipe details. |
+| **User 2 – Scoring Flow** | hasanarda@gmail.com | Used to demonstrate easiness score, healthiness score, and how these scores affect recipe exploration and decision-making. |
 
 ### 1.2 Pre-Populated Recipe Dataset
 
