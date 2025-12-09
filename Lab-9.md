@@ -15,8 +15,11 @@
 ***
 
 # Yiğit Memceroktay
-### Opened/Closed/Assigned Issues:
-
+- Identified the possible demo scenarios for the Final MVP Demonstration.
+- Took on the role of preparing a banana bread for the demo.
+- Worked on the Lab 9 Milestone Demo Report
+### Opened/Closed/Assigned Issues: 
+[583](https://github.com/bounswe/bounswe2025group7/issues/583)
 ***
 
 # Yigit Kagan Poyrazoglu 
