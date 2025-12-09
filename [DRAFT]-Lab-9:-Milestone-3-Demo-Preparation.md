@@ -78,12 +78,17 @@ Included for robustness:
 
 ### 0:05 – 0:08 — Checking Healthiness score (Speaker: Hasan Arda Güneş)
 - Hasan Arda Güneş will want to see the healthiness score of the Banana Bread.
-- He will see the healthiness score and make a comment.
+- Hasan Arda Güneş navigates to the Banana Bread recipe detail page
+- He scrolls to view the healthiness score
+- Based on the healthiness metrics, he writes and posts a comment sharing his thoughts
 
 ### 0:08 – 0:12 — Cooking the Bread and Rate Easiness Score(Speaker: Hasan Arda Güneş)
 - Arda will start to cook the Banana Bread. (He is not going to cook a bread in real life)
+- He opens the recipe instructions and reviews the step-by-step cooking process
 - He will finish the cooking.
-- He will rate the easiness score of the recipe.
+- After "completing" the cooking process, he navigates to the easiness rating section
+- He selects an easiness score (1-5 scale) based on how simple the recipe instructions were to follow
+- He submits the easiness rating
 
 ### 0:12 – End of the Presentation — End of the Presentation(Speaker: Kerem Bozkurt)
 - Our team will accept the questions.
