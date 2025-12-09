@@ -62,11 +62,11 @@ Included for robustness:
 
 ## 2. Demo Plan (Presentation Flow & Key Scenarios)
 
-### 0:00 – 1:00 — Introduction (Speaker: Kerem Bozkurt)
+### 0:00 – 0:02 — Introduction (Speaker: Kerem Bozkurt)
 - Brief project intro and what is done in this milestone.
 - Emphasis on user-focused demo and realistic data.
 
-### 1:15 – 3:00 — Cup Size Demonstration (Speaker: Kerem Haktan Kurt)
+### 0:02 – 0:05 — Cup Size Demonstration (Speaker: Kerem Haktan Kurt)
 
 **Mesut** opens the **HeatH mobile app** and mentions that he wants to prepare a quick, healthy lunch. He navigates to the **Simple Tomato Garlic Recipe**, which includes spaghetti, tomatoes, garlic, basil, olive oil, and Parmesan.
 
@@ -77,16 +77,16 @@ Included for robustness:
 - **Mesut** briefly opens the **Instructions** section and notes how these unit choices make following the recipe simpler—for example, “1 tablespoon olive oil” or “½ cup tomatoes” feels more natural than cooking entirely in grams.
 - Finally, he adds the customized recipe to the **meal log**. The app automatically computes the total calories based on his selected cup, tablespoon, and teaspoon values, ensuring precise nutrition tracking throughout the user’s day.
 
-### 3:15 – 4:00 — Checking Healthiness score (Speaker: Hasan Arda Güneş)
+### 0:05 – 0:08 — Checking Healthiness score (Speaker: Hasan Arda Güneş)
 - Hasan Arda Güneş will want to see the healthiness score of the Banana Bread.
 - He will see the healthiness score and make a comment.
 
-### 4:15 – 6:00 — Cooking the Bread and Rate Easiness Score(Speaker: Hasan Arda Güneş)
+### 0:08 – 0:12 — Cooking the Bread and Rate Easiness Score(Speaker: Hasan Arda Güneş)
 - Arda will start to cook the Banana Bread. (He is not going to cook a bread in real life)
 - He will finish the cooking.
 - He will rate the easiness score of the recipe.
 
-### 6:15 – End of the Presentation — End of the Presentation(Speaker: Kerem Bozkurt)
+### 0:12 – End of the Presentation — End of the Presentation(Speaker: Kerem Bozkurt)
 - Our team will accept the questions.
 ---
 ## 3. Demo Readiness Checklist
