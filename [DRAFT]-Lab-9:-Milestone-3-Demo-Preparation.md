@@ -79,6 +79,9 @@ Included for robustness:
 - Arda will start to cook the Banana Bread. (He is not going to cook a bread in real life)
 - He will finish the cooking.
 - He will rate the easiness score of the recipe.
+
+### 6:15 – End of the Presentation — End of the Presentation(Speaker: Kerem Bozkurt)
+- Our team will accept the questions.
 ---
 ## 3. Demo Readiness Checklist
 
