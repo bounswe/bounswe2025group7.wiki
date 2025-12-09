@@ -62,57 +62,24 @@ Included for robustness:
 
 ## 2. Demo Plan (Presentation Flow & Key Scenarios)
 
-### 0:00 – 0:30 — Introduction (Speaker: Duran)
-- Brief project intro and narrative: *Ayşe’s healthier-eating journey.*
+### 0:00 – 1:00 — Introduction (Speaker: Kerem Bozkurt)
+- Brief project intro and what is done in this milestone.
 - Emphasis on user-focused demo and realistic data.
 
-### 0:30 – 1:30 — Login & Dashboard (Speaker: Burak)
-- Login as Ayşe  
-- Show dashboard: weekly calories, notifications, trending recipes  
-- Immediate demonstration due to preloaded data
+### 1:15 – 3:00 — Cup Size Demonstration (Speaker: Kerem Haktan Kurt)
+- Kerem Haktan Kurt creates a recipe by using ingredients.
+- He chooses different cup size for different ingredients.
+- He will select gram and tablespoon sizes for 2 different ingredient.
 
-### 1:30 – 2:30 — Exploring Recipes (Speaker: Kerem B.)
-- Search “Chicken”  
-- Open recipe page  
-- Show ingredient scaling (g/ml/piece)  
-- Display JSON-LD/ActivityStreams metadata  
+### 3:15 – 4:00 — Checking Healthiness score (Speaker: Hasan Arda Güneş)
+- Hasan Arda Güneş will want to see the healthiness score of the Banana Bread.
+- He will see the healthiness score and make a comment.
 
-### 2:30 – 3:30 — Adding a Meal to Log (Speaker: Eren)
-- Add recipe to lunch with 1.5 portions  
-- Show calorie recalculation  
-- Display portion-empty validation (edge case)
-
-### 3:30 – 4:00 — Recommendations (Speaker: Arda)
-- Navigate to recommendations  
-- Show personalized results based on weekly patterns
-
-### 4:00 – 5:00 — Viewing Weekly Trends (Speaker: Melike)
-- Open analytics page  
-- Show trends, calorie spikes, and insights  
-- Highlight smooth visualization
-
-### 5:00 – 5:45 — Edge Case Scenario (Speaker: Yiğit M.)
-- Attempt adding a recipe with missing required fields  
-- Show validation and error messages  
-- Demonstrate resilience to incomplete data
-
-### 5:45 – 6:15 — JSON-LD / ActivityStreams Compliance (Speaker: Hasan)
-- Display example activity (Create, Like)  
-- Show expanded vs compact JSON-LD forms  
-- Mention compliance with W3C rules
-
-### 6:15 – 7:00 — Cross-Platform Demonstration (Speaker: Poyraz)
-- Switch to mobile  
-- Login as Melike  
-- Show synced logs, consistent recommendations  
-- Demonstrate multi-platform consistency
-
-### 7:00 – 7:30 — Summary & Closing (Speaker: Duran)
-- Recap narrative: Ayşe’s journey supported by HeatH  
-- Reinforce completeness, reliability, and demo readiness
-
+### 4:15 – 6:00 — Cooking the Bread and Rate Easiness Score(Speaker: Hasan Arda Güneş)
+- Arda will start to cook the Banana Bread. (He is not going to cook a bread in real life)
+- He will finish the cooking.
+- He will rate the easiness score of the recipe.
 ---
-
 ## 3. Demo Readiness Checklist
 
 | Item | Status |
