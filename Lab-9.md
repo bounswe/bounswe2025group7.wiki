@@ -25,7 +25,11 @@
 ***
 
 # Kerem Haktan Kurt
-### Opened/Closed/Assigned Issues:
+
+- Created the cup size demonstration for the demo and written the script and the plot. [#581](https://github.com/bounswe/bounswe2025group7/issues/581)
+- Implemented the easiness score frontend for the mobile page. [#565](https://github.com/bounswe/bounswe2025group7/issues/565), [#562](https://github.com/bounswe/bounswe2025group7/issues/562)
+- Implemented the new recipe services for the test page to make sure they work properly after the backend is done.[#565](https://github.com/bounswe/bounswe2025group7/issues/565), [#562](https://github.com/bounswe/bounswe2025group7/issues/562)
+
 
 ***
 
