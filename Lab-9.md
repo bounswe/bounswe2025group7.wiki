@@ -58,7 +58,17 @@
 - Easiness and Healthiness Score Demo [#580](https://github.com/bounswe/bounswe2025group7/issues/580)
 
 # Kerem Bozkurt
+
+- Worked on implementing the easiness score calculation on the frontend.
+
+- Discussed with the team how the easiness score should be reflected in the UI and contributed to the demo preparation.
+
+- Reviewed related components to ensure correct integration of the new score.
+
+Opened/Closed/Assigned Issues:
+
 ### Opened/Closed/Assigned Issues:
+- Easiness and Healthiness Score Demo [#564](https://github.com/bounswe/bounswe2025group7/issues/564)
 
 ***
 
