@@ -39,9 +39,15 @@
 ***
 
 # Hasan Arda Güneş
-### Opened/Closed/Assigned Issues:
+- Discussed user scenarios and the demo with the team
+- Took the role of preparing and presenting healthiness and easiness score user scenerios.
+- Planned the finalized version of the backend with Burak.
+- Finished and opened PR for easiness score feature [#584](https://github.com/bounswe/bounswe2025group7/pull/584).
 
-***
+### Opened/Closed/Assigned Issues:
+- Add easiness score [#570](https://github.com/bounswe/bounswe2025group7/issues/570)
+- Finalize the backend [#586](https://github.com/bounswe/bounswe2025group7/issues/586)
+- Easiness and Healthiness Score Demo [#580](https://github.com/bounswe/bounswe2025group7/issues/580)
 
 # Kerem Bozkurt
 ### Opened/Closed/Assigned Issues:
@@ -55,11 +61,11 @@
 * Merged the pull request about calorie tracking chart [fix](https://github.com/bounswe/bounswe2025group7/pull/578/)
 
 ### Opened Issues:
-- [#582](https://github.com/bounswe/bounswe2025group7/issues/582)
-- [#585](https://github.com/bounswe/bounswe2025group7/issues/585)
-- [#587](https://github.com/bounswe/bounswe2025group7/issues/587)
-- [#588](https://github.com/bounswe/bounswe2025group7/issues/588)
-- [#590](https://github.com/bounswe/bounswe2025group7/issues/590)
+*[582](https://github.com/bounswe/bounswe2025group7/issues/582)
+*[585](https://github.com/bounswe/bounswe2025group7/issues/585)
+*[587](https://github.com/bounswe/bounswe2025group7/issues/587)
+*[588](https://github.com/bounswe/bounswe2025group7/issues/588)
+*[590](https://github.com/bounswe/bounswe2025group7/issues/590)
 
 ***
 
