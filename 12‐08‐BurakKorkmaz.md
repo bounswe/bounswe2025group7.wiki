@@ -1,5 +1,5 @@
 ## Work Done
-* Finished new branch for measurement types and merged with dev.
+* Finished measurement types and merged with dev.
 * Users can be able to create new recipes with specific measurement cup sizes on backend.
 * Hotfix for web to fix import error.
 * Merged dev to main by solving conflicts.
