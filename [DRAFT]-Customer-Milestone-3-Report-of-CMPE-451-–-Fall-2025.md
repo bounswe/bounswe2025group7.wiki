@@ -7,8 +7,8 @@
 
 ## 1. Weekly Reports and Meeting Notes
 
-- **Weekly Reports:**  
-## Burak Korkmaz
+## Weekly Reports:
+* Burak Korkmaz
 [11-24-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90BurakKorkmaz), [12-01-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90BurakKorkmaz),[12-08-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90BurakKorkmaz)
 - **Meeting Notes:**  
   [Link to GitHub Wiki – Weekly Meeting Notes]
