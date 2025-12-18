@@ -248,12 +248,12 @@ curl -X POST "https://heath.engineer/api/recipe/create" \
       {
         "name": "Flour",
         "amount": 2,
-        "unit": "cup"
+        "unit": "CUP"
       },
       {
         "name": "Egg",
-        "amount": 2,
-        "unit": "piece"
+        "amount": 50,
+        "unit": "GRAM"
       }
     ],
     "tag": "breakfast",
@@ -327,7 +327,7 @@ curl -X GET "https://heath.engineer/api/recipe/healthiness-score?recipeId=42"
 **Response**
 
 ```json
-82.0
+3.7
 ```
 
 **Step 2 – Get Average Easiness Rate**
@@ -359,7 +359,7 @@ curl -X POST "https://heath.engineer/api/recipe/average-easiness-rate" \
 
 ```json
 {
-  "healthiness": 82,
+  "healthiness": 3.5,
   "easiness": 4.3
 }
 ```
