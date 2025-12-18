@@ -164,13 +164,14 @@ The system performed reliably with no blocking issues.
 
 | Team Member | Contributions (Summary) | Major PRs / Issues |
 |------------|-------------------------|-------------------|
-| Kerem Kurt | Mobile scoring, analytics, hotfixes, coordination | PR #610, #604, #603 |
-| Yiğit Memçer Oktay | Mobile measurement units, UI polish | PR #607, #595 |
-| Poyraz Oğlu Yiğit | Frontend layout, recipe page fixes | PR #608, #609 |
-| Burak Korkmaz | Backend integration, measurement units, dev merges | PR #591, #606 |
-| Hasan Arda Güneş | Backend healthiness & easiness logic | PR #605, #584 |
-| Kerem Bozkurt | Web easiness score & voting system | PR #602, #598 |
-| Duran Altın | Web measurement units (end-to-end), frontend integration | PR #597 |
+| Poyrazoğlu Yiğit Kağan | Frontend layout, recipe page fixes | PR #608, #609 |
+| Özbey Erencem | - | -|
+| Memceroktay Yiğit | Mobile measurement units, UI polish | PR #607, #595 |
+| Kurt Kerem Haktan | Mobile scoring, analytics, hotfixes, coordination | PR #610, #604, #603 |
+| Korkmaz Burak | Backend integration, measurement units, dev merges | PR #591, #606 |
+| Güneş Hasan Arda | Backend healthiness & easiness logic | PR #605, #584 |
+| Bozkurt Kerem | Web easiness score & voting system | PR #602, #598 |
+| Altın Duran Kaan | Web measurement units (end-to-end), frontend integration | PR #597 |
 
 ---
 
