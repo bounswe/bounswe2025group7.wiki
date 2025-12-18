@@ -24,7 +24,7 @@
   [Link to updated UML Diagrams]
 
 - **API Documentation:**  
-  [Link to Swagger / OpenAPI]
+  [API Documentation](https://heath.engineer/swagger-ui/index.html)
 
 - **Deployed Web App:**  
   [heath](https://heath.engineer)
@@ -195,6 +195,7 @@ The system performed reliably with no blocking issues.
 
 ## API Documentation
 
+[Documentation Link](https://heath.engineer/swagger-ui/index.html)
 
 The documentation covers **all endpoints in the final release** and is fully consistent with the **Final SRS**. No deprecated endpoints are exposed.
 
