@@ -137,15 +137,172 @@ The system performed reliably with no blocking issues.
 ### 4.3 API Endpoints
 
 **API Documentation:**  
-[Link to live Swagger / OpenAPI]
 
-#### Scenario 1: Get Healthiness & Easiness Scores
-- **Endpoint:** `GET /api/recipes/{id}/scores`
+# 4.3 API Endpoints
+
+## API Documentation
+
+
+The documentation covers **all endpoints in the final release** and is fully consistent with the **Final SRS**. No deprecated endpoints are exposed.
+
+---
+
+## Base URL
+
+```
+https://heath.engineer/api/recipe
+```
+
+All authenticated requests must include:
+
+```
+Authorization: Bearer <token>
+```
+
+---
+
+## Sample Usage Scenarios
+
+The following scenarios demonstrate **non-trivial workflows** involving business logic. At least two scenarios reflect **new functionality added after Milestone 2** (easiness rating aggregation and healthiness scoring).
+
+---
+
+### Scenario 1: Create a Recipe with Ingredients and Measurement Units
+
+**Scenario Description**
+A user creates a new recipe including structured ingredients with measurement units and pricing information.
+
+**Endpoint**
+
+```
+POST /create
+```
+
+**Request**
 
 ```bash
-curl -X GET "https://api.example.com/api/recipes/42/scores" \
-  -H "Authorization: Bearer <token>"
+curl -X POST "https://heath.engineer/api/recipe/create" \
+  -H "Authorization: Bearer <token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Healthy Oat Pancakes",
+    "instructions": [
+      "Mix all dry ingredients",
+      "Add milk and eggs",
+      "Cook on a non-stick pan"
+    ],
+    "ingredients": [
+      {
+        "name": "Flour",
+        "amount": 2,
+        "unit": "cup"
+      },
+      {
+        "name": "Egg",
+        "amount": 2,
+        "unit": "piece"
+      }
+    ],
+    "tag": "breakfast",
+    "type": "healthy",
+    "photo": "https://example.com/pancake.jpg",
+    "price": 4.50
+  }'
 ```
+
+**Response**
+
+```json
+{
+  "message": "OK"
+}
+```
+
+---
+
+### Scenario 2: Rate Recipe Easiness and Aggregate Community Feedback *(Post–Milestone 2)*
+
+**Scenario Description**
+A logged-in user rates how easy a recipe is to prepare; the system stores the rating and updates the recipe’s aggregated easiness score.
+
+**Endpoint**
+
+```
+POST /rate-easiness
+```
+
+**Request**
+
+```bash
+curl -X POST "https://heath.engineer/api/recipe/rate-easiness" \
+  -H "Authorization: Bearer <token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "recipeId": 42,
+    "easinessRate": 4
+  }'
+```
+
+**Response**
+
+```json
+{
+  "message": "OK"
+}
+```
+
+---
+
+### Scenario 3: Retrieve Combined Healthiness and Easiness Scores *(Post–Milestone 2)*
+
+**Scenario Description**
+A client application calculates a recipe’s overall quality by combining its computed healthiness score with the community-averaged easiness rating.
+
+**Step 1 – Get Healthiness Score**
+**Endpoint**
+
+```
+GET /healthiness-score
+```
+
+**Request**
+
+```bash
+curl -X GET "https://heath.engineer/api/recipe/healthiness-score?recipeId=42"
+```
+
+**Response**
+
+```json
+82.0
+```
+
+**Step 2 – Get Average Easiness Rate**
+**Endpoint**
+
+```
+POST /average-easiness-rate
+```
+
+**Request**
+
+```bash
+curl -X POST "https://heath.engineer/api/recipe/average-easiness-rate" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "recipeId": 42
+  }'
+```
+
+**Response**
+
+```json
+{
+  "averageEasinessRate": 4.3
+}
+```
+
+**Combined Client-Side Result**
 
 ```json
 {
@@ -156,27 +313,22 @@ curl -X GET "https://api.example.com/api/recipes/42/scores" \
 
 ---
 
-#### Scenario 2: Rate Recipe Easiness
-- **Endpoint:** `POST /api/recipes/{id}/rate-easiness`
+## Additional Supported Endpoints
 
-```bash
-curl -X POST "https://api.example.com/api/recipes/42/rate-easiness" \
-  -H "Authorization: Bearer <token>" \
-  -H "Content-Type: application/json" \
-  -d '{ "rating": 4 }'
+### Get Easiness Rate by Logged-in User
+
+```
+GET /get-easiness-rate-by-user?recipeId={id}
 ```
 
----
+### Get Recipe Details
 
-#### Scenario 3: Create Recipe with Measurement Units
-
-```json
-{
-  "ingredient": "Flour",
-  "amount": 2,
-  "unit": "cup"
-}
 ```
+GET /get?recipeId={id}
+```
+
+These endpoints are fully documented in the Swagger UI and conform to the Final SRS.
+
 
 ---
 
