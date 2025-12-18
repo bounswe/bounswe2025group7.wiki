@@ -401,6 +401,39 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 **Pull Requests**
 - PR #597 – Measurement unit support
 
+## Burak Korkmaz (Backend)
+
+### 1. Responsibilities
+Backend team lead. Responsible for the deployment of the project for both web and backend environments. Managed API documentation and ensured the delivery of consistent, scalable backend services.
+
+### 2. Main Contributions
+* **Measurement Unit System (Backend):** Implemented the backend infrastructure to support dynamic ingredient measurement units (Tablespoon, Teaspoon, Cup) alongside standard metric units (g, ml). This involved updating the database schema with new ENUMs and defining conversion weights to ensure accurate nutritional calculations during recipe creation (PR #591).
+* **Release Management & Integration:** As the Backend Lead, I orchestrated the critical MVP integration merges. I was responsible for reviewing and merging over 100+ commits (via PRs #594, #599, #606) from the `dev` branch into `main`, serving as the gatekeeper to ensure that features like Mobile Translation and Calorie Tracking were integrated without breaking the production build.
+* **Calorie Tracking & Recipe Endpoints:** Developed specific backend services, including the functionality to **update calorie tracking logs** and the endpoint to **fetch all recipes** for the global user feed, directly supporting the community features of the MVP.
+* **Scoring System Design:** Led the technical analysis and database design for the "Healthiness" and "Easiness" scoring algorithms, determining how user ratings would be stored and aggregated in PostgreSQL (Issue #575).
+
+### 3. Significant Issues
+**1. Code-Related**
+* **[Issue #567](https://github.com/bounswe/bounswe2025group7/issues/567) - Ingredient Measurement Implementation:** Solved the backend requirement to support non-metric units (cups, spoons) by implementing new ENUMs and validation logic, which was critical for user-friendly recipe creation.
+* **[Issue #577](https://github.com/bounswe/bounswe2025group7/issues/577) - Ingredient Scaling Logic:** Resolved the implementation details for scaling ingredients (e.g., converting "1 cup" to specific gram values) to ensure data consistency across the platform.
+* **[Issue #575](https://github.com/bounswe/bounswe2025group7/issues/575) - Scoring Logic Design:** Designed the backend logic and database schema for storing and averaging user ratings for recipe "Easiness" and "Healthiness" scores.
+
+**2. Non-Code-Related**
+* **[Issue #586](https://github.com/bounswe/bounswe2025group7/issues/586) - API Documentation:** Managed the Swagger/OpenAPI documentation updates to ensure the mobile team had an accurate reference for the new endpoints.
+* **[Issue #589](https://github.com/bounswe/bounswe2025group7/issues/589) - MVP Deployment:** Handled the server configuration and deployment pipelines to ensure the MVP was live and accessible for the final customer presentation.
+
+### 4. Pull Requests
+* https://github.com/bounswe/bounswe2025group7/pull/591
+* https://github.com/bounswe/bounswe2025group7/pull/594
+* https://github.com/bounswe/bounswe2025group7/pull/599
+* https://github.com/bounswe/bounswe2025group7/pull/606
+
+**Conflict Resolution:**
+I reviewed conflicting files one by one during the large merge operations (PRs #594, #606). I evaluated the changes to decide which version was the latest and best corresponded to our MVP needs, merging them manually to ensure no functionality was overwritten or lost.
+
+### 5. Additional Information
+As the Backend Team Lead, I orchestrated synchronous "War Room" sessions between the frontend and backend teams to fast-track the resolution of integration bugs. I also maintained the CI/CD pipeline, ensuring that the massive influx of commits in the final week was correctly built and deployed to production.
+
 ---
 
 ## 6. Final Software Release & Setup
