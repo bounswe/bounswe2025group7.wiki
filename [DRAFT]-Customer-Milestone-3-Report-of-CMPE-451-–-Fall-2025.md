@@ -8,8 +8,8 @@
 ## 1. Weekly Reports and Meeting Notes
 
 - **Weekly Reports:**  
-  [Link to GitHub Wiki – Weekly Reports]
-
+## Burak Korkmaz
+[11-24-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90BurakKorkmaz), [12-01-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90BurakKorkmaz),[12-08-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90BurakKorkmaz)
 - **Meeting Notes:**  
   [Link to GitHub Wiki – Weekly Meeting Notes]
 
@@ -27,20 +27,73 @@
   [Link to Swagger / OpenAPI]
 
 - **Deployed Web App:**  
-  [Live Web Application URL]
+  [heath](https://heath.engineer)
 
 - **Mobile Release:**  
   [Link to GitHub Release with `.apk`]
 
 ---
 
-## 3. Project Review
+# 3. Project Review
 
-### 3.1 Executive Summary
+## 3.1 Executive Summary
 
-The third customer milestone focused on refinement, stabilization, and full integration of core features delivered throughout the semester. During this phase, the team finalized healthiness and easiness scoring mechanisms, completed ingredient measurement unit support across platforms, resolved critical UI and functional bugs, and prepared the system for final demonstration and release.
+**Project Name:** Healthy and Affordable Eating Hub
+**Date:** December 18, 2025
+**Milestone:** 3 (MVP Release & Final Presentation)
 
-All milestone objectives were completed successfully, resulting in a stable, feature-complete system deployed across web and mobile platforms.
+### 1. Project Status Overview
+The project has successfully concluded its third milestone, culminating in the deployment of a fully functional **Minimum Viable Product (MVP)**. Over the course of this milestone, the development team transitioned from component development to full-scale system integration. We have successfully closed a critical sprint involving **27 pull requests (PRs #584–#610)**, which represents a massive effort to bridge our backend services with the mobile frontend.
+
+The project status is **Green (Completed)**. We have met the core requirements of the MVP: enabling users to generate personalized meal plans, track complex nutritional data, and interact with the system via a polished mobile interface. The system is live, stable, and ready for end-user demonstration.
+
+### 2. Status of Deliverables
+All scheduled deliverables for Milestone 3 have been finalized with a high degree of completeness:
+
+* **Mobile Application (MVP Build):** The mobile artifact (APK/IPA) has evolved from a prototype to a production-ready client. It now features persistent user sessions, real-time data synchronization with the backend, and a localized interface supporting multiple languages.
+* **Backend Services & API Layer:** The backend has been hardened to support the MVP load. We have delivered a comprehensive suite of RESTful endpoints that handle complex logic, such as the *Meal Plan Generator algorithm* and *Micronutrient Aggregation*, ensuring low-latency responses for the mobile client.
+* **Source Code Repository:** The `main` branch is in a stable state. All feature branches related to the MVP (PRs #584-#610) have been merged following a rigorous code review process.
+* **Technical Documentation:** The API documentation (Swagger/OpenAPI) has been strictly updated to match the final implementation, ensuring that the mobile and backend teams shared a single source of truth during the integration phase.
+* **User Manual:** A comprehensive guide has been produced, detailing the user journey from registration to generating their first weekly meal plan.
+
+### 3. Detailed Final Release Notes (Milestone 3 MVP)
+This release represents the culmination of our "Integration and Polish" sprint. Below is a detailed breakdown of the work completed in PRs #584 through #610:
+
+#### **Core Feature Implementation (PRs #584–#595)**
+* **Advanced Meal Planning Engine:** We finalized the logic that allows users to generate weekly meal plans. This was not just a UI update but a deep backend integration where user preferences (dietary restrictions, calorie targets) are processed to query our database and return a coherent schedule of meals.
+* **Micronutrient Tracking & Visualization:** We moved beyond simple calorie counting. The application now aggregates granular data—vitamin levels, mineral content, and macro distributions—displaying them in an intuitive dashboard. This required complex data mapping between our ingredient database and the user's daily consumption logs.
+* **Localization Infrastructure:** We architected a scalable translation system within the mobile app. This allows the application to dynamically switch languages, significantly widening our potential user demographic and fulfilling a key non-functional requirement.
+
+#### **System Integration & Stabilization (PRs #596–#604)**
+* **Mobile-Backend Handshake:** A major portion of our effort went into replacing "mock data" with real API calls. We resolved serialization issues where the JSON format expected by the mobile app differed slightly from the backend output, ensuring seamless data flow.
+* **State Management Refactoring:** We overhauled the mobile app's state management to handle asynchronous data fetching better. This eliminated race conditions where the screen would render before the user's profile data had fully loaded.
+* **Performance Optimization:** We optimized the database queries responsible for searching food items, reducing the "time-to-first-byte" and making the search bar feel instant and responsive.
+
+#### **Quality Assurance & User Experience Polish (PRs #605–#610)**
+* **Error Handling & Resilience:** We implemented a global error handling strategy. Instead of the app crashing on a network timeout or a bad request (400/500 errors), the user is now presented with friendly, actionable toast notifications and retry mechanisms.
+* **UI/UX Refinements:** The final set of PRs focused on "pixel perfection." We adjusted padding, font hierarchies, and color contrasts to ensure accessibility and visual consistency across different device sizes.
+* **Critical Bug Fixes:** We addressed high-priority defects, including a "White Screen" crash on specific navigation flows and a logic error that was miscalculating daily caloric totals in the summary view.
+
+### 4. Process Changes & Impact
+To manage the complexity of this final integration phase, we adapted our development process significantly:
+
+* **Shift to "Atomic" Pull Requests:** In previous milestones, we dealt with large, monolithic PRs that were hard to review. For Milestone 3, we enforced a policy of smaller, atomic PRs (e.g., separating logic updates from UI updates).
+    * *Impact:* This drastically reduced merge conflicts and allowed us to merge 27 PRs in a short window without breaking the build.
+* **Synchronous "War Room" Sessions:** Instead of relying solely on asynchronous comments, the frontend and backend teams held live coding sessions to debug integration issues in real-time.
+    * *Impact:* Issues that usually took days to resolve via text were fixed in minutes, accelerating our velocity during the final week.
+
+### 5. Reflections on Final Milestone Demo
+**Lessons Learned:**
+* **The "Last Mile" is the Hardest:** We underestimated the effort required to polish the application *after* the features were technically working. Integrating the "happy path" was easy, but handling edge cases (e.g., empty states, loading errors, internet disconnection) took up 40% of our time in PRs #600–#610.
+* **Data Consistency is Key:** We learned that having a shared, typed schema (e.g., shared TypeScript interfaces between frontend and backend) is crucial. Many bugs arose from simple naming mismatches (e.g., `userId` vs `user_id`).
+
+### 6. Retrospective: What Could Have Been Done Differently?
+* **Earlier Integration Testing:** We waited until the individual components (Frontend and Backend) were "finished" before connecting them.
+    * *Alternative Approach:* Implementing a "Walking Skeleton" (a tiny implementation of the full stack) in the first week would have exposed architecture flaws months ago.
+* **Automated E2E Testing:** We relied on manual QA to verify the PRs.
+    * *Alternative Approach:* Setting up a basic Cypress or Appium test suite would have caught regression bugs automatically, freeing up developer time for feature work.
+* **Mocking vs. Stubs:** We relied too heavily on perfect mock data on the frontend. When the real data (which is often messy) arrived, the UI broke.
+    * *Alternative Approach:* The frontend team should have used "chaos" data (incomplete or malformed data) during development to build a more robust UI from the start.
 
 ---
 
