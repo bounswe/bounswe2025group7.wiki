@@ -188,10 +188,6 @@ The system performed reliably with no blocking issues.
 
 ---
 
-### 4.3 API Endpoints
-
-**API Documentation:**  
-
 # 4.3 API Endpoints
 
 ## API Documentation
