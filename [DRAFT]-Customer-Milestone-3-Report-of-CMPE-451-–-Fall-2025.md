@@ -484,15 +484,22 @@ As the Backend Team Lead, I orchestrated synchronous "War Room" sessions between
 Mobile team. Implemented enhanced measurement units, metric system and UI polish.
 
 ### 2. Main Contribution
-Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the ,
+Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the: 
 - Implementation of enhanced measurement units such as teaspoon, tablespoon, cup, etc., in addition to the grams measurement unit that we already had in our app. The goal was to give the user more options for a measurement system for ease, as converting everything to grams might be a tedious approach for the users.
 - Implementation of an option that converts the metric units in our app to imperial units to support a broader range of users. 
 - Implementation of UI polishes to the design of the mobile application (such as better-looking recipe cards). 
 - I also cooked the banana muffins.
 
 ### 3. Significant Issues
-- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571](https://github.com/bounswe/bounswe2025group7/issues/571) 
+- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571](https://github.com/bounswe/bounswe2025group7/issues/571)
+  - Updated the API calls to match with the updated backend for the new implemented units
+  - Updated the create recipe pages to add the option of newly implemented recipes
+  - Updated the translation system so that the newly implemented units will also be translated
+  - Updated the design of the recipe cards, UI polishes + integration of new units.
 - Implemented the option to display the units as the US imperial system (metric -> imperial conversion) -> [Issue No:563](https://github.com/bounswe/bounswe2025group7/issues/563)
+  - Added an option of imperial unit conversion on the profile pages
+  - Updated the recipe creation page to display the newly implemented imperial units
+  - Updated the recipe card UI to display the newly implemented imperial units
 - Cooking the banana muffins :) -> [Issue No:579](https://github.com/bounswe/bounswe2025group7/issues/579)
 
 ### 3. Significant Pull Requests
