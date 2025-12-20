@@ -35,7 +35,7 @@
   [heath](https://heath.engineer)
 
 - **Mobile Release:**  
-  [v1.0.0-official](https://github.com/bounswe/bounswe2025group7/releases/tag/v1.0.0-official)
+  [v1.0.0-official](https://drive.google.com/file/d/19z3cS_cQX-EbXcsDVQawuTJZKHhu1giw/view?usp=sharing)
 
 ---
 
