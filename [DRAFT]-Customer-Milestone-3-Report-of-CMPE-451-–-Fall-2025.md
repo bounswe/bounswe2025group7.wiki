@@ -620,7 +620,7 @@ data:
 ## 6. Final Software Release & Setup
 
 - **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
-- **Live Deployment:** [URL]
-- **README:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [GitHub Release Asset Link]
+- **Live Deployment:** [heath](https://heath.engineer/)
+- **README:** [README.md](https://github.com/bounswe/bounswe2025group7/blob/main/README.md)
+- **Docker Setup:** [local](https://github.com/bounswe/bounswe2025group7/blob/main/docker-compose-local.yaml), [compose](https://github.com/bounswe/bounswe2025group7/blob/main/docker-compose.yaml)
+- **Mobile APK:** [v1.0.0-official](https://github.com/bounswe/bounswe2025group7/releases/tag/v1.0.0-official)
