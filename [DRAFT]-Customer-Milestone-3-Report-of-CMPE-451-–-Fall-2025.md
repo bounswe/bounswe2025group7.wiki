@@ -502,7 +502,7 @@ Just as with the other two milestones, I focused on the mobile application durin
   - Updated the recipe card UI to display the newly implemented imperial units
 - Cooking the banana muffins :) -> [Issue No:579](https://github.com/bounswe/bounswe2025group7/issues/579)
 
-### 3. Significant Pull Requests
+### 4. Significant Pull Requests
 - [Measurement Units & Recipe Detail Polish #595](https://github.com/bounswe/bounswe2025group7/pull/595)
 - [Measurement Preferences & Ingredient Styling #607](https://github.com/bounswe/bounswe2025group7/pull/607)
 
