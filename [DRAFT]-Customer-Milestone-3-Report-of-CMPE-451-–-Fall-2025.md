@@ -430,6 +430,191 @@ I reviewed conflicting files one by one during the large merge operations (PRs #
 ### 5. Additional Information
 As the Backend Team Lead, I orchestrated synchronous "War Room" sessions between the frontend and backend teams to fast-track the resolution of integration bugs. I also maintained the CI/CD pipeline, ensuring that the massive influx of commits in the final week was correctly built and deployed to production.
 
+```list type="pr"
+data:
+- url: "https://github.com/bounswe/bounswe2025group7/pull/433"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "Login auth pages"
+  number: 433
+  created_at: "2025-10-18T00:00:00Z"
+  closed_at: "2025-10-18T00:00:00Z"
+  merged_at: ""
+  labels:
+  - "f-mobile"
+  author: "poyrazogluyigit"
+  comments: 1
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/434"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "Login auth pages"
+  number: 434
+  created_at: "2025-10-18T00:00:00Z"
+  closed_at: "2025-10-18T00:00:00Z"
+  merged_at: "2025-10-18T12:48:28Z"
+  labels:
+  - "f-mobile"
+  author: "poyrazogluyigit"
+  comments: 0
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/441"
+  repository: "bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "Added logo to the pages"
+  number: 441
+  created_at: "2025-10-18T00:00:00Z"
+  closed_at: "2025-10-18T00:00:00Z"
+  merged_at: "2025-10-18T13:32:11Z"
+  labels:
+  - "f-mobile"
+  author: "poyrazogluyigit"
+  comments: 1
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/498"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "recipe creation unit test"
+  number: 498
+  created_at: "2025-11-??T00:00:00Z"
+  closed_at: ""
+  merged_at: ""
+  labels: []
+  author: "poyrazogluyigit"
+  comments: 0
+  assignees_avatar_urls: []
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/500"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "micronutrients added to recipe detail"
+  number: 500
+  created_at: "2025-11-21T00:00:00Z"
+  closed_at: "2025-11-21T00:00:00Z"
+  merged_at: "2025-11-21T14:00:41Z"
+  labels:
+  - "frontend"
+  - "f-web"
+  author: "poyrazogluyigit"
+  comments: 1
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/545"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "Micronutrients added back to dev"
+  number: 545
+  created_at: "2025-11-23T00:00:00Z"
+  closed_at: "2025-11-23T00:00:00Z"
+  merged_at: "2025-11-23T20:13:38Z"
+  labels:
+  - "frontend"
+  author: "poyrazogluyigit"
+  comments: 1
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/593"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "label fix"
+  number: 593
+  created_at: "2025-12-10T00:00:00Z"
+  closed_at: "2025-12-10T00:00:00Z"
+  merged_at: "2025-12-10T08:08:30Z"
+  labels: []
+  author: "poyrazogluyigit"
+  comments: 1
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/608"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "Layout reworks in frontend"
+  number: 608
+  created_at: "2025-12-15T00:00:00Z"
+  closed_at: "2025-12-15T00:00:00Z"
+  merged_at: "2025-12-15T07:26:13Z"
+  labels:
+  - "frontend"
+  - "f-web"
+  author: "poyrazogluyigit"
+  comments: 0
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+
+- url: "https://github.com/bounswe/bounswe2025group7/pull/609"
+  repository: "bounswe/bounswe2025group7"
+  state: "closed"
+  draft: false
+  title: "recipe page fix"
+  number: 609
+  created_at: "2025-12-15T00:00:00Z"
+  closed_at: "2025-12-15T00:00:00Z"
+  merged_at: "2025-12-15T15:47:14Z"
+  labels:
+  - "bug"
+  - "frontend"
+  author: "poyrazogluyigit"
+  comments: 0
+  assignees_avatar_urls:
+  - "https://avatars.githubusercontent.com/u/75302945?v=4"
+```
+
+## Yiğit Kağan Poyrazoğlu (Frontend Web)
+
+### 1. Responsibilities
+- Frontend UI/UX refinements for the web client.
+- Implementing and fixing recipe-related pages (recipe detail, saved/my recipes).
+- Localization and frontend integration for calorie-tracking features.
+- Dark-mode and layout polish across web screens.
+
+### 2. Main Contributions (25 Nov — 16 Dec 2025)
+- PR [#593](https://github.com/bounswe/bounswe2025group7/pull/593) — label fix (merged 2025-12-10)
+  - Resolved duplicate label rendering on "My Recipes" / "Saved Recipes" lists; ensured labels appear once and align correctly with list items.
+- PR [#608](https://github.com/bounswe/bounswe2025group7/pull/608) — Layout reworks in frontend (merged 2025-12-15)
+  - Large layout refactor and visual polish across the web frontend:
+    - Reworked page layouts, spacing, and component hierarchy for consistent appearance.
+    - Introduced dark mode support and fixed multiple label/UI inconsistencies.
+    - Integrated frontend pieces of the calorie-tracking UI and localization updates (coordinated with mobile/frontend colleagues).
+    - Updated translations, date formatting, and some UX flows (screenshots included in the PR).
+- PR [#609](https://github.com/bounswe/bounswe2025group7/pull/609) — recipe page fix (merged 2025-12-15)
+  - Fixed a missing action button on the recipe page so users can perform expected operations (e.g., save/share).
+  - Commit message: "recipe page fix (#609)".
+
+### 3. Significant Issues
+- Issue [#592](https://github.com/bounswe/bounswe2025group7/issues/592) [Frontend Web] Label bug in my recipes and saved recipes pages (closed)
+    - Reported the duplicate-label bug; implemented the fix in PR #593.
+- Issue [#569](https://github.com/bounswe/bounswe2025group7/issues/569) [Frontend Web] Fix button tags on the home page (closed)
+    - Tracked missing/incorrect button tags that caused broken interactions; fix included in PR #609.
+- Issue [#576](https://github.com/bounswe/bounswe2025group7/issues/576) [Frontend Web] Home page UI design (closed)
+    - Drove the home page layout and visual update work that was merged in PR #608.
+- Issue [#566](https://github.com/bounswe/bounswe2025group7/issues/566) [Frontend Web] Update navbar design (closed)
+    - Navbar layout and spacing updates included in the layout rework (PR #608).
+### 4. Conflict Resolution
+- When earlier merges removed micronutrient UI changes, I recommitted and re-applied the micronutrients work (see PR #545) so the final layout/feature set remained intact in the dev/main baseline.
+- During the large layout refactor (PR #608) I coordinated closely with other frontend authors to avoid overwriting recent translation and calorie-tracking additions; merged changes carefully and validated flows after merge.
+
+### 5. Additional Information
+- PR #608 is a consolidated/frontend polishing merge that also contains co-authored commits for translation/localization and calorie-tracking UI integration; I was the PR author for the layout rework and the primary implementer of the visual/dark-mode changes.
+- I contributed screenshots and notes in PR descriptions to ease QA and review.
+
 ---
 
 ## 6. Final Software Release & Setup
