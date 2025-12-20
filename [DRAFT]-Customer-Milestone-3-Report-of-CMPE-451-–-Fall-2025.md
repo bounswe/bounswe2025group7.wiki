@@ -389,23 +389,6 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 ---
 
 ## 5. Individual Contributions
-## Yiğit Memceroktay (Mobile Application)
-
-### 1. Responsibilities
-Mobile team. Implemented enhanced measurement units, metric system and UI polish.
-
-### 2. Main Contribution
-Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the implementation of enhanced measurement units such as teaspoon, tablespoon, cup, etc., in addition to the grams measurement unit that we already had in our app. The goal was to give the user more options for a measurement system for ease, as converting everything to grams might be a tedious approach for the users. In addition to this, I also implemented an option that converts the metric units in our app to imperial units to support a broader range of users. Lastly, I also implemented some changes to the design of the mobile application (such as better-looking recipe cards). I also cooked the banana muffins.
-
-### 3. Significant Issues
-- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571]
-(https://github.com/bounswe/bounswe2025group7/issues/571) 
-- Implemented the option to display the units as the US imperial system (metric -> imperial conversion) -> [Issue No:563](https://github.com/bounswe/bounswe2025group7/issues/563)
-- Cooking the banana muffins :) -> [Issue No:579](https://github.com/bounswe/bounswe2025group7/issues/579)
-
-### 3. Significant Pull Requests
-- [Measurement Units & Recipe Detail Polish #595](https://github.com/bounswe/bounswe2025group7/pull/595)
-- [Measurement Preferences & Ingredient Styling #607](https://github.com/bounswe/bounswe2025group7/pull/607)
 
 ## Duran Kaan Altın (Frontend Web)
 
@@ -495,7 +478,23 @@ As the Backend Team Lead, I orchestrated synchronous "War Room" sessions between
 * I prepared the necessary data and recipes for the **Milestone 3 Demo** to ensure all features were ready for the presentation.
 
 
+## Yiğit Memceroktay (Mobile Application)
 
+### 1. Responsibilities
+Mobile team. Implemented enhanced measurement units, metric system and UI polish.
+
+### 2. Main Contribution
+Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the implementation of enhanced measurement units such as teaspoon, tablespoon, cup, etc., in addition to the grams measurement unit that we already had in our app. The goal was to give the user more options for a measurement system for ease, as converting everything to grams might be a tedious approach for the users. In addition to this, I also implemented an option that converts the metric units in our app to imperial units to support a broader range of users. Lastly, I also implemented some changes to the design of the mobile application (such as better-looking recipe cards). I also cooked the banana muffins.
+
+### 3. Significant Issues
+- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571]
+(https://github.com/bounswe/bounswe2025group7/issues/571) 
+- Implemented the option to display the units as the US imperial system (metric -> imperial conversion) -> [Issue No:563](https://github.com/bounswe/bounswe2025group7/issues/563)
+- Cooking the banana muffins :) -> [Issue No:579](https://github.com/bounswe/bounswe2025group7/issues/579)
+
+### 3. Significant Pull Requests
+- [Measurement Units & Recipe Detail Polish #595](https://github.com/bounswe/bounswe2025group7/pull/595)
+- [Measurement Preferences & Ingredient Styling #607](https://github.com/bounswe/bounswe2025group7/pull/607)
 
 
 ## Yiğit Kağan Poyrazoğlu (Frontend Web)
