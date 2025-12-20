@@ -20,6 +20,9 @@
 * Yiğit Memceroktay
 [11-24-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90YigitMemceroktay), [12-01-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90Yi%C4%9FitMemceroktay),[12-08-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90Yi%C4%9FitMemceroktay)
 
+* Hasan Arda Güneş
+[11‐24‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐HasanArdaGüneş), [12‐01‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐HasanArdaGüneş), [12‐08‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐08‐HasanArdaGüneş)
+
 ---
 
 ## 2. Project Documentation
@@ -401,6 +404,34 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 
 **Pull Requests**
 - PR [#597](https://github.com/bounswe/bounswe2025group7/pull/597) – Measurement unit support
+
+## Hasan Arda Güneş (Backend)
+
+### 1. Responsibilities
+Responsible for backend development and implementation of key features for Final Milestone. Implemented scoring systems in backend. Collabrated with team members on milestone planning and demo preparation.
+
+### 2. Main Contributions
+* **Healthiness Score System (Backend):** Implemented backend services to calculate healthiness score of the recipes. The healthiness score was determined by sending the nutrition data of the recipes to an external API and taking the calculated score.
+
+* **Easiness Score System (Backend):** Implemented backend services to calculate easiness score of the recipes. Easiness score is calculated by taking the average of user given scores (out of 5 stars). Created table (user-recipe-score) and repository to take the average score.
+
+### 3. Significant Issues
+**1. Code-Related**
+* [Issue #570](https://github.com/bounswe/bounswe2025group7/issues/570): Implemented easiness score system with user ratings, repository for average calculation, and controller integration
+* [Issue #574](https://github.com/bounswe/bounswe2025group7/issues/574): Implemented healthiness score calculation based on nutrition data with automatic scoring in response body
+* [Issue #575](https://github.com/bounswe/bounswe2025group7/issues/575): Designed the backend logic for averaging user rated easiness score and automatically calculated healthiness score.
+
+**2. Non-Code-Related**
+* [Issue #580](https://github.com/bounswe/bounswe2025group7/issues/580): Prepared demo script and presentation for easiness and healthiness score features
+
+### 4. Pull Requests
+* [PR #605](https://github.com/bounswe/bounswe2025group7/pull/605): Healthiness score implementation - Added automatic calculation (when the recipe is created) logic.
+* [PR #584](https://github.com/bounswe/bounswe2025group7/pull/584): Easiness rate feature - Added repository and service to take the average of user rated easiness score.
+
+### 5. Additional Information
+* Actively collaborated with Burak Korkmaz on multiple backend features including discussion and implementation of ingredients scale, healthiness/easiness scoring systems, and finalization of backend for Final Milestone.
+* Reviewed the other backend PRs to test for any errors and merged them.
+
 
 ## Burak Korkmaz (Backend)
 
