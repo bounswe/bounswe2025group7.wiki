@@ -14,6 +14,9 @@
 * Duran Kaan Altın 
 [11-24-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/Editing-11%E2%80%9024%E2%80%90DuranKaanAltin),[12-01-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90DuranKaanAltin),[12-08-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90DuranKaanAltin)
 
+* Kerem Haktan Kurt
+[11-24-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90KeremHaktanKurt), [12-01-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90KeremHaktanKurt),[12-08-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90KeremHaktanKurt)
+
 
 ---
 
@@ -576,6 +579,52 @@ data:
   assignees_avatar_urls:
   - "https://avatars.githubusercontent.com/u/75302945?v=4"
 ```
+
+## Kerem Haktan Kurt (Mobile)
+
+### 1. Responsibilities
+* **Calorie Tracking:** Built the mobile screens for tracking calories and viewing nutrition charts.
+* **New Features:** Added healthiness and easiness scores to the recipe pages.
+* **Forms & Data:** Improved search filters and added date validation to make sure user data is correct.
+* **UI Improvements:** Redesigned the main feed page and fixed bugs in the user profile flow.
+
+### 2. Main Contributions (25 Nov — 16 Dec 2025)
+
+* **PR #525 — Calorie tracking and charts (merged 2025-11-28)**
+    Created the main calorie tracking UI. This includes the tracking tab and charts that show nutritional data to the user.
+* **PR #603 — Score implementations (merged 2025-12-12)**
+    Added "Healthiness" and "Easiness" scores to the mobile app so users can see how healthy or simple a recipe is.
+* **PR #604 — Chart fixes and UI updates (merged 2025-12-13)**
+    Fixed a bug in the calorie charts and made small design changes to improve the look of the dashboard.
+* **PR #610 — Profile bug fix (merged 2025-12-15)**
+    Fixed an issue where the profile form would pop up unexpectedly when the app first opened.
+* **Milestone 3 Demo Preparation (Lab-9)**
+    Added specific recipes and setup the data needed to make sure the app worked perfectly for the Milestone 3 demo.
+
+### 3. Significant Issues
+
+* **Issue #501 [Mobile] Calorie Screen (closed)**
+    Designed the calorie management screen and set up the navigation tabs.
+* **Issue #535 [Mobile] Recipe Search (closed)**
+    Added search logic so users can easily find and filter items when creating a new recipe.
+* **Issue #560 & #562 [Mobile] Recipe Scores (closed)**
+    Worked on the logic and UI for showing how healthy and easy each recipe is.
+* **Issue [Mobile] Feed Page Update (in progress)**
+    Working on a new layout for the home feed to make it easier to use.
+
+### 4. Conflict Resolution
+
+* While redesigning the **Feed Page**, I worked closely with other mobile team members to make sure my layout changes did not break their recent updates.
+* When working on the **Calorie Charts (PR #525)**, I coordinated with the backend team to ensure the data from the server matched the visual charts correctly.
+
+### 5. Additional Information
+
+* I focused on **Date Validation** in all forms to prevent errors when users log their meals.
+* I prepared the necessary data and recipes for the **Milestone 3 Demo** to ensure all features were ready for the presentation.
+
+
+
+
 
 ## Yiğit Kağan Poyrazoğlu (Frontend Web)
 
