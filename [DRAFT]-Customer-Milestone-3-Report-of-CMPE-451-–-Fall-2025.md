@@ -14,8 +14,6 @@
 * Duran Kaan Altın 
 [11-24-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/Editing-11%E2%80%9024%E2%80%90DuranKaanAltin),[12-01-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90DuranKaanAltin),[12-08-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90DuranKaanAltin)
 
-- **Meeting Notes:**  
-  [Link to GitHub Wiki – Weekly Meeting Notes]
 
 ---
 
