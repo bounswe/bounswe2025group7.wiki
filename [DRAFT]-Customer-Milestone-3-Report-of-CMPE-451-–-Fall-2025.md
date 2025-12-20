@@ -399,7 +399,7 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 - End-to-end support for new measurement units
 
 **Pull Requests**
-- PR #597 – Measurement unit support
+- PR [#597](https://github.com/bounswe/bounswe2025group7/pull/597) – Measurement unit support
 
 ## Burak Korkmaz (Backend)
 
