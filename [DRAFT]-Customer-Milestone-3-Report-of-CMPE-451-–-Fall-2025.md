@@ -388,7 +388,6 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 
 ## 5. Individual Contributions
 ## Yiğit Memceroktay (Mobile Application)
-## Yiğit Memceroktay (Mobile Application)
 
 ### 1. Responsibilities
 Mobile team. Implemented enhanced measurement units, metric system and UI polish.
