@@ -487,8 +487,7 @@ Mobile team. Implemented enhanced measurement units, metric system and UI polish
 Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the implementation of enhanced measurement units such as teaspoon, tablespoon, cup, etc., in addition to the grams measurement unit that we already had in our app. The goal was to give the user more options for a measurement system for ease, as converting everything to grams might be a tedious approach for the users. In addition to this, I also implemented an option that converts the metric units in our app to imperial units to support a broader range of users. Lastly, I also implemented some changes to the design of the mobile application (such as better-looking recipe cards). I also cooked the banana muffins.
 
 ### 3. Significant Issues
-- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571]
-(https://github.com/bounswe/bounswe2025group7/issues/571) 
+- Implemented more options for measurement units such as teaspoon, tablespoon, cup etc. -> [Issue No:571](https://github.com/bounswe/bounswe2025group7/issues/571) 
 - Implemented the option to display the units as the US imperial system (metric -> imperial conversion) -> [Issue No:563](https://github.com/bounswe/bounswe2025group7/issues/563)
 - Cooking the banana muffins :) -> [Issue No:579](https://github.com/bounswe/bounswe2025group7/issues/579)
 
