@@ -676,4 +676,4 @@ data:
 - **Live Deployment:** [heath](https://heath.engineer/)
 - **README:** [README.md](https://github.com/bounswe/bounswe2025group7/blob/main/README.md)
 - **Docker Setup:** [local](https://github.com/bounswe/bounswe2025group7/blob/main/docker-compose-local.yaml), [compose](https://github.com/bounswe/bounswe2025group7/blob/main/docker-compose.yaml)
-- **Mobile APK:** [v1.0.0-official](https://github.com/bounswe/bounswe2025group7/releases/tag/v1.0.0-official)
+- **Mobile APK:** [v1.0.0-official](https://drive.google.com/file/d/19z3cS_cQX-EbXcsDVQawuTJZKHhu1giw/view?usp=sharing)
