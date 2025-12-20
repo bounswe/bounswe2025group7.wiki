@@ -387,8 +387,12 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 ---
 
 ## 5. Individual Contributions
+## Yiğit Memceroktay (Mobile Application)
 
-### Duran Kaan Altın (Frontend Web)
+### 1. Responsibilities
+Just as with the other two milestones, I focused on the mobile application during this milestone. I was mainly resposible for the implementation of enhanced measurement units such as teaspoon, tablespoon, cup, etc., in addition to the grams measurement unit that we already had in our app. The goal was to give the user more options for a measurement system for ease, as converting everything to grams might be a tedious approach for the users. In addition to this, I also implemented an option that converts the metric units in our app to the imperial units to support a broader range of users.
+
+## Duran Kaan Altın (Frontend Web)
 
 **Responsibilities**
 - Measurement units integration
