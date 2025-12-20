@@ -20,10 +20,8 @@
 ## 2. Project Documentation
 
 - **Final SRS:**  
-  [Link to updated SRS v1.0.0]
+  [SRS](https://github.com/bounswe/bounswe2025group7/wiki/SRS_Final)
 
-- **Final Design:**  
-  [Link to updated UML Diagrams]
 
 - **API Documentation:**  
   [API Documentation](https://heath.engineer/swagger-ui/index.html)
@@ -32,7 +30,7 @@
   [heath](https://heath.engineer)
 
 - **Mobile Release:**  
-  [Link to GitHub Release with `.apk`]
+  [v1.0.0-official](https://github.com/bounswe/bounswe2025group7/releases/tag/v1.0.0-official)
 
 ---
 
