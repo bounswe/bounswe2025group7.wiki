@@ -17,6 +17,8 @@
 * Kerem Haktan Kurt
 [11-24-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90KeremHaktanKurt), [12-01-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90KeremHaktanKurt),[12-08-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90KeremHaktanKurt)
 
+* Yiğit Memceroktay
+[11-24-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90YigitMemceroktay), [12-01-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90Yi%C4%9FitMemceroktay),[12-08-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90Yi%C4%9FitMemceroktay)
 
 ---
 
