@@ -8,11 +8,16 @@
 ## 1. Weekly Reports and Meeting Notes
 
 ## Weekly Reports:
-* Burak Korkmaz
-[11-24-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90BurakKorkmaz), [12-01-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90BurakKorkmaz),[12-08-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90BurakKorkmaz)
+
 
 * Duran Kaan Altın 
 [11-24-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/Editing-11%E2%80%9024%E2%80%90DuranKaanAltin),[12-01-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90DuranKaanAltin),[12-08-DuranKaanAltin](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90DuranKaanAltin)
+
+* Hasan Arda Güneş
+[11‐24‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐HasanArdaGüneş), [12‐01‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐HasanArdaGüneş), [12‐08‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐08‐HasanArdaGüneş)
+
+* Burak Korkmaz
+[11-24-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90BurakKorkmaz), [12-01-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90BurakKorkmaz),[12-08-BurakKorkmaz](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90BurakKorkmaz)
 
 * Kerem Haktan Kurt
 [11-24-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90KeremHaktanKurt), [12-01-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90KeremHaktanKurt),[12-08-KeremHaktanKurt](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90KeremHaktanKurt)
@@ -20,8 +25,8 @@
 * Yiğit Memceroktay
 [11-24-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/11%E2%80%9024%E2%80%90YigitMemceroktay), [12-01-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9001%E2%80%90Yi%C4%9FitMemceroktay),[12-08-YigitMemceroktay](https://github.com/bounswe/bounswe2025group7/wiki/12%E2%80%9008%E2%80%90Yi%C4%9FitMemceroktay)
 
-* Hasan Arda Güneş
-[11‐24‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐HasanArdaGüneş), [12‐01‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐HasanArdaGüneş), [12‐08‐HasanArdaGüneş](https://github.com/bounswe/bounswe2025group7/wiki/12‐08‐HasanArdaGüneş)
+* Erencem Özbey
+[11‐24‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐ErencemOzbey), [12‐01‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐ErencemOzbey), [12‐08‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/12‐08‐ErencemOzbey)
 
 ---
 
@@ -159,7 +164,7 @@ The system performed reliably with no blocking issues.
 | Team Member | Contributions (Summary) | Major PRs / Issues |
 |------------|-------------------------|-------------------|
 | Poyrazoğlu Yiğit Kağan | Frontend layout, recipe page fixes | PR #608, #609 |
-| Özbey Erencem | - | -|
+| Özbey Erencem | Mobile accessibility, UI fixes | PR #543 PR #550|
 | Memceroktay Yiğit | Mobile measurement units, UI polish | PR #607, #595 |
 | Kurt Kerem Haktan | Mobile scoring, analytics, hotfixes, coordination | PR #610, #604, #603 |
 | Korkmaz Burak | Backend integration, measurement units, dev merges | PR #591, #606, #596|
@@ -563,6 +568,56 @@ Just as with the other two milestones, I focused on the mobile application durin
 ### 4. Significant Pull Requests
 - [Measurement Units & Recipe Detail Polish #595](https://github.com/bounswe/bounswe2025group7/pull/595)
 - [Measurement Preferences & Ingredient Styling #607](https://github.com/bounswe/bounswe2025group7/pull/607)
+
+
+
+
+
+
+
+
+## Erencem Özbey (Mobile Development)
+
+### 1. Responsibilities
+- Mobile Development Accessibility Features
+- Mobile Development Profile Page
+- Presentation Design and User Engagement
+- User scenarios and Demo planning.
+- Report and Dev Merges
+
+
+### 2. Main Contributions (25 Nov - 28 Nov and 7 Dec - 15 Dec)
+
+-  PR [#543] Improved multilingual search experience (https://github.com/bounswe/bounswe2025group7/pull/543)  
+-  PR [#550] Calorie Tracking Page – Translation (https://github.com/bounswe/bounswe2025group7/pull/550)  
+
+
+### 3. Significant Issues
+- Issue: [#582](https://github.com/bounswe/bounswe2025group7/issues/582) User Engagement
+- Issue: [#585](https://github.com/bounswe/bounswe2025group7/issues/585) User Scenarios
+- Issue: [#587](https://github.com/bounswe/bounswe2025group7/issues/587) Translation - Accessibility Check
+- Issue: [#588](https://github.com/bounswe/bounswe2025group7/issues/588) Mock Data
+
+
+
+### 4. Conflict Resolution
+- I merged the calorie chart fix pull request (PR #578)
+
+
+
+### 5. Additional Information
+- I was at the AJCAI conference (Australia) for 10 days during this period. He shared our responsibilities between PRs accordingly.
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Yiğit Kağan Poyrazoğlu (Frontend Web)
