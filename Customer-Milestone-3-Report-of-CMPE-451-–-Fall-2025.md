@@ -520,6 +520,9 @@ Responsible for both backend and frontend development during the Final Milestone
 - **[Frontend Web] Display Healthiness Indicator on Recipes**  
   [Issue #572](https://github.com/bounswe/bounswe2025group7/issues/572)
 
+- **[Frontend Web] Implement Easiness Score Calculation for Recipes**  
+  [Issue #564](https://github.com/bounswe/bounswe2025group7/issues/564)
+
 - **[Frontend Web] Add User Rated Easiness Score**  
   [Issue #601](https://github.com/bounswe/bounswe2025group7/issues/601)
 
