@@ -30,7 +30,7 @@
 
 
 * Yiğit Kağan Poyrazoğlu
-[11‐24‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐YigitKaganPoyrazoglu), [12‐01‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐YigitKaganPoyrazoglu)
+[11‐24‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐YigitKaganPoyrazoglu), [12‐01‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐YigitKaganPoyrazoglu), [12-08-YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/12-08‐YigitKaganPoyrazoglu)
 ---
 
 ## 2. Project Documentation
