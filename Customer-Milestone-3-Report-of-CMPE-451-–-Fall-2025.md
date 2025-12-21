@@ -443,7 +443,6 @@ Our project adheres to the following industry standards to ensure scalability an
 - **API Design:** **RESTful Architecture** using standard HTTP verbs and status codes.
 - **Data Exchange:** **JSON** format for all request and response bodies.
 - **Security:** **HTTPS/TLS** encryption for all client-server communication.
-- **Authentication:** **OAuth 2.0** for secure third-party login via Google.
 - **Documentation:** **OpenAPI (Swagger) 3.0** for interactive API documentation.
 
 ### Deep Dive (New Implementations)
