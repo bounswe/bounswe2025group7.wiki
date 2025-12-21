@@ -28,6 +28,9 @@
 * Erencem Özbey
 [11‐24‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐ErencemOzbey), [12‐01‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐ErencemOzbey), [12‐08‐ErencemOzbey](https://github.com/bounswe/bounswe2025group7/wiki/12‐08‐ErencemOzbey)
 
+
+* Yiğit Kağan Poyrazoğlu
+[11‐24‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/11‐24‐YigitKaganPoyrazoglu), [12‐01‐YigitKaganPoyrazoglu](https://github.com/bounswe/bounswe2025group7/wiki/12‐01‐YigitKaganPoyrazoglu)
 ---
 
 ## 2. Project Documentation
