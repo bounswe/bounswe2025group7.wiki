@@ -175,7 +175,7 @@ The system performed reliably with no blocking issues.
 | Kurt Kerem Haktan | Mobile scoring, analytics, hotfixes, coordination | PR #610, #604, #603 |
 | Korkmaz Burak | As the Backend Team Lead, I was instrumental in the successful delivery and deployment of the Milestone 3 MVP, balancing high-level release management with core feature development. I served as the project’s technical gatekeeper, orchestrating the integration of over 100+ commits and manually resolving complex merge conflicts to maintain a stable production build. My technical contributions included implementing the dynamic measurement unit system, designing the PostgreSQL schema for recipe scoring algorithms, and developing essential endpoints for calorie tracking and global feeds. Beyond coding, I managed the project’s CI/CD pipelines, maintained the Swagger API documentation, and led cross-team "War Room" sessions to rapidly resolve integration bugs, ensuring the system remained scalable and ready for the final customer presentation. | PR #591, #606, #596|
 | Güneş Hasan Arda | Backend healthiness & easiness logic | PR #605, #584 |
-| Bozkurt Kerem | Web easiness score & voting system | PR #602, #598 |
+| Bozkurt Kerem | Web easiness score & Backend user voting system for easiness score & Web healthiness score | PR #602, #598 |
 | Altın Duran Kaan | Web measurement units (end-to-end), frontend integration | PR #597 |
 
 ---
