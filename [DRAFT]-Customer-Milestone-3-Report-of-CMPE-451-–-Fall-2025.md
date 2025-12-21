@@ -385,13 +385,29 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 - **Accessibility:** We utilized color-blind friendly palettes for nutritional charts and implemented high-contrast Dark Mode (PR #608) to improve readability. 
 - **Ethical Considerations:** Nutritional scores are explicitly labeled as "estimates" to prevent users from taking them as medical advice.
 
-### 4.5 Utilized Standards
-**Compliance Summary:** All communications use **HTTPS**, data exchange follows the **JSON** standard, and the API adheres to **REST** principles.
+## 4.5 Utilized Standards
 
-**Deep Dive (New Implementations):**
-- **Standard:** **ISO 8601** (Date/Time Representation).
-- **Evidence:** All calorie tracking logs and recipe timestamps utilize the `YYYY-MM-DDTHH:MM:SSZ` format.
-- **Reasoning:** Ensures consistency across the PostgreSQL database and the React Native mobile client during local time conversions.
+### Compliance Summary
+Our project adheres to the following industry standards to ensure scalability and security:
+- **API Design:** **RESTful Architecture** using standard HTTP verbs and status codes.
+- **Data Exchange:** **JSON** format for all request and response bodies.
+- **Security:** **HTTPS/TLS** encryption for all client-server communication.
+- **Authentication:** **OAuth 2.0** for secure third-party login via Google.
+- **Documentation:** **OpenAPI (Swagger) 3.0** for interactive API documentation.
+
+### Deep Dive (New Implementations)
+
+#### Standard 1: ISO 8601 (Date and Time)
+- **Evidence:** All calorie tracking logs and recipe timestamps utilize the `YYYY-MM-DDTHH:MM:SSZ` format (e.g., in the `/api/calorie/log` endpoint).
+- **Reasoning:** Using a globally recognized time standard prevents "timezone drift" bugs between the PostgreSQL server and the React Native mobile client, ensuring users see their meal logs on the correct day regardless of their local timezone.
+
+#### Standard 2: RFC 7159 (The JSON Data Interchange Format)
+- **Evidence:** Implementation of standardized error response objects (e.g., `{ "timestamp": "...", "message": "...", "status": 400 }`).
+- **Reasoning:** By adhering to a strict JSON structure for error handling, the frontend team was able to implement a global "Toast" notification system that accurately parses error messages from any backend service without custom logic for every endpoint.
+
+#### Standard 3: ISO/IEC 80000-1 (Quantities and Units)
+- **Evidence:** The measurement unit framework (`CUP`, `ML`, `TBSPN`) introduced in PR #591 and PR #597.
+- **Reasoning:** We followed standard kitchen-to-metric conversion ratios to ensure that when a user inputs "1 Cup," the system accurately calculates the healthiness score based on the standardized gram-weight equivalent of that ingredient.
 
 ### 4.6 Testing & Quality Assurance
 **Test Execution Reports:**
@@ -399,11 +415,8 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 - **Mobile/Web App:** [Link to Jest Report]
 
 **Impact Analysis:**
-- **Coverage:** Achieved 75% backend unit test coverage.
-- **Bug Detection:** Identified and resolved 12 integration-layer bugs, specifically around JSON serialization of `ENUM` unit types.
-
-
-
+- **Coverage:** .
+- **Bug Detection:** .
 
 ## 5. Individual Contributions
 
