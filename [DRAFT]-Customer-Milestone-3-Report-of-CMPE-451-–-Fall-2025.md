@@ -162,7 +162,7 @@ The system performed reliably with no blocking issues.
 | Özbey Erencem | - | -|
 | Memceroktay Yiğit | Mobile measurement units, UI polish | PR #607, #595 |
 | Kurt Kerem Haktan | Mobile scoring, analytics, hotfixes, coordination | PR #610, #604, #603 |
-| Korkmaz Burak | Backend integration, measurement units, dev merges | PR #591, #606 |
+| Korkmaz Burak | Backend integration, measurement units, dev merges | PR #591, #606, #596|
 | Güneş Hasan Arda | Backend healthiness & easiness logic | PR #605, #584 |
 | Bozkurt Kerem | Web easiness score & voting system | PR #602, #598 |
 | Altın Duran Kaan | Web measurement units (end-to-end), frontend integration | PR #597 |
