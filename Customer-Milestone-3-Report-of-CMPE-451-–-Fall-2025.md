@@ -607,7 +607,7 @@ Just as with the other two milestones, I focused on the mobile application durin
 
 
 ### 5. Additional Information
-- I was at the AJCAI conference (Australia) for 10 days during this period. He shared our responsibilities between PRs accordingly.
+- I was at the AJCAI conference (Australia) for 10 days during this period. We shared our responsibilities between PRs accordingly.
 
 
 
