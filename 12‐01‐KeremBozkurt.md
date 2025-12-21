@@ -1,0 +1,3 @@
+- Began developing the frontend implementation of the healthiness score feature. [#572](https://github.com/bounswe/bounswe2025group7/issues/572)
+- Began developing the frontend implementation of the easiness score feature.  [#601](https://github.com/bounswe/bounswe2025group7/issues/601)
+- Began developing the frontend implementation for User Voting System for Recipe Easiness [#568](https://github.com/bounswe/bounswe2025group7/issues/568)
