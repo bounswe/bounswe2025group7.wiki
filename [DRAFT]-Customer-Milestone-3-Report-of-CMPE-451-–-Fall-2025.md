@@ -378,12 +378,12 @@ These endpoints are fully documented in the Swagger UI and conform to the Final 
 
 ### 4.4 User Interface / User Experience
 **Artifacts:**
-- **Frontend Code:** [Link to Frontend Repo]
-- **Screenshots:** [Link to Wiki Screenshot Gallery]
+- **Frontend Code:** [frontend link](https://github.com/bounswe/bounswe2025group7/tree/main/heatHFront/React-Web/web)
+- **Screenshots:** [UI Web Gallery](https://github.com/bounswe/bounswe2025group7/wiki/UI-Screenshot-Gallery-Web)
 
 **UX & Accessibility Analysis:**
 - **Accessibility:** We utilized color-blind friendly palettes for nutritional charts and implemented high-contrast Dark Mode (PR #608) to improve readability. 
-- **Ethical Considerations:** Nutritional scores are explicitly labeled as "estimates" to prevent users from taking them as medical advice. User privacy is maintained via secure Google OAuth2 integration.
+- **Ethical Considerations:** Nutritional scores are explicitly labeled as "estimates" to prevent users from taking them as medical advice.
 
 ### 4.5 Utilized Standards
 **Compliance Summary:** All communications use **HTTPS**, data exchange follows the **JSON** standard, and the API adheres to **REST** principles.
