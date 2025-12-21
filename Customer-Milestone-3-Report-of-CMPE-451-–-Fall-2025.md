@@ -418,7 +418,6 @@ Our project adheres to the following industry standards to ensure scalability an
 - **Reasoning:** We followed standard kitchen-to-metric conversion ratios to ensure that when a user inputs "1 Cup," the system accurately calculates the healthiness score based on the standardized gram-weight equivalent of that ingredient.
 
 ### 4.6 Testing & Quality Assurance
-# Testing and Quality Assurance
 
 Our project implements a multi-platform testing strategy across backend, web frontend and mobile components. The backend (Spring Boot) utilizes Spring Boot Test and Spring Security Test frameworks with unit tests for `FeedService` using Mockito to validate pagination, user mapping, and like status, along with a basic context loading test to ensure the application starts correctly. The web frontend (React) has Testing Library dependencies configured with `setupTests.js` and test scripts in place, though currently contains only a basic template test file (`App.test.js`), indicating infrastructure readiness for expanded testing. The mobile application (React Native/Expo) uses Jest and React Native Testing Library, covering service layer tests (authentication, recipes, feeds, semantic search, interest forms, API client, storage), component tests with snapshot testing, and screen-level tests for sign-in, sign-up, profile, and recipe detail flows.
 
