@@ -601,7 +601,7 @@ Just as with the other two milestones, I focused on the mobile application durin
 
 
 ### 4. Conflict Resolution
-- I merged the calorie chart fix pull request (PR #578)
+- I merged the calorie chart fix pull request [PR #578](https://github.com/bounswe/bounswe2025group7/pull/578) 
 
 
 
