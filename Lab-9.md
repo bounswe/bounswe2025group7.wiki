@@ -68,18 +68,24 @@
 
 # Kerem Bozkurt
 
-- Worked on implementing the easiness score calculation on the frontend.
-
-- Discussed with the team how the easiness score should be reflected in the UI and contributed to the demo preparation.
-
-- Reviewed related components to ensure correct integration of the new score.
-
-Opened/Closed/Assigned Issues:
+- Implemented the easiness score calculation and display logic on the frontend for recipe pages.
+- Developed the user-rated easiness score feature, including UI components and state management for user voting.
+- Implemented the user voting system for recipe easiness and ensured proper interaction with backend endpoints.
+- Integrated and displayed the healthiness indicator on recipe pages to improve nutritional visibility.
+- Collaborated with the team to align frontend behavior with backend design decisions and contributed to demo preparation and feature demonstrations.
 
 ### Opened/Closed/Assigned Issues:
-- Easiness and Healthiness Score Demo [#564](https://github.com/bounswe/bounswe2025group7/issues/564)
+- **[Frontend Web] Implement Easiness Score Calculation for Recipes**  
+  [#564](https://github.com/bounswe/bounswe2025group7/issues/564)
+- **[Frontend Web] Implement User Voting System for Recipe Easiness**  
+  [#568](https://github.com/bounswe/bounswe2025group7/issues/568)
+- **[Frontend Web] Display Healthiness Indicator on Recipes**  
+  [#572](https://github.com/bounswe/bounswe2025group7/issues/572)
+- **[Frontend Web] Add User Rated Easiness Score**  
+  [#601](https://github.com/bounswe/bounswe2025group7/issues/601)
+- **[Backend] Add Get Rated Easiness Score By User Endpoint**  
+  [#600](https://github.com/bounswe/bounswe2025group7/issues/600)
 
-***
 
 # Erencem Özbey 
 * Contributed to our user scenarios for the final presentation.
