@@ -418,13 +418,12 @@ Our project adheres to the following industry standards to ensure scalability an
 - **Reasoning:** We followed standard kitchen-to-metric conversion ratios to ensure that when a user inputs "1 Cup," the system accurately calculates the healthiness score based on the standardized gram-weight equivalent of that ingredient.
 
 ### 4.6 Testing & Quality Assurance
-**Test Execution Reports:**
-- **Backend API:** [Link to JUnit Report]
-- **Mobile/Web App:** [Link to Jest Report]
+# Testing and Quality Assurance
 
-**Impact Analysis:**
-- **Coverage:** .
-- **Bug Detection:** .
+Our project implements a multi-platform testing strategy across backend, web frontend and mobile components. The backend (Spring Boot) utilizes Spring Boot Test and Spring Security Test frameworks with unit tests for `FeedService` using Mockito to validate pagination, user mapping, and like status, along with a basic context loading test to ensure the application starts correctly. The web frontend (React) has Testing Library dependencies configured with `setupTests.js` and test scripts in place, though currently contains only a basic template test file (`App.test.js`), indicating infrastructure readiness for expanded testing. The mobile application (React Native/Expo) uses Jest and React Native Testing Library, covering service layer tests (authentication, recipes, feeds, semantic search, interest forms, API client, storage), component tests with snapshot testing, and screen-level tests for sign-in, sign-up, profile, and recipe detail flows.
+
+Our documentation outlines planned accessibility testing aligned with WCAG 2.1 standards (automated tools: axe-core, Lighthouse, WAVE; manual: screen readers, keyboard navigation) and CI/CD integration with linting and unit testing, though GitHub Actions workflows are not yet implemented. The testing approach demonstrates a tiered strategy: comprehensive coverage for the mobile application where most user interaction occurs, foundational unit testing for critical backend business logic, and established infrastructure for web frontend testing expansion.
+
 
 ## 5. Individual Contributions
 
