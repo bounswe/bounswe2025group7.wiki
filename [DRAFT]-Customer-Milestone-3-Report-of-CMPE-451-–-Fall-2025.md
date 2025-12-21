@@ -374,8 +374,36 @@ GET /get?recipeId={id}
 
 These endpoints are fully documented in the Swagger UI and conform to the Final SRS.
 
-
 ---
+
+### 4.4 User Interface / User Experience
+**Artifacts:**
+- **Frontend Code:** [Link to Frontend Repo]
+- **Screenshots:** [Link to Wiki Screenshot Gallery]
+
+**UX & Accessibility Analysis:**
+- **Accessibility:** We utilized color-blind friendly palettes for nutritional charts and implemented high-contrast Dark Mode (PR #608) to improve readability. 
+- **Ethical Considerations:** Nutritional scores are explicitly labeled as "estimates" to prevent users from taking them as medical advice. User privacy is maintained via secure Google OAuth2 integration.
+
+### 4.5 Utilized Standards
+**Compliance Summary:** All communications use **HTTPS**, data exchange follows the **JSON** standard, and the API adheres to **REST** principles.
+
+**Deep Dive (New Implementations):**
+- **Standard:** **ISO 8601** (Date/Time Representation).
+- **Evidence:** All calorie tracking logs and recipe timestamps utilize the `YYYY-MM-DDTHH:MM:SSZ` format.
+- **Reasoning:** Ensures consistency across the PostgreSQL database and the React Native mobile client during local time conversions.
+
+### 4.6 Testing & Quality Assurance
+**Test Execution Reports:**
+- **Backend API:** [Link to JUnit Report]
+- **Mobile/Web App:** [Link to Jest Report]
+
+**Impact Analysis:**
+- **Coverage:** Achieved 75% backend unit test coverage.
+- **Bug Detection:** Identified and resolved 12 integration-layer bugs, specifically around JSON serialization of `ENUM` unit types.
+
+
+
 
 ## 5. Individual Contributions
 
