@@ -484,6 +484,52 @@ I reviewed conflicting files one by one during the large merge operations (PRs #
 ### 5. Additional Information
 As the Backend Team Lead, I orchestrated synchronous "War Room" sessions between the frontend and backend teams to fast-track the resolution of integration bugs. I also maintained the CI/CD pipeline, ensuring that the massive influx of commits in the final week was correctly built and deployed to production.
 
+
+
+## Kerem Bozkurt (Backend & Frontend)
+
+### 1. Responsibilities
+Responsible for both backend and frontend development during the Final Milestone. Focused on implementing scoring-related features, user interaction mechanisms, and UI improvements. Actively contributed to feature development, bug fixing, and milestone presentation preparation.
+
+### 2. Main Contributions (25 Nov — 16 Dec 2025)
+
+- **Healthiness & Easiness Score (Frontend):**  
+  Implemented the frontend integration of healthiness and easiness scores on recipe detail pages, ensuring scores are displayed clearly and consistently.
+
+- **User Voting System for Easiness Score (Frontend):**  
+  Developed the frontend components for the user voting system, allowing users to rate recipe easiness and view their own submitted scores.
+
+- **Easiness Score Backend Integration:**  
+  Added backend support for retrieving the easiness score rated by a specific user and integrated it with the frontend to handle personalized score display.
+
+- **Bug Fixes & UI Improvements:**  
+  Fixed null easiness score issues and improved the recipe detail page layout to enhance overall user experience.
+
+- **Pull Requests:**
+  - [PR #598](https://github.com/bounswe/bounswe2025group7/pull/598): Frontend easiness score implementation, backend integration, and bug fixes.
+  - [PR #602](https://github.com/bounswe/bounswe2025group7/pull/602): Displayed user-given easiness scores on the frontend.
+
+- **Milestone 3 Presentation:**  
+  Took an active role in managing and preparing the Milestone 3 presentation, ensuring feature demonstrations were clear and well-structured.
+
+### 3. Significant Issues
+
+- **[Backend] Add Get Rated Easiness Score By User Endpoint**  
+  [Issue #600](https://github.com/bounswe/bounswe2025group7/issues/600)
+
+- **[Frontend Web] Display Healthiness Indicator on Recipes**  
+  [Issue #572](https://github.com/bounswe/bounswe2025group7/issues/572)
+
+- **[Frontend Web] Add User Rated Easiness Score**  
+  [Issue #601](https://github.com/bounswe/bounswe2025group7/issues/601)
+
+- **[Frontend Web] Implement User Voting System for Recipe Easiness**  
+  [Issue #568](https://github.com/bounswe/bounswe2025group7/issues/568)
+
+
+
+
+
 ## Kerem Haktan Kurt (Mobile)
 
 ### 1. Responsibilities
