@@ -510,7 +510,7 @@ Responsible for both backend and frontend development during the Final Milestone
   - [PR #602](https://github.com/bounswe/bounswe2025group7/pull/602): Displayed user-given easiness scores on the frontend.
 
 - **Milestone 3 Presentation:**  
-  Took an active role in managing and preparing the Milestone 3 presentation, ensuring feature demonstrations were clear and well-structured.
+  Led and delivered the Milestone 3 presentation, managing the overall flow of the demo and clearly explaining the implemented features to the audience.
 
 ### 3. Significant Issues
 
